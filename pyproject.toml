@@ -1,0 +1,22 @@
+[project]
+name = "ovo-hack-48"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "iamanirudha97", email = "sagarlm10@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "adaption>=0.16.0",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.4",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+ovo-hack-48 = "ovo_hack_48:main"
+
+[build-system]
+requires = ["uv_build>=0.13.12,<0.14.0"]
+build-backend = "uv_build"
