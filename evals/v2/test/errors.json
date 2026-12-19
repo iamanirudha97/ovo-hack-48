@@ -1,0 +1,23 @@
+[
+  {
+    "reply_id": "REP119",
+    "campaign_id": "CMP030",
+    "message": "Hey, thanks for the offer! I'm down to partner up, but I'd need full creative control over the script and visuals to make sure it feels authentic to my audience. If you're cool with that, let's make it happen.",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly agrees to the partnership ('I'm down to partner up', 'let's make it happen'). The request for creative control is a condition regarding content authenticity and execution rather than a negotiation of compensation or core commercial terms."
+    },
+    "intent_match": false,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": false,
+    "latency_seconds": 273.028
+  }
+]

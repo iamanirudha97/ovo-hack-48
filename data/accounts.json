@@ -1,0 +1,6792 @@
+[
+  {
+    "account_id": "ACC001",
+    "creator_id": "CR001",
+    "platform": "youtube",
+    "followers": 258142,
+    "engagement_rate": 0.021783,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "650",
+        "minimum_rate": "555"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "1450",
+        "minimum_rate": "1235"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "2800",
+        "minimum_rate": "2380"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC002",
+    "creator_id": "CR001",
+    "platform": "tiktok",
+    "followers": 38889,
+    "engagement_rate": 0.053039,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "550",
+        "minimum_rate": "470"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC003",
+    "creator_id": "CR002",
+    "platform": "youtube",
+    "followers": 36122,
+    "engagement_rate": 0.038072,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "225",
+        "minimum_rate": "195"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "475",
+        "minimum_rate": "410"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "900",
+        "minimum_rate": "780"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC004",
+    "creator_id": "CR002",
+    "platform": "tiktok",
+    "followers": 1440,
+    "engagement_rate": 0.057525,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "50",
+        "minimum_rate": "45"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC005",
+    "creator_id": "CR003",
+    "platform": "instagram",
+    "followers": 42063,
+    "engagement_rate": 0.045642,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "125",
+        "minimum_rate": "105"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "325",
+        "minimum_rate": "270"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "450",
+        "minimum_rate": "375"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC006",
+    "creator_id": "CR004",
+    "platform": "instagram",
+    "followers": 31116,
+    "engagement_rate": 0.065324,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "250",
+        "minimum_rate": "210"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "600",
+        "minimum_rate": "500"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "800",
+        "minimum_rate": "670"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC007",
+    "creator_id": "CR004",
+    "platform": "youtube",
+    "followers": 158788,
+    "engagement_rate": 0.026497,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "500",
+        "minimum_rate": "420"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "1100",
+        "minimum_rate": "915"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "2100",
+        "minimum_rate": "1750"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC008",
+    "creator_id": "CR004",
+    "platform": "tiktok",
+    "followers": 9773,
+    "engagement_rate": 0.03489,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "100",
+        "minimum_rate": "85"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC009",
+    "creator_id": "CR005",
+    "platform": "instagram",
+    "followers": 618453,
+    "engagement_rate": 0.012305,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "750",
+        "minimum_rate": "750"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "1900",
+        "minimum_rate": "1900"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "2500",
+        "minimum_rate": "2500"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC010",
+    "creator_id": "CR005",
+    "platform": "tiktok",
+    "followers": 74288,
+    "engagement_rate": 0.052345,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "800",
+        "minimum_rate": "800"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC011",
+    "creator_id": "CR006",
+    "platform": "instagram",
+    "followers": 23866,
+    "engagement_rate": 0.054814,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "100",
+        "minimum_rate": "90"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "225",
+        "minimum_rate": "200"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "300",
+        "minimum_rate": "270"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC012",
+    "creator_id": "CR007",
+    "platform": "tiktok",
+    "followers": 12112,
+    "engagement_rate": 0.041883,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "125",
+        "minimum_rate": "115"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC013",
+    "creator_id": "CR007",
+    "platform": "youtube",
+    "followers": 3988,
+    "engagement_rate": 0.06541,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "75",
+        "minimum_rate": "70"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "150",
+        "minimum_rate": "135"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "300",
+        "minimum_rate": "270"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC014",
+    "creator_id": "CR008",
+    "platform": "tiktok",
+    "followers": 6640,
+    "engagement_rate": 0.059548,
+    "currency": "USD",
+    "available_from": "2027-01-17",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "75",
+        "minimum_rate": "75"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC015",
+    "creator_id": "CR008",
+    "platform": "youtube",
+    "followers": 1844,
+    "engagement_rate": 0.073079,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "50",
+        "minimum_rate": "50"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "100",
+        "minimum_rate": "100"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "200",
+        "minimum_rate": "200"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC016",
+    "creator_id": "CR009",
+    "platform": "tiktok",
+    "followers": 97363,
+    "engagement_rate": 0.050193,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "750",
+        "minimum_rate": "555"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC017",
+    "creator_id": "CR009",
+    "platform": "youtube",
+    "followers": 6600,
+    "engagement_rate": 0.046588,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "75",
+        "minimum_rate": "60"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "150",
+        "minimum_rate": "115"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "300",
+        "minimum_rate": "225"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC018",
+    "creator_id": "CR010",
+    "platform": "instagram",
+    "followers": 5901,
+    "engagement_rate": 0.047117,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "50",
+        "minimum_rate": "45"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "75",
+        "minimum_rate": "65"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "100",
+        "minimum_rate": "85"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC019",
+    "creator_id": "CR010",
+    "platform": "tiktok",
+    "followers": 32248,
+    "engagement_rate": 0.029885,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "275",
+        "minimum_rate": "235"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC020",
+    "creator_id": "CR010",
+    "platform": "youtube",
+    "followers": 31236,
+    "engagement_rate": 0.055954,
+    "currency": "USD",
+    "available_from": "2027-01-17",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "250",
+        "minimum_rate": "215"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "550",
+        "minimum_rate": "470"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "1050",
+        "minimum_rate": "895"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC021",
+    "creator_id": "CR011",
+    "platform": "youtube",
+    "followers": 7444,
+    "engagement_rate": 0.059612,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "75",
+        "minimum_rate": "75"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "150",
+        "minimum_rate": "150"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "300",
+        "minimum_rate": "300"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC022",
+    "creator_id": "CR011",
+    "platform": "tiktok",
+    "followers": 51796,
+    "engagement_rate": 0.06216,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "650",
+        "minimum_rate": "650"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC023",
+    "creator_id": "CR011",
+    "platform": "instagram",
+    "followers": 21506,
+    "engagement_rate": 0.059918,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "100",
+        "minimum_rate": "100"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "225",
+        "minimum_rate": "225"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "325",
+        "minimum_rate": "325"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC024",
+    "creator_id": "CR012",
+    "platform": "instagram",
+    "followers": 40585,
+    "engagement_rate": 0.034029,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "125",
+        "minimum_rate": "110"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "275",
+        "minimum_rate": "240"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "375",
+        "minimum_rate": "325"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC025",
+    "creator_id": "CR012",
+    "platform": "tiktok",
+    "followers": 13886,
+    "engagement_rate": 0.049033,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "175",
+        "minimum_rate": "150"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC026",
+    "creator_id": "CR012",
+    "platform": "youtube",
+    "followers": 91993,
+    "engagement_rate": 0.045526,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "550",
+        "minimum_rate": "475"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "1150",
+        "minimum_rate": "985"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "2200",
+        "minimum_rate": "1885"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC027",
+    "creator_id": "CR013",
+    "platform": "instagram",
+    "followers": 22161,
+    "engagement_rate": 0.070517,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "125",
+        "minimum_rate": "95"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "300",
+        "minimum_rate": "220"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "400",
+        "minimum_rate": "290"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC028",
+    "creator_id": "CR013",
+    "platform": "youtube",
+    "followers": 52872,
+    "engagement_rate": 0.05751,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "275",
+        "minimum_rate": "200"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "600",
+        "minimum_rate": "435"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "1200",
+        "minimum_rate": "870"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC029",
+    "creator_id": "CR014",
+    "platform": "youtube",
+    "followers": 11567,
+    "engagement_rate": 0.042719,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "125",
+        "minimum_rate": "115"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "275",
+        "minimum_rate": "250"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "500",
+        "minimum_rate": "450"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC030",
+    "creator_id": "CR014",
+    "platform": "instagram",
+    "followers": 160871,
+    "engagement_rate": 0.042433,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "250",
+        "minimum_rate": "225"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "650",
+        "minimum_rate": "585"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "850",
+        "minimum_rate": "765"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC031",
+    "creator_id": "CR015",
+    "platform": "tiktok",
+    "followers": 53312,
+    "engagement_rate": 0.043331,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "450",
+        "minimum_rate": "335"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC032",
+    "creator_id": "CR015",
+    "platform": "youtube",
+    "followers": 95161,
+    "engagement_rate": 0.039724,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "350",
+        "minimum_rate": "260"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "750",
+        "minimum_rate": "560"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "1450",
+        "minimum_rate": "1080"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC033",
+    "creator_id": "CR016",
+    "platform": "tiktok",
+    "followers": 13354,
+    "engagement_rate": 0.048834,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "200",
+        "minimum_rate": "160"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC034",
+    "creator_id": "CR016",
+    "platform": "youtube",
+    "followers": 70131,
+    "engagement_rate": 0.036912,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "400",
+        "minimum_rate": "320"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "850",
+        "minimum_rate": "675"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "1650",
+        "minimum_rate": "1310"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC035",
+    "creator_id": "CR017",
+    "platform": "tiktok",
+    "followers": 77436,
+    "engagement_rate": 0.035539,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "475",
+        "minimum_rate": "410"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC036",
+    "creator_id": "CR017",
+    "platform": "instagram",
+    "followers": 23210,
+    "engagement_rate": 0.061629,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "150",
+        "minimum_rate": "130"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "375",
+        "minimum_rate": "325"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "500",
+        "minimum_rate": "430"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC037",
+    "creator_id": "CR017",
+    "platform": "youtube",
+    "followers": 7576,
+    "engagement_rate": 0.037161,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "75",
+        "minimum_rate": "65"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "150",
+        "minimum_rate": "130"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "275",
+        "minimum_rate": "240"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC038",
+    "creator_id": "CR018",
+    "platform": "tiktok",
+    "followers": 6213,
+    "engagement_rate": 0.069125,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "75",
+        "minimum_rate": "65"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC039",
+    "creator_id": "CR018",
+    "platform": "youtube",
+    "followers": 490542,
+    "engagement_rate": 0.02341,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "1000",
+        "minimum_rate": "830"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "2200",
+        "minimum_rate": "1825"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "4100",
+        "minimum_rate": "3395"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC040",
+    "creator_id": "CR019",
+    "platform": "youtube",
+    "followers": 14832,
+    "engagement_rate": 0.059344,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "125",
+        "minimum_rate": "110"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "275",
+        "minimum_rate": "235"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "550",
+        "minimum_rate": "470"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC041",
+    "creator_id": "CR019",
+    "platform": "tiktok",
+    "followers": 9344,
+    "engagement_rate": 0.043024,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "100",
+        "minimum_rate": "85"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC042",
+    "creator_id": "CR019",
+    "platform": "instagram",
+    "followers": 54595,
+    "engagement_rate": 0.045222,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "125",
+        "minimum_rate": "110"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "350",
+        "minimum_rate": "300"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "450",
+        "minimum_rate": "385"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC043",
+    "creator_id": "CR020",
+    "platform": "tiktok",
+    "followers": 9679,
+    "engagement_rate": 0.054382,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "200",
+        "minimum_rate": "165"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC044",
+    "creator_id": "CR021",
+    "platform": "tiktok",
+    "followers": 111887,
+    "engagement_rate": 0.027987,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "700",
+        "minimum_rate": "615"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC045",
+    "creator_id": "CR021",
+    "platform": "instagram",
+    "followers": 23790,
+    "engagement_rate": 0.036631,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "100",
+        "minimum_rate": "90"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "275",
+        "minimum_rate": "245"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "350",
+        "minimum_rate": "310"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC046",
+    "creator_id": "CR022",
+    "platform": "instagram",
+    "followers": 54408,
+    "engagement_rate": 0.029083,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "100",
+        "minimum_rate": "90"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "225",
+        "minimum_rate": "200"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "325",
+        "minimum_rate": "285"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC047",
+    "creator_id": "CR023",
+    "platform": "tiktok",
+    "followers": 137355,
+    "engagement_rate": 0.026831,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "500",
+        "minimum_rate": "445"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC048",
+    "creator_id": "CR023",
+    "platform": "youtube",
+    "followers": 191602,
+    "engagement_rate": 0.040425,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "1200",
+        "minimum_rate": "1070"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "2600",
+        "minimum_rate": "2310"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "5000",
+        "minimum_rate": "4440"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC049",
+    "creator_id": "CR024",
+    "platform": "youtube",
+    "followers": 2686,
+    "engagement_rate": 0.047971,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "50",
+        "minimum_rate": "45"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "50",
+        "minimum_rate": "45"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "100",
+        "minimum_rate": "90"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC050",
+    "creator_id": "CR025",
+    "platform": "youtube",
+    "followers": 49527,
+    "engagement_rate": 0.057973,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "400",
+        "minimum_rate": "310"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "900",
+        "minimum_rate": "695"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "1700",
+        "minimum_rate": "1315"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC051",
+    "creator_id": "CR025",
+    "platform": "tiktok",
+    "followers": 25428,
+    "engagement_rate": 0.041315,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "225",
+        "minimum_rate": "175"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC052",
+    "creator_id": "CR025",
+    "platform": "instagram",
+    "followers": 4987,
+    "engagement_rate": 0.074102,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "50",
+        "minimum_rate": "40"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "75",
+        "minimum_rate": "60"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "100",
+        "minimum_rate": "80"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC053",
+    "creator_id": "CR026",
+    "platform": "youtube",
+    "followers": 61327,
+    "engagement_rate": 0.0339,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "275",
+        "minimum_rate": "225"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "600",
+        "minimum_rate": "485"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "1200",
+        "minimum_rate": "970"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC054",
+    "creator_id": "CR026",
+    "platform": "tiktok",
+    "followers": 125851,
+    "engagement_rate": 0.065221,
+    "currency": "USD",
+    "available_from": "2027-01-17",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "1700",
+        "minimum_rate": "1375"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC055",
+    "creator_id": "CR026",
+    "platform": "instagram",
+    "followers": 17473,
+    "engagement_rate": 0.049015,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "75",
+        "minimum_rate": "65"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "225",
+        "minimum_rate": "185"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "275",
+        "minimum_rate": "225"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC056",
+    "creator_id": "CR027",
+    "platform": "instagram",
+    "followers": 36655,
+    "engagement_rate": 0.080044,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "275",
+        "minimum_rate": "235"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "700",
+        "minimum_rate": "595"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "950",
+        "minimum_rate": "805"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC057",
+    "creator_id": "CR027",
+    "platform": "tiktok",
+    "followers": 10377,
+    "engagement_rate": 0.029691,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "100",
+        "minimum_rate": "85"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC058",
+    "creator_id": "CR027",
+    "platform": "youtube",
+    "followers": 65993,
+    "engagement_rate": 0.03704,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "325",
+        "minimum_rate": "280"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "750",
+        "minimum_rate": "640"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "1400",
+        "minimum_rate": "1190"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC059",
+    "creator_id": "CR028",
+    "platform": "youtube",
+    "followers": 80164,
+    "engagement_rate": 0.025174,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "350",
+        "minimum_rate": "310"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "750",
+        "minimum_rate": "660"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "1400",
+        "minimum_rate": "1230"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC060",
+    "creator_id": "CR029",
+    "platform": "instagram",
+    "followers": 112871,
+    "engagement_rate": 0.031828,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "200",
+        "minimum_rate": "155"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "500",
+        "minimum_rate": "385"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "650",
+        "minimum_rate": "500"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC061",
+    "creator_id": "CR029",
+    "platform": "tiktok",
+    "followers": 13938,
+    "engagement_rate": 0.023967,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "75",
+        "minimum_rate": "60"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC062",
+    "creator_id": "CR030",
+    "platform": "instagram",
+    "followers": 275489,
+    "engagement_rate": 0.033224,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "400",
+        "minimum_rate": "400"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "1000",
+        "minimum_rate": "1000"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "1300",
+        "minimum_rate": "1300"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC063",
+    "creator_id": "CR031",
+    "platform": "tiktok",
+    "followers": 170961,
+    "engagement_rate": 0.031603,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "800",
+        "minimum_rate": "640"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC064",
+    "creator_id": "CR031",
+    "platform": "youtube",
+    "followers": 86111,
+    "engagement_rate": 0.036191,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "475",
+        "minimum_rate": "380"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "1000",
+        "minimum_rate": "800"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "1950",
+        "minimum_rate": "1555"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC065",
+    "creator_id": "CR031",
+    "platform": "instagram",
+    "followers": 105103,
+    "engagement_rate": 0.024043,
+    "currency": "USD",
+    "available_from": "2027-01-17",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "175",
+        "minimum_rate": "140"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "450",
+        "minimum_rate": "360"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "600",
+        "minimum_rate": "480"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC066",
+    "creator_id": "CR032",
+    "platform": "instagram",
+    "followers": 1508,
+    "engagement_rate": 0.110152,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "50",
+        "minimum_rate": "45"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "50",
+        "minimum_rate": "45"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "50",
+        "minimum_rate": "45"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC067",
+    "creator_id": "CR032",
+    "platform": "youtube",
+    "followers": 13457,
+    "engagement_rate": 0.069638,
+    "currency": "USD",
+    "available_from": "2027-01-17",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "150",
+        "minimum_rate": "135"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "300",
+        "minimum_rate": "270"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "600",
+        "minimum_rate": "535"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC068",
+    "creator_id": "CR033",
+    "platform": "instagram",
+    "followers": 14751,
+    "engagement_rate": 0.082117,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "100",
+        "minimum_rate": "75"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "250",
+        "minimum_rate": "180"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "325",
+        "minimum_rate": "230"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC069",
+    "creator_id": "CR034",
+    "platform": "instagram",
+    "followers": 48041,
+    "engagement_rate": 0.030437,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "125",
+        "minimum_rate": "110"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "275",
+        "minimum_rate": "240"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "375",
+        "minimum_rate": "325"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC070",
+    "creator_id": "CR034",
+    "platform": "youtube",
+    "followers": 3653,
+    "engagement_rate": 0.064329,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "50",
+        "minimum_rate": "45"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "100",
+        "minimum_rate": "90"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "200",
+        "minimum_rate": "175"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC071",
+    "creator_id": "CR034",
+    "platform": "tiktok",
+    "followers": 53501,
+    "engagement_rate": 0.051425,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "475",
+        "minimum_rate": "410"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC072",
+    "creator_id": "CR035",
+    "platform": "tiktok",
+    "followers": 24748,
+    "engagement_rate": 0.054455,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "275",
+        "minimum_rate": "240"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC073",
+    "creator_id": "CR035",
+    "platform": "youtube",
+    "followers": 66559,
+    "engagement_rate": 0.039139,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "350",
+        "minimum_rate": "305"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "750",
+        "minimum_rate": "650"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "1450",
+        "minimum_rate": "1255"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC074",
+    "creator_id": "CR036",
+    "platform": "youtube",
+    "followers": 10010,
+    "engagement_rate": 0.072119,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "175",
+        "minimum_rate": "135"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "350",
+        "minimum_rate": "265"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "700",
+        "minimum_rate": "530"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC075",
+    "creator_id": "CR036",
+    "platform": "tiktok",
+    "followers": 25520,
+    "engagement_rate": 0.053985,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "350",
+        "minimum_rate": "265"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC076",
+    "creator_id": "CR037",
+    "platform": "youtube",
+    "followers": 79909,
+    "engagement_rate": 0.047472,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "550",
+        "minimum_rate": "480"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "1200",
+        "minimum_rate": "1050"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "2300",
+        "minimum_rate": "2005"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC077",
+    "creator_id": "CR037",
+    "platform": "instagram",
+    "followers": 44798,
+    "engagement_rate": 0.038932,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "150",
+        "minimum_rate": "135"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "375",
+        "minimum_rate": "330"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "475",
+        "minimum_rate": "415"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC078",
+    "creator_id": "CR037",
+    "platform": "tiktok",
+    "followers": 9265,
+    "engagement_rate": 0.089309,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "250",
+        "minimum_rate": "220"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC079",
+    "creator_id": "CR038",
+    "platform": "tiktok",
+    "followers": 49391,
+    "engagement_rate": 0.076484,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "900",
+        "minimum_rate": "805"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC080",
+    "creator_id": "CR038",
+    "platform": "instagram",
+    "followers": 50888,
+    "engagement_rate": 0.033215,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "100",
+        "minimum_rate": "90"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "225",
+        "minimum_rate": "205"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "325",
+        "minimum_rate": "290"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC081",
+    "creator_id": "CR039",
+    "platform": "instagram",
+    "followers": 63976,
+    "engagement_rate": 0.037488,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "150",
+        "minimum_rate": "135"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "400",
+        "minimum_rate": "360"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "550",
+        "minimum_rate": "490"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC082",
+    "creator_id": "CR039",
+    "platform": "youtube",
+    "followers": 121052,
+    "engagement_rate": 0.035173,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "650",
+        "minimum_rate": "580"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "1400",
+        "minimum_rate": "1250"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "2700",
+        "minimum_rate": "2405"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC083",
+    "creator_id": "CR040",
+    "platform": "tiktok",
+    "followers": 9554,
+    "engagement_rate": 0.04,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "100",
+        "minimum_rate": "80"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC084",
+    "creator_id": "CR040",
+    "platform": "instagram",
+    "followers": 11500,
+    "engagement_rate": 0.078203,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "75",
+        "minimum_rate": "60"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "200",
+        "minimum_rate": "155"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "275",
+        "minimum_rate": "210"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC085",
+    "creator_id": "CR041",
+    "platform": "youtube",
+    "followers": 24258,
+    "engagement_rate": 0.029275,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "125",
+        "minimum_rate": "95"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "300",
+        "minimum_rate": "220"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "550",
+        "minimum_rate": "405"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC086",
+    "creator_id": "CR042",
+    "platform": "tiktok",
+    "followers": 159092,
+    "engagement_rate": 0.037662,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "750",
+        "minimum_rate": "750"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC087",
+    "creator_id": "CR043",
+    "platform": "instagram",
+    "followers": 36530,
+    "engagement_rate": 0.048489,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "100",
+        "minimum_rate": "90"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "225",
+        "minimum_rate": "195"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "300",
+        "minimum_rate": "260"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC088",
+    "creator_id": "CR044",
+    "platform": "instagram",
+    "followers": 12523,
+    "engagement_rate": 0.055485,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "75",
+        "minimum_rate": "70"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "150",
+        "minimum_rate": "135"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "200",
+        "minimum_rate": "180"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC089",
+    "creator_id": "CR044",
+    "platform": "tiktok",
+    "followers": 87654,
+    "engagement_rate": 0.044003,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "750",
+        "minimum_rate": "675"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC090",
+    "creator_id": "CR045",
+    "platform": "tiktok",
+    "followers": 19040,
+    "engagement_rate": 0.060519,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "275",
+        "minimum_rate": "200"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC091",
+    "creator_id": "CR045",
+    "platform": "instagram",
+    "followers": 268561,
+    "engagement_rate": 0.020876,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "375",
+        "minimum_rate": "270"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "950",
+        "minimum_rate": "680"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "1250",
+        "minimum_rate": "895"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC092",
+    "creator_id": "CR046",
+    "platform": "youtube",
+    "followers": 36633,
+    "engagement_rate": 0.047619,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "300",
+        "minimum_rate": "270"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "650",
+        "minimum_rate": "580"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "1300",
+        "minimum_rate": "1160"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC093",
+    "creator_id": "CR046",
+    "platform": "instagram",
+    "followers": 18936,
+    "engagement_rate": 0.052924,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "75",
+        "minimum_rate": "70"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "200",
+        "minimum_rate": "180"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "275",
+        "minimum_rate": "250"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC094",
+    "creator_id": "CR046",
+    "platform": "tiktok",
+    "followers": 180219,
+    "engagement_rate": 0.039512,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "1000",
+        "minimum_rate": "895"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC095",
+    "creator_id": "CR047",
+    "platform": "tiktok",
+    "followers": 73327,
+    "engagement_rate": 0.067529,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "1050",
+        "minimum_rate": "945"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC096",
+    "creator_id": "CR047",
+    "platform": "instagram",
+    "followers": 21734,
+    "engagement_rate": 0.037491,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "75",
+        "minimum_rate": "70"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "175",
+        "minimum_rate": "160"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "250",
+        "minimum_rate": "225"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC097",
+    "creator_id": "CR047",
+    "platform": "youtube",
+    "followers": 18100,
+    "engagement_rate": 0.034079,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "100",
+        "minimum_rate": "90"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "200",
+        "minimum_rate": "180"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "400",
+        "minimum_rate": "360"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC098",
+    "creator_id": "CR048",
+    "platform": "youtube",
+    "followers": 26740,
+    "engagement_rate": 0.057499,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "325",
+        "minimum_rate": "325"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "750",
+        "minimum_rate": "750"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "1400",
+        "minimum_rate": "1400"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC099",
+    "creator_id": "CR049",
+    "platform": "instagram",
+    "followers": 20614,
+    "engagement_rate": 0.045455,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "75",
+        "minimum_rate": "65"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "175",
+        "minimum_rate": "145"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "225",
+        "minimum_rate": "185"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC100",
+    "creator_id": "CR049",
+    "platform": "youtube",
+    "followers": 53200,
+    "engagement_rate": 0.050589,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "600",
+        "minimum_rate": "490"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "1300",
+        "minimum_rate": "1060"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "2500",
+        "minimum_rate": "2040"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC101",
+    "creator_id": "CR050",
+    "platform": "instagram",
+    "followers": 6192,
+    "engagement_rate": 0.065251,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "50",
+        "minimum_rate": "45"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "125",
+        "minimum_rate": "115"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "175",
+        "minimum_rate": "160"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC102",
+    "creator_id": "CR050",
+    "platform": "tiktok",
+    "followers": 16358,
+    "engagement_rate": 0.037043,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "150",
+        "minimum_rate": "135"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC103",
+    "creator_id": "CR051",
+    "platform": "tiktok",
+    "followers": 26169,
+    "engagement_rate": 0.04472,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "275",
+        "minimum_rate": "205"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC104",
+    "creator_id": "CR051",
+    "platform": "instagram",
+    "followers": 84538,
+    "engagement_rate": 0.048862,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "350",
+        "minimum_rate": "260"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "900",
+        "minimum_rate": "665"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "1200",
+        "minimum_rate": "885"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC105",
+    "creator_id": "CR051",
+    "platform": "youtube",
+    "followers": 17678,
+    "engagement_rate": 0.053766,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "125",
+        "minimum_rate": "95"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "275",
+        "minimum_rate": "205"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "550",
+        "minimum_rate": "410"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC106",
+    "creator_id": "CR052",
+    "platform": "instagram",
+    "followers": 55435,
+    "engagement_rate": 0.031844,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "150",
+        "minimum_rate": "130"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "375",
+        "minimum_rate": "325"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "475",
+        "minimum_rate": "410"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC107",
+    "creator_id": "CR052",
+    "platform": "tiktok",
+    "followers": 69739,
+    "engagement_rate": 0.056691,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "650",
+        "minimum_rate": "560"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC108",
+    "creator_id": "CR053",
+    "platform": "instagram",
+    "followers": 16928,
+    "engagement_rate": 0.051406,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "100",
+        "minimum_rate": "85"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "250",
+        "minimum_rate": "210"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "325",
+        "minimum_rate": "275"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC109",
+    "creator_id": "CR053",
+    "platform": "tiktok",
+    "followers": 23745,
+    "engagement_rate": 0.02756,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "125",
+        "minimum_rate": "105"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC110",
+    "creator_id": "CR054",
+    "platform": "instagram",
+    "followers": 2870,
+    "engagement_rate": 0.09071,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "50",
+        "minimum_rate": "45"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "100",
+        "minimum_rate": "85"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "125",
+        "minimum_rate": "110"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC111",
+    "creator_id": "CR054",
+    "platform": "youtube",
+    "followers": 2884,
+    "engagement_rate": 0.056442,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "50",
+        "minimum_rate": "45"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "100",
+        "minimum_rate": "85"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "200",
+        "minimum_rate": "170"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC112",
+    "creator_id": "CR055",
+    "platform": "instagram",
+    "followers": 5454,
+    "engagement_rate": 0.060415,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "50",
+        "minimum_rate": "45"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "125",
+        "minimum_rate": "110"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "150",
+        "minimum_rate": "130"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC113",
+    "creator_id": "CR056",
+    "platform": "youtube",
+    "followers": 10786,
+    "engagement_rate": 0.114708,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "175",
+        "minimum_rate": "135"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "375",
+        "minimum_rate": "285"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "750",
+        "minimum_rate": "565"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC114",
+    "creator_id": "CR056",
+    "platform": "tiktok",
+    "followers": 69712,
+    "engagement_rate": 0.047926,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "800",
+        "minimum_rate": "605"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC115",
+    "creator_id": "CR057",
+    "platform": "youtube",
+    "followers": 211719,
+    "engagement_rate": 0.027729,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "550",
+        "minimum_rate": "490"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "1250",
+        "minimum_rate": "1105"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "2400",
+        "minimum_rate": "2120"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC116",
+    "creator_id": "CR057",
+    "platform": "instagram",
+    "followers": 34628,
+    "engagement_rate": 0.050202,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "150",
+        "minimum_rate": "135"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "375",
+        "minimum_rate": "335"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "500",
+        "minimum_rate": "445"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC117",
+    "creator_id": "CR057",
+    "platform": "tiktok",
+    "followers": 510035,
+    "engagement_rate": 0.030719,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "2200",
+        "minimum_rate": "1945"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC118",
+    "creator_id": "CR058",
+    "platform": "tiktok",
+    "followers": 77604,
+    "engagement_rate": 0.03157,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "500",
+        "minimum_rate": "500"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC119",
+    "creator_id": "CR058",
+    "platform": "instagram",
+    "followers": 196434,
+    "engagement_rate": 0.035027,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "550",
+        "minimum_rate": "550"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "1300",
+        "minimum_rate": "1300"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "1750",
+        "minimum_rate": "1750"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC120",
+    "creator_id": "CR059",
+    "platform": "instagram",
+    "followers": 7760,
+    "engagement_rate": 0.068017,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "100",
+        "minimum_rate": "100"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "250",
+        "minimum_rate": "250"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "325",
+        "minimum_rate": "325"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC121",
+    "creator_id": "CR059",
+    "platform": "youtube",
+    "followers": 176165,
+    "engagement_rate": 0.051903,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "1050",
+        "minimum_rate": "1050"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "2200",
+        "minimum_rate": "2200"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "4300",
+        "minimum_rate": "4300"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC122",
+    "creator_id": "CR059",
+    "platform": "tiktok",
+    "followers": 15615,
+    "engagement_rate": 0.045346,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "225",
+        "minimum_rate": "225"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC123",
+    "creator_id": "CR060",
+    "platform": "youtube",
+    "followers": 63376,
+    "engagement_rate": 0.026348,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "300",
+        "minimum_rate": "240"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "650",
+        "minimum_rate": "515"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "1250",
+        "minimum_rate": "985"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC124",
+    "creator_id": "CR060",
+    "platform": "tiktok",
+    "followers": 328987,
+    "engagement_rate": 0.0201,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "1550",
+        "minimum_rate": "1220"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC125",
+    "creator_id": "CR061",
+    "platform": "tiktok",
+    "followers": 128858,
+    "engagement_rate": 0.024249,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "500",
+        "minimum_rate": "445"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC126",
+    "creator_id": "CR061",
+    "platform": "youtube",
+    "followers": 91593,
+    "engagement_rate": 0.031015,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "450",
+        "minimum_rate": "400"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "950",
+        "minimum_rate": "845"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "1850",
+        "minimum_rate": "1640"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC127",
+    "creator_id": "CR062",
+    "platform": "instagram",
+    "followers": 26886,
+    "engagement_rate": 0.071031,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "200",
+        "minimum_rate": "170"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "500",
+        "minimum_rate": "425"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "700",
+        "minimum_rate": "590"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC128",
+    "creator_id": "CR063",
+    "platform": "youtube",
+    "followers": 116651,
+    "engagement_rate": 0.019973,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "325",
+        "minimum_rate": "275"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "700",
+        "minimum_rate": "585"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "1350",
+        "minimum_rate": "1130"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC129",
+    "creator_id": "CR064",
+    "platform": "instagram",
+    "followers": 29275,
+    "engagement_rate": 0.07154,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "200",
+        "minimum_rate": "165"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "500",
+        "minimum_rate": "415"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "650",
+        "minimum_rate": "540"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC130",
+    "creator_id": "CR064",
+    "platform": "tiktok",
+    "followers": 6924,
+    "engagement_rate": 0.081344,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "150",
+        "minimum_rate": "125"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC131",
+    "creator_id": "CR064",
+    "platform": "youtube",
+    "followers": 6479,
+    "engagement_rate": 0.034134,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "50",
+        "minimum_rate": "45"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "100",
+        "minimum_rate": "85"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "175",
+        "minimum_rate": "145"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC132",
+    "creator_id": "CR065",
+    "platform": "youtube",
+    "followers": 5357,
+    "engagement_rate": 0.060727,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "100",
+        "minimum_rate": "85"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "200",
+        "minimum_rate": "170"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "400",
+        "minimum_rate": "340"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC133",
+    "creator_id": "CR065",
+    "platform": "tiktok",
+    "followers": 25023,
+    "engagement_rate": 0.056578,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "275",
+        "minimum_rate": "235"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC134",
+    "creator_id": "CR066",
+    "platform": "instagram",
+    "followers": 15368,
+    "engagement_rate": 0.060006,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "100",
+        "minimum_rate": "100"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "250",
+        "minimum_rate": "250"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "325",
+        "minimum_rate": "325"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC135",
+    "creator_id": "CR066",
+    "platform": "youtube",
+    "followers": 121468,
+    "engagement_rate": 0.054863,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "1000",
+        "minimum_rate": "1000"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "2100",
+        "minimum_rate": "2100"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "4100",
+        "minimum_rate": "4100"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC136",
+    "creator_id": "CR066",
+    "platform": "tiktok",
+    "followers": 26309,
+    "engagement_rate": 0.046186,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "300",
+        "minimum_rate": "300"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC137",
+    "creator_id": "CR067",
+    "platform": "tiktok",
+    "followers": 5480,
+    "engagement_rate": 0.036604,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "50",
+        "minimum_rate": "45"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC138",
+    "creator_id": "CR068",
+    "platform": "youtube",
+    "followers": 19749,
+    "engagement_rate": 0.04243,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "150",
+        "minimum_rate": "120"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "300",
+        "minimum_rate": "240"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "600",
+        "minimum_rate": "475"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC139",
+    "creator_id": "CR069",
+    "platform": "tiktok",
+    "followers": 16825,
+    "engagement_rate": 0.053265,
+    "currency": "USD",
+    "available_from": "2027-01-17",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "225",
+        "minimum_rate": "195"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC140",
+    "creator_id": "CR069",
+    "platform": "youtube",
+    "followers": 17366,
+    "engagement_rate": 0.057676,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "200",
+        "minimum_rate": "175"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "400",
+        "minimum_rate": "350"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "800",
+        "minimum_rate": "695"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC141",
+    "creator_id": "CR069",
+    "platform": "instagram",
+    "followers": 261205,
+    "engagement_rate": 0.036709,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "450",
+        "minimum_rate": "390"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "1100",
+        "minimum_rate": "955"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "1500",
+        "minimum_rate": "1300"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC142",
+    "creator_id": "CR070",
+    "platform": "instagram",
+    "followers": 43186,
+    "engagement_rate": 0.016166,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "75",
+        "minimum_rate": "65"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "200",
+        "minimum_rate": "165"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "275",
+        "minimum_rate": "225"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC143",
+    "creator_id": "CR071",
+    "platform": "youtube",
+    "followers": 89422,
+    "engagement_rate": 0.056359,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "800",
+        "minimum_rate": "720"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "1750",
+        "minimum_rate": "1570"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "3400",
+        "minimum_rate": "3045"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC144",
+    "creator_id": "CR072",
+    "platform": "youtube",
+    "followers": 387666,
+    "engagement_rate": 0.035415,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "1350",
+        "minimum_rate": "1350"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "3000",
+        "minimum_rate": "3000"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "5700",
+        "minimum_rate": "5700"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC145",
+    "creator_id": "CR073",
+    "platform": "instagram",
+    "followers": 97349,
+    "engagement_rate": 0.01633,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "175",
+        "minimum_rate": "155"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "425",
+        "minimum_rate": "375"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "550",
+        "minimum_rate": "485"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC146",
+    "creator_id": "CR074",
+    "platform": "instagram",
+    "followers": 484773,
+    "engagement_rate": 0.043221,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "900",
+        "minimum_rate": "705"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "2200",
+        "minimum_rate": "1720"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "3000",
+        "minimum_rate": "2345"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC147",
+    "creator_id": "CR075",
+    "platform": "tiktok",
+    "followers": 95837,
+    "engagement_rate": 0.045325,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "700",
+        "minimum_rate": "625"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC148",
+    "creator_id": "CR076",
+    "platform": "tiktok",
+    "followers": 106645,
+    "engagement_rate": 0.049254,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "950",
+        "minimum_rate": "855"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC149",
+    "creator_id": "CR076",
+    "platform": "instagram",
+    "followers": 34389,
+    "engagement_rate": 0.086414,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "225",
+        "minimum_rate": "205"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "550",
+        "minimum_rate": "495"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "750",
+        "minimum_rate": "675"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC150",
+    "creator_id": "CR077",
+    "platform": "youtube",
+    "followers": 4095,
+    "engagement_rate": 0.088278,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "100",
+        "minimum_rate": "85"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "225",
+        "minimum_rate": "185"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "450",
+        "minimum_rate": "365"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC151",
+    "creator_id": "CR078",
+    "platform": "instagram",
+    "followers": 246117,
+    "engagement_rate": 0.070549,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "1050",
+        "minimum_rate": "920"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "2600",
+        "minimum_rate": "2280"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "3400",
+        "minimum_rate": "2980"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC152",
+    "creator_id": "CR078",
+    "platform": "tiktok",
+    "followers": 87817,
+    "engagement_rate": 0.078202,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "1300",
+        "minimum_rate": "1140"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC153",
+    "creator_id": "CR078",
+    "platform": "youtube",
+    "followers": 18784,
+    "engagement_rate": 0.033262,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "150",
+        "minimum_rate": "135"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "300",
+        "minimum_rate": "265"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "600",
+        "minimum_rate": "530"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC154",
+    "creator_id": "CR079",
+    "platform": "tiktok",
+    "followers": 164884,
+    "engagement_rate": 0.03768,
+    "currency": "USD",
+    "available_from": "2027-01-17",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "900",
+        "minimum_rate": "740"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC155",
+    "creator_id": "CR079",
+    "platform": "youtube",
+    "followers": 87865,
+    "engagement_rate": 0.057236,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "700",
+        "minimum_rate": "575"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "1550",
+        "minimum_rate": "1275"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "3000",
+        "minimum_rate": "2465"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC156",
+    "creator_id": "CR080",
+    "platform": "tiktok",
+    "followers": 26036,
+    "engagement_rate": 0.076888,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "400",
+        "minimum_rate": "340"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC157",
+    "creator_id": "CR080",
+    "platform": "youtube",
+    "followers": 39497,
+    "engagement_rate": 0.070904,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "400",
+        "minimum_rate": "340"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "850",
+        "minimum_rate": "720"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "1650",
+        "minimum_rate": "1395"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC158",
+    "creator_id": "CR081",
+    "platform": "youtube",
+    "followers": 22136,
+    "engagement_rate": 0.054404,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "175",
+        "minimum_rate": "160"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "400",
+        "minimum_rate": "360"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "750",
+        "minimum_rate": "675"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC159",
+    "creator_id": "CR082",
+    "platform": "instagram",
+    "followers": 64442,
+    "engagement_rate": 0.03135,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "125",
+        "minimum_rate": "110"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "300",
+        "minimum_rate": "260"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "400",
+        "minimum_rate": "345"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC160",
+    "creator_id": "CR082",
+    "platform": "youtube",
+    "followers": 55712,
+    "engagement_rate": 0.029863,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "300",
+        "minimum_rate": "260"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "650",
+        "minimum_rate": "560"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "1300",
+        "minimum_rate": "1120"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC161",
+    "creator_id": "CR083",
+    "platform": "instagram",
+    "followers": 24774,
+    "engagement_rate": 0.066181,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "200",
+        "minimum_rate": "200"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "475",
+        "minimum_rate": "475"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "650",
+        "minimum_rate": "650"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC162",
+    "creator_id": "CR083",
+    "platform": "youtube",
+    "followers": 357969,
+    "engagement_rate": 0.021646,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "600",
+        "minimum_rate": "600"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "1300",
+        "minimum_rate": "1300"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "2500",
+        "minimum_rate": "2500"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC163",
+    "creator_id": "CR083",
+    "platform": "tiktok",
+    "followers": 18538,
+    "engagement_rate": 0.051236,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "225",
+        "minimum_rate": "225"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC164",
+    "creator_id": "CR084",
+    "platform": "instagram",
+    "followers": 21583,
+    "engagement_rate": 0.047144,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "75",
+        "minimum_rate": "70"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "200",
+        "minimum_rate": "175"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "275",
+        "minimum_rate": "240"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC165",
+    "creator_id": "CR085",
+    "platform": "youtube",
+    "followers": 48820,
+    "engagement_rate": 0.031374,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "250",
+        "minimum_rate": "210"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "550",
+        "minimum_rate": "460"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "1050",
+        "minimum_rate": "875"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC166",
+    "creator_id": "CR086",
+    "platform": "tiktok",
+    "followers": 92057,
+    "engagement_rate": 0.016728,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "500",
+        "minimum_rate": "500"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC167",
+    "creator_id": "CR086",
+    "platform": "youtube",
+    "followers": 8409,
+    "engagement_rate": 0.063506,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "75",
+        "minimum_rate": "75"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "175",
+        "minimum_rate": "175"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "325",
+        "minimum_rate": "325"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC168",
+    "creator_id": "CR086",
+    "platform": "instagram",
+    "followers": 14491,
+    "engagement_rate": 0.048065,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "75",
+        "minimum_rate": "75"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "175",
+        "minimum_rate": "175"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "250",
+        "minimum_rate": "250"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC169",
+    "creator_id": "CR087",
+    "platform": "instagram",
+    "followers": 139864,
+    "engagement_rate": 0.021363,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "200",
+        "minimum_rate": "200"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "500",
+        "minimum_rate": "500"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "650",
+        "minimum_rate": "650"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC170",
+    "creator_id": "CR087",
+    "platform": "youtube",
+    "followers": 1613,
+    "engagement_rate": 0.083817,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "50",
+        "minimum_rate": "50"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "75",
+        "minimum_rate": "75"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "150",
+        "minimum_rate": "150"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC171",
+    "creator_id": "CR087",
+    "platform": "tiktok",
+    "followers": 42196,
+    "engagement_rate": 0.046864,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "350",
+        "minimum_rate": "350"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC172",
+    "creator_id": "CR088",
+    "platform": "youtube",
+    "followers": 62028,
+    "engagement_rate": 0.037326,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "475",
+        "minimum_rate": "385"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "1050",
+        "minimum_rate": "845"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "2000",
+        "minimum_rate": "1605"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC173",
+    "creator_id": "CR088",
+    "platform": "instagram",
+    "followers": 12286,
+    "engagement_rate": 0.036665,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "50",
+        "minimum_rate": "45"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "100",
+        "minimum_rate": "85"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "150",
+        "minimum_rate": "125"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC174",
+    "creator_id": "CR089",
+    "platform": "instagram",
+    "followers": 955194,
+    "engagement_rate": 0.048244,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "1350",
+        "minimum_rate": "1350"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "3400",
+        "minimum_rate": "3400"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "4500",
+        "minimum_rate": "4500"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC175",
+    "creator_id": "CR089",
+    "platform": "tiktok",
+    "followers": 201166,
+    "engagement_rate": 0.054734,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "1450",
+        "minimum_rate": "1450"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC176",
+    "creator_id": "CR090",
+    "platform": "instagram",
+    "followers": 57321,
+    "engagement_rate": 0.060954,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "300",
+        "minimum_rate": "225"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "750",
+        "minimum_rate": "560"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "1000",
+        "minimum_rate": "745"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC177",
+    "creator_id": "CR090",
+    "platform": "tiktok",
+    "followers": 21729,
+    "engagement_rate": 0.025635,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "125",
+        "minimum_rate": "95"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC178",
+    "creator_id": "CR090",
+    "platform": "youtube",
+    "followers": 409607,
+    "engagement_rate": 0.042085,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "1600",
+        "minimum_rate": "1185"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "3500",
+        "minimum_rate": "2595"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "6700",
+        "minimum_rate": "4965"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC179",
+    "creator_id": "CR091",
+    "platform": "instagram",
+    "followers": 97428,
+    "engagement_rate": 0.036566,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "200",
+        "minimum_rate": "200"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "500",
+        "minimum_rate": "500"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "700",
+        "minimum_rate": "700"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC180",
+    "creator_id": "CR091",
+    "platform": "tiktok",
+    "followers": 179683,
+    "engagement_rate": 0.042913,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "1150",
+        "minimum_rate": "1150"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC181",
+    "creator_id": "CR092",
+    "platform": "youtube",
+    "followers": 43894,
+    "engagement_rate": 0.031142,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "200",
+        "minimum_rate": "200"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "400",
+        "minimum_rate": "400"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "800",
+        "minimum_rate": "800"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC182",
+    "creator_id": "CR092",
+    "platform": "instagram",
+    "followers": 36708,
+    "engagement_rate": 0.058884,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "200",
+        "minimum_rate": "200"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "500",
+        "minimum_rate": "500"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "700",
+        "minimum_rate": "700"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC183",
+    "creator_id": "CR093",
+    "platform": "tiktok",
+    "followers": 396779,
+    "engagement_rate": 0.013317,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "1250",
+        "minimum_rate": "970"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC184",
+    "creator_id": "CR093",
+    "platform": "instagram",
+    "followers": 26349,
+    "engagement_rate": 0.056312,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "150",
+        "minimum_rate": "120"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "375",
+        "minimum_rate": "295"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "500",
+        "minimum_rate": "390"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC185",
+    "creator_id": "CR094",
+    "platform": "tiktok",
+    "followers": 71573,
+    "engagement_rate": 0.054383,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "1100",
+        "minimum_rate": "990"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC186",
+    "creator_id": "CR094",
+    "platform": "instagram",
+    "followers": 6785,
+    "engagement_rate": 0.111255,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "50",
+        "minimum_rate": "45"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "125",
+        "minimum_rate": "115"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "175",
+        "minimum_rate": "160"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC187",
+    "creator_id": "CR095",
+    "platform": "instagram",
+    "followers": 65945,
+    "engagement_rate": 0.066206,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "350",
+        "minimum_rate": "275"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "850",
+        "minimum_rate": "665"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "1150",
+        "minimum_rate": "900"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC188",
+    "creator_id": "CR095",
+    "platform": "tiktok",
+    "followers": 22522,
+    "engagement_rate": 0.036518,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "250",
+        "minimum_rate": "200"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC189",
+    "creator_id": "CR095",
+    "platform": "youtube",
+    "followers": 278418,
+    "engagement_rate": 0.06202,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "1800",
+        "minimum_rate": "1410"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "3900",
+        "minimum_rate": "3055"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "7600",
+        "minimum_rate": "5945"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC190",
+    "creator_id": "CR096",
+    "platform": "instagram",
+    "followers": 8581,
+    "engagement_rate": 0.057109,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "50",
+        "minimum_rate": "45"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "100",
+        "minimum_rate": "85"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "125",
+        "minimum_rate": "105"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC191",
+    "creator_id": "CR096",
+    "platform": "tiktok",
+    "followers": 313311,
+    "engagement_rate": 0.040339,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "1500",
+        "minimum_rate": "1245"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC192",
+    "creator_id": "CR097",
+    "platform": "youtube",
+    "followers": 3389,
+    "engagement_rate": 0.048317,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "50",
+        "minimum_rate": "45"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "100",
+        "minimum_rate": "85"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "175",
+        "minimum_rate": "145"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC193",
+    "creator_id": "CR097",
+    "platform": "instagram",
+    "followers": 123332,
+    "engagement_rate": 0.057963,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "450",
+        "minimum_rate": "375"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "1150",
+        "minimum_rate": "950"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "1550",
+        "minimum_rate": "1280"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC194",
+    "creator_id": "CR098",
+    "platform": "tiktok",
+    "followers": 82927,
+    "engagement_rate": 0.042288,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "600",
+        "minimum_rate": "520"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC195",
+    "creator_id": "CR098",
+    "platform": "youtube",
+    "followers": 161843,
+    "engagement_rate": 0.036267,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "550",
+        "minimum_rate": "475"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "1150",
+        "minimum_rate": "990"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "2200",
+        "minimum_rate": "1895"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC196",
+    "creator_id": "CR099",
+    "platform": "tiktok",
+    "followers": 30610,
+    "engagement_rate": 0.049357,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "400",
+        "minimum_rate": "335"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC197",
+    "creator_id": "CR099",
+    "platform": "instagram",
+    "followers": 481801,
+    "engagement_rate": 0.030566,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "950",
+        "minimum_rate": "790"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "2400",
+        "minimum_rate": "2000"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "3200",
+        "minimum_rate": "2665"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC198",
+    "creator_id": "CR100",
+    "platform": "instagram",
+    "followers": 21023,
+    "engagement_rate": 0.058673,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "125",
+        "minimum_rate": "110"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "325",
+        "minimum_rate": "280"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "450",
+        "minimum_rate": "385"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC199",
+    "creator_id": "CR100",
+    "platform": "youtube",
+    "followers": 69700,
+    "engagement_rate": 0.025771,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "325",
+        "minimum_rate": "280"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "700",
+        "minimum_rate": "595"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "1350",
+        "minimum_rate": "1145"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC200",
+    "creator_id": "CR101",
+    "platform": "tiktok",
+    "followers": 5999,
+    "engagement_rate": 0.099154,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "200",
+        "minimum_rate": "180"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC201",
+    "creator_id": "CR101",
+    "platform": "instagram",
+    "followers": 35161,
+    "engagement_rate": 0.040093,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "125",
+        "minimum_rate": "115"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "325",
+        "minimum_rate": "290"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "425",
+        "minimum_rate": "380"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC202",
+    "creator_id": "CR101",
+    "platform": "youtube",
+    "followers": 12285,
+    "engagement_rate": 0.072878,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "125",
+        "minimum_rate": "115"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "250",
+        "minimum_rate": "225"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "475",
+        "minimum_rate": "425"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC203",
+    "creator_id": "CR102",
+    "platform": "youtube",
+    "followers": 62381,
+    "engagement_rate": 0.082765,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "600",
+        "minimum_rate": "425"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "1350",
+        "minimum_rate": "950"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "2600",
+        "minimum_rate": "1825"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC204",
+    "creator_id": "CR102",
+    "platform": "tiktok",
+    "followers": 7330,
+    "engagement_rate": 0.078141,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "225",
+        "minimum_rate": "160"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC205",
+    "creator_id": "CR102",
+    "platform": "instagram",
+    "followers": 48188,
+    "engagement_rate": 0.035361,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "100",
+        "minimum_rate": "75"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "250",
+        "minimum_rate": "180"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "325",
+        "minimum_rate": "230"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC206",
+    "creator_id": "CR103",
+    "platform": "instagram",
+    "followers": 43033,
+    "engagement_rate": 0.036897,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "125",
+        "minimum_rate": "95"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "300",
+        "minimum_rate": "225"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "400",
+        "minimum_rate": "300"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC207",
+    "creator_id": "CR104",
+    "platform": "youtube",
+    "followers": 275551,
+    "engagement_rate": 0.036927,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "1250",
+        "minimum_rate": "1035"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "2700",
+        "minimum_rate": "2235"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "5100",
+        "minimum_rate": "4220"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC208",
+    "creator_id": "CR104",
+    "platform": "tiktok",
+    "followers": 46580,
+    "engagement_rate": 0.101862,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "1300",
+        "minimum_rate": "1075"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC209",
+    "creator_id": "CR105",
+    "platform": "tiktok",
+    "followers": 223821,
+    "engagement_rate": 0.052972,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "1700",
+        "minimum_rate": "1700"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC210",
+    "creator_id": "CR105",
+    "platform": "instagram",
+    "followers": 178469,
+    "engagement_rate": 0.027372,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "250",
+        "minimum_rate": "250"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "650",
+        "minimum_rate": "650"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "850",
+        "minimum_rate": "850"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC211",
+    "creator_id": "CR106",
+    "platform": "youtube",
+    "followers": 25329,
+    "engagement_rate": 0.038724,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "150",
+        "minimum_rate": "125"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "325",
+        "minimum_rate": "265"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "650",
+        "minimum_rate": "530"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC212",
+    "creator_id": "CR107",
+    "platform": "instagram",
+    "followers": 302931,
+    "engagement_rate": 0.040616,
+    "currency": "USD",
+    "available_from": "2027-01-17",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "600",
+        "minimum_rate": "435"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "1450",
+        "minimum_rate": "1050"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "1900",
+        "minimum_rate": "1375"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC213",
+    "creator_id": "CR107",
+    "platform": "youtube",
+    "followers": 9797,
+    "engagement_rate": 0.04416,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "75",
+        "minimum_rate": "55"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "150",
+        "minimum_rate": "110"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "300",
+        "minimum_rate": "220"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC214",
+    "creator_id": "CR108",
+    "platform": "tiktok",
+    "followers": 59083,
+    "engagement_rate": 0.042629,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "500",
+        "minimum_rate": "500"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC215",
+    "creator_id": "CR108",
+    "platform": "instagram",
+    "followers": 27697,
+    "engagement_rate": 0.051048,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "150",
+        "minimum_rate": "150"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "350",
+        "minimum_rate": "350"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "475",
+        "minimum_rate": "475"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC216",
+    "creator_id": "CR109",
+    "platform": "tiktok",
+    "followers": 16907,
+    "engagement_rate": 0.057146,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "225",
+        "minimum_rate": "225"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC217",
+    "creator_id": "CR109",
+    "platform": "youtube",
+    "followers": 34229,
+    "engagement_rate": 0.058454,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "300",
+        "minimum_rate": "300"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "650",
+        "minimum_rate": "650"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "1250",
+        "minimum_rate": "1250"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC218",
+    "creator_id": "CR109",
+    "platform": "instagram",
+    "followers": 68020,
+    "engagement_rate": 0.05393,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "275",
+        "minimum_rate": "275"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "650",
+        "minimum_rate": "650"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "900",
+        "minimum_rate": "900"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC219",
+    "creator_id": "CR110",
+    "platform": "youtube",
+    "followers": 17875,
+    "engagement_rate": 0.05851,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "175",
+        "minimum_rate": "130"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "375",
+        "minimum_rate": "270"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "750",
+        "minimum_rate": "540"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC220",
+    "creator_id": "CR110",
+    "platform": "instagram",
+    "followers": 65849,
+    "engagement_rate": 0.033175,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "125",
+        "minimum_rate": "90"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "325",
+        "minimum_rate": "235"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "425",
+        "minimum_rate": "310"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC221",
+    "creator_id": "CR110",
+    "platform": "tiktok",
+    "followers": 160022,
+    "engagement_rate": 0.055229,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "2100",
+        "minimum_rate": "1510"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC222",
+    "creator_id": "CR111",
+    "platform": "youtube",
+    "followers": 22742,
+    "engagement_rate": 0.032923,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "125",
+        "minimum_rate": "105"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "275",
+        "minimum_rate": "230"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "550",
+        "minimum_rate": "455"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC223",
+    "creator_id": "CR111",
+    "platform": "instagram",
+    "followers": 124219,
+    "engagement_rate": 0.043946,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "425",
+        "minimum_rate": "355"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "1100",
+        "minimum_rate": "910"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "1450",
+        "minimum_rate": "1200"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC224",
+    "creator_id": "CR112",
+    "platform": "tiktok",
+    "followers": 122805,
+    "engagement_rate": 0.031664,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "750",
+        "minimum_rate": "675"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC225",
+    "creator_id": "CR112",
+    "platform": "instagram",
+    "followers": 114114,
+    "engagement_rate": 0.046613,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "375",
+        "minimum_rate": "340"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "900",
+        "minimum_rate": "805"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "1200",
+        "minimum_rate": "1075"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC226",
+    "creator_id": "CR113",
+    "platform": "instagram",
+    "followers": 111511,
+    "engagement_rate": 0.031659,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "175",
+        "minimum_rate": "145"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "450",
+        "minimum_rate": "375"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "600",
+        "minimum_rate": "500"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC227",
+    "creator_id": "CR113",
+    "platform": "tiktok",
+    "followers": 179620,
+    "engagement_rate": 0.046227,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "1150",
+        "minimum_rate": "955"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC228",
+    "creator_id": "CR114",
+    "platform": "tiktok",
+    "followers": 31021,
+    "engagement_rate": 0.055769,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "425",
+        "minimum_rate": "355"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC229",
+    "creator_id": "CR115",
+    "platform": "instagram",
+    "followers": 82617,
+    "engagement_rate": 0.042132,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "225",
+        "minimum_rate": "185"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "550",
+        "minimum_rate": "445"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "750",
+        "minimum_rate": "605"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC230",
+    "creator_id": "CR115",
+    "platform": "tiktok",
+    "followers": 21631,
+    "engagement_rate": 0.048372,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "225",
+        "minimum_rate": "185"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC231",
+    "creator_id": "CR116",
+    "platform": "instagram",
+    "followers": 16622,
+    "engagement_rate": 0.032904,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "50",
+        "minimum_rate": "45"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "125",
+        "minimum_rate": "110"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "175",
+        "minimum_rate": "155"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC232",
+    "creator_id": "CR116",
+    "platform": "youtube",
+    "followers": 6040,
+    "engagement_rate": 0.076806,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "75",
+        "minimum_rate": "65"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "200",
+        "minimum_rate": "175"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "375",
+        "minimum_rate": "325"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC233",
+    "creator_id": "CR116",
+    "platform": "tiktok",
+    "followers": 21275,
+    "engagement_rate": 0.069302,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "325",
+        "minimum_rate": "285"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC234",
+    "creator_id": "CR117",
+    "platform": "youtube",
+    "followers": 18649,
+    "engagement_rate": 0.054707,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "150",
+        "minimum_rate": "150"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "300",
+        "minimum_rate": "300"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "600",
+        "minimum_rate": "600"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC235",
+    "creator_id": "CR117",
+    "platform": "tiktok",
+    "followers": 171011,
+    "engagement_rate": 0.028362,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "1000",
+        "minimum_rate": "1000"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC236",
+    "creator_id": "CR117",
+    "platform": "instagram",
+    "followers": 33135,
+    "engagement_rate": 0.052386,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "150",
+        "minimum_rate": "150"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "350",
+        "minimum_rate": "350"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "475",
+        "minimum_rate": "475"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC237",
+    "creator_id": "CR118",
+    "platform": "youtube",
+    "followers": 169422,
+    "engagement_rate": 0.040648,
+    "currency": "USD",
+    "available_from": "2027-01-17",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "1000",
+        "minimum_rate": "810"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "2100",
+        "minimum_rate": "1700"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "4100",
+        "minimum_rate": "3320"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC238",
+    "creator_id": "CR118",
+    "platform": "tiktok",
+    "followers": 55393,
+    "engagement_rate": 0.021513,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "225",
+        "minimum_rate": "185"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC239",
+    "creator_id": "CR118",
+    "platform": "instagram",
+    "followers": 104660,
+    "engagement_rate": 0.018725,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "200",
+        "minimum_rate": "165"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "475",
+        "minimum_rate": "385"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "650",
+        "minimum_rate": "530"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC240",
+    "creator_id": "CR119",
+    "platform": "youtube",
+    "followers": 186571,
+    "engagement_rate": 0.053614,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "950",
+        "minimum_rate": "725"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "2100",
+        "minimum_rate": "1600"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "4100",
+        "minimum_rate": "3120"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC241",
+    "creator_id": "CR120",
+    "platform": "tiktok",
+    "followers": 74916,
+    "engagement_rate": 0.027999,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "500",
+        "minimum_rate": "360"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC242",
+    "creator_id": "CR120",
+    "platform": "youtube",
+    "followers": 9261,
+    "engagement_rate": 0.076333,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "200",
+        "minimum_rate": "145"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "450",
+        "minimum_rate": "325"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "850",
+        "minimum_rate": "610"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC243",
+    "creator_id": "CR120",
+    "platform": "instagram",
+    "followers": 33351,
+    "engagement_rate": 0.048637,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "125",
+        "minimum_rate": "90"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "300",
+        "minimum_rate": "215"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "400",
+        "minimum_rate": "290"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC244",
+    "creator_id": "CR121",
+    "platform": "tiktok",
+    "followers": 34342,
+    "engagement_rate": 0.036053,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "275",
+        "minimum_rate": "200"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC245",
+    "creator_id": "CR121",
+    "platform": "youtube",
+    "followers": 12853,
+    "engagement_rate": 0.079625,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "275",
+        "minimum_rate": "200"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "600",
+        "minimum_rate": "440"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "1200",
+        "minimum_rate": "875"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC246",
+    "creator_id": "CR121",
+    "platform": "instagram",
+    "followers": 25621,
+    "engagement_rate": 0.070226,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "200",
+        "minimum_rate": "150"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "475",
+        "minimum_rate": "345"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "650",
+        "minimum_rate": "475"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC247",
+    "creator_id": "CR122",
+    "platform": "youtube",
+    "followers": 38530,
+    "engagement_rate": 0.049608,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "350",
+        "minimum_rate": "295"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "750",
+        "minimum_rate": "635"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "1400",
+        "minimum_rate": "1180"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC248",
+    "creator_id": "CR122",
+    "platform": "tiktok",
+    "followers": 46475,
+    "engagement_rate": 0.036961,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "450",
+        "minimum_rate": "380"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC249",
+    "creator_id": "CR123",
+    "platform": "instagram",
+    "followers": 92867,
+    "engagement_rate": 0.053194,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "300",
+        "minimum_rate": "250"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "750",
+        "minimum_rate": "620"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "1000",
+        "minimum_rate": "825"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC250",
+    "creator_id": "CR124",
+    "platform": "tiktok",
+    "followers": 40569,
+    "engagement_rate": 0.045756,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "350",
+        "minimum_rate": "285"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC251",
+    "creator_id": "CR125",
+    "platform": "youtube",
+    "followers": 34337,
+    "engagement_rate": 0.047217,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "300",
+        "minimum_rate": "300"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "650",
+        "minimum_rate": "650"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "1250",
+        "minimum_rate": "1250"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC252",
+    "creator_id": "CR125",
+    "platform": "instagram",
+    "followers": 22273,
+    "engagement_rate": 0.046876,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "75",
+        "minimum_rate": "75"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "225",
+        "minimum_rate": "225"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "275",
+        "minimum_rate": "275"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC253",
+    "creator_id": "CR125",
+    "platform": "tiktok",
+    "followers": 35672,
+    "engagement_rate": 0.047469,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "350",
+        "minimum_rate": "350"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC254",
+    "creator_id": "CR126",
+    "platform": "instagram",
+    "followers": 127814,
+    "engagement_rate": 0.019653,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "200",
+        "minimum_rate": "170"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "550",
+        "minimum_rate": "470"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "700",
+        "minimum_rate": "595"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC255",
+    "creator_id": "CR127",
+    "platform": "instagram",
+    "followers": 134670,
+    "engagement_rate": 0.034312,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "375",
+        "minimum_rate": "325"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "900",
+        "minimum_rate": "770"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "1200",
+        "minimum_rate": "1025"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC256",
+    "creator_id": "CR127",
+    "platform": "youtube",
+    "followers": 14709,
+    "engagement_rate": 0.069343,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "150",
+        "minimum_rate": "130"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "350",
+        "minimum_rate": "300"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "700",
+        "minimum_rate": "600"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC257",
+    "creator_id": "CR127",
+    "platform": "tiktok",
+    "followers": 10738,
+    "engagement_rate": 0.056578,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "175",
+        "minimum_rate": "150"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC258",
+    "creator_id": "CR128",
+    "platform": "tiktok",
+    "followers": 8494,
+    "engagement_rate": 0.051629,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "125",
+        "minimum_rate": "105"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC259",
+    "creator_id": "CR129",
+    "platform": "tiktok",
+    "followers": 73838,
+    "engagement_rate": 0.079867,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "1150",
+        "minimum_rate": "1030"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC260",
+    "creator_id": "CR129",
+    "platform": "instagram",
+    "followers": 7790,
+    "engagement_rate": 0.058891,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "50",
+        "minimum_rate": "45"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "100",
+        "minimum_rate": "90"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "125",
+        "minimum_rate": "115"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC261",
+    "creator_id": "CR130",
+    "platform": "youtube",
+    "followers": 16900,
+    "engagement_rate": 0.050919,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "200",
+        "minimum_rate": "165"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "400",
+        "minimum_rate": "330"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "800",
+        "minimum_rate": "655"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC262",
+    "creator_id": "CR130",
+    "platform": "instagram",
+    "followers": 176663,
+    "engagement_rate": 0.017193,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "225",
+        "minimum_rate": "185"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "550",
+        "minimum_rate": "450"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "750",
+        "minimum_rate": "615"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC263",
+    "creator_id": "CR131",
+    "platform": "tiktok",
+    "followers": 7823,
+    "engagement_rate": 0.070176,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "150",
+        "minimum_rate": "125"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC264",
+    "creator_id": "CR131",
+    "platform": "instagram",
+    "followers": 54090,
+    "engagement_rate": 0.045975,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "175",
+        "minimum_rate": "145"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "450",
+        "minimum_rate": "370"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "600",
+        "minimum_rate": "495"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC265",
+    "creator_id": "CR131",
+    "platform": "youtube",
+    "followers": 179324,
+    "engagement_rate": 0.023126,
+    "currency": "USD",
+    "available_from": "2027-01-17",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "550",
+        "minimum_rate": "450"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "1200",
+        "minimum_rate": "985"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "2300",
+        "minimum_rate": "1885"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC266",
+    "creator_id": "CR132",
+    "platform": "tiktok",
+    "followers": 269397,
+    "engagement_rate": 0.033055,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "1200",
+        "minimum_rate": "905"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC267",
+    "creator_id": "CR132",
+    "platform": "youtube",
+    "followers": 35555,
+    "engagement_rate": 0.086812,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "425",
+        "minimum_rate": "325"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "900",
+        "minimum_rate": "680"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "1750",
+        "minimum_rate": "1320"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC268",
+    "creator_id": "CR133",
+    "platform": "tiktok",
+    "followers": 30157,
+    "engagement_rate": 0.067617,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "550",
+        "minimum_rate": "490"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC269",
+    "creator_id": "CR133",
+    "platform": "youtube",
+    "followers": 118806,
+    "engagement_rate": 0.065047,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "950",
+        "minimum_rate": "840"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "2000",
+        "minimum_rate": "1765"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "3900",
+        "minimum_rate": "3445"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC270",
+    "creator_id": "CR134",
+    "platform": "tiktok",
+    "followers": 10319,
+    "engagement_rate": 0.030097,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "50",
+        "minimum_rate": "45"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC271",
+    "creator_id": "CR134",
+    "platform": "instagram",
+    "followers": 153807,
+    "engagement_rate": 0.016934,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "175",
+        "minimum_rate": "155"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "425",
+        "minimum_rate": "375"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "550",
+        "minimum_rate": "485"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC272",
+    "creator_id": "CR134",
+    "platform": "youtube",
+    "followers": 3845,
+    "engagement_rate": 0.062904,
+    "currency": "USD",
+    "available_from": "2027-01-17",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "75",
+        "minimum_rate": "70"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "150",
+        "minimum_rate": "135"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "300",
+        "minimum_rate": "265"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC273",
+    "creator_id": "CR135",
+    "platform": "instagram",
+    "followers": 183034,
+    "engagement_rate": 0.048504,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "400",
+        "minimum_rate": "400"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "1000",
+        "minimum_rate": "1000"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "1350",
+        "minimum_rate": "1350"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC274",
+    "creator_id": "CR135",
+    "platform": "tiktok",
+    "followers": 35644,
+    "engagement_rate": 0.051958,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "500",
+        "minimum_rate": "500"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC275",
+    "creator_id": "CR136",
+    "platform": "youtube",
+    "followers": 37329,
+    "engagement_rate": 0.080009,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "650",
+        "minimum_rate": "560"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "1450",
+        "minimum_rate": "1250"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "2800",
+        "minimum_rate": "2415"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC276",
+    "creator_id": "CR136",
+    "platform": "tiktok",
+    "followers": 85565,
+    "engagement_rate": 0.048721,
+    "currency": "USD",
+    "available_from": "2027-01-17",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "700",
+        "minimum_rate": "605"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC277",
+    "creator_id": "CR137",
+    "platform": "youtube",
+    "followers": 42862,
+    "engagement_rate": 0.050619,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "325",
+        "minimum_rate": "265"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "750",
+        "minimum_rate": "610"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "1400",
+        "minimum_rate": "1135"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC278",
+    "creator_id": "CR138",
+    "platform": "youtube",
+    "followers": 52479,
+    "engagement_rate": 0.042873,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "350",
+        "minimum_rate": "310"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "800",
+        "minimum_rate": "705"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "1500",
+        "minimum_rate": "1320"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC279",
+    "creator_id": "CR138",
+    "platform": "tiktok",
+    "followers": 7874,
+    "engagement_rate": 0.059012,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "150",
+        "minimum_rate": "135"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC280",
+    "creator_id": "CR139",
+    "platform": "instagram",
+    "followers": 33451,
+    "engagement_rate": 0.063268,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "175",
+        "minimum_rate": "155"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "425",
+        "minimum_rate": "370"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "550",
+        "minimum_rate": "480"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC281",
+    "creator_id": "CR139",
+    "platform": "tiktok",
+    "followers": 36319,
+    "engagement_rate": 0.034196,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "325",
+        "minimum_rate": "285"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC282",
+    "creator_id": "CR140",
+    "platform": "instagram",
+    "followers": 172879,
+    "engagement_rate": 0.016874,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "275",
+        "minimum_rate": "275"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "650",
+        "minimum_rate": "650"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "900",
+        "minimum_rate": "900"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC283",
+    "creator_id": "CR140",
+    "platform": "youtube",
+    "followers": 18548,
+    "engagement_rate": 0.073377,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "325",
+        "minimum_rate": "325"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "700",
+        "minimum_rate": "700"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "1350",
+        "minimum_rate": "1350"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC284",
+    "creator_id": "CR141",
+    "platform": "tiktok",
+    "followers": 11984,
+    "engagement_rate": 0.062215,
+    "currency": "USD",
+    "available_from": "2026-12-21",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "225",
+        "minimum_rate": "185"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC285",
+    "creator_id": "CR142",
+    "platform": "instagram",
+    "followers": 47371,
+    "engagement_rate": 0.035063,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "150",
+        "minimum_rate": "120"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "350",
+        "minimum_rate": "275"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "475",
+        "minimum_rate": "375"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC286",
+    "creator_id": "CR143",
+    "platform": "youtube",
+    "followers": 54935,
+    "engagement_rate": 0.037057,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "300",
+        "minimum_rate": "265"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "700",
+        "minimum_rate": "620"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "1300",
+        "minimum_rate": "1145"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC287",
+    "creator_id": "CR143",
+    "platform": "instagram",
+    "followers": 25935,
+    "engagement_rate": 0.042697,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "100",
+        "minimum_rate": "90"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "225",
+        "minimum_rate": "200"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "300",
+        "minimum_rate": "265"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC288",
+    "creator_id": "CR144",
+    "platform": "instagram",
+    "followers": 29932,
+    "engagement_rate": 0.035503,
+    "currency": "USD",
+    "available_from": "2027-01-17",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "150",
+        "minimum_rate": "115"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "350",
+        "minimum_rate": "270"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "475",
+        "minimum_rate": "365"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC289",
+    "creator_id": "CR145",
+    "platform": "tiktok",
+    "followers": 131544,
+    "engagement_rate": 0.017041,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "650",
+        "minimum_rate": "650"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC290",
+    "creator_id": "CR145",
+    "platform": "youtube",
+    "followers": 24945,
+    "engagement_rate": 0.042168,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "225",
+        "minimum_rate": "225"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "475",
+        "minimum_rate": "475"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "900",
+        "minimum_rate": "900"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC291",
+    "creator_id": "CR146",
+    "platform": "youtube",
+    "followers": 75934,
+    "engagement_rate": 0.040075,
+    "currency": "USD",
+    "available_from": "2026-12-25",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "500",
+        "minimum_rate": "355"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "1100",
+        "minimum_rate": "780"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "2200",
+        "minimum_rate": "1560"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC292",
+    "creator_id": "CR146",
+    "platform": "instagram",
+    "followers": 565977,
+    "engagement_rate": 0.02841,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "850",
+        "minimum_rate": "605"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "2100",
+        "minimum_rate": "1490"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "2900",
+        "minimum_rate": "2055"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC293",
+    "creator_id": "CR147",
+    "platform": "youtube",
+    "followers": 42919,
+    "engagement_rate": 0.044313,
+    "currency": "USD",
+    "available_from": "2027-01-17",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "300",
+        "minimum_rate": "270"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "650",
+        "minimum_rate": "585"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "1300",
+        "minimum_rate": "1170"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC294",
+    "creator_id": "CR148",
+    "platform": "tiktok",
+    "followers": 44864,
+    "engagement_rate": 0.040451,
+    "currency": "USD",
+    "available_from": "2027-01-17",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "375",
+        "minimum_rate": "340"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC295",
+    "creator_id": "CR148",
+    "platform": "youtube",
+    "followers": 53197,
+    "engagement_rate": 0.067523,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "600",
+        "minimum_rate": "540"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "1300",
+        "minimum_rate": "1170"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "2500",
+        "minimum_rate": "2250"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC296",
+    "creator_id": "CR148",
+    "platform": "instagram",
+    "followers": 37811,
+    "engagement_rate": 0.086283,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "250",
+        "minimum_rate": "225"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "650",
+        "minimum_rate": "585"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "850",
+        "minimum_rate": "765"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC297",
+    "creator_id": "CR149",
+    "platform": "tiktok",
+    "followers": 40829,
+    "engagement_rate": 0.026735,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "250",
+        "minimum_rate": "210"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC298",
+    "creator_id": "CR149",
+    "platform": "youtube",
+    "followers": 94072,
+    "engagement_rate": 0.056281,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "short",
+        "asking_rate": "550",
+        "minimum_rate": "455"
+      },
+      {
+        "deliverable": "integration",
+        "asking_rate": "1250",
+        "minimum_rate": "1030"
+      },
+      {
+        "deliverable": "dedicated_video",
+        "asking_rate": "2400",
+        "minimum_rate": "1975"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC299",
+    "creator_id": "CR150",
+    "platform": "instagram",
+    "followers": 23385,
+    "engagement_rate": 0.063441,
+    "currency": "USD",
+    "available_from": "2027-01-01",
+    "rate_cards": [
+      {
+        "deliverable": "story",
+        "asking_rate": "125",
+        "minimum_rate": "100"
+      },
+      {
+        "deliverable": "post",
+        "asking_rate": "350",
+        "minimum_rate": "275"
+      },
+      {
+        "deliverable": "reel",
+        "asking_rate": "450",
+        "minimum_rate": "355"
+      }
+    ]
+  },
+  {
+    "account_id": "ACC300",
+    "creator_id": "CR150",
+    "platform": "tiktok",
+    "followers": 83512,
+    "engagement_rate": 0.091666,
+    "currency": "USD",
+    "available_from": "2026-12-18",
+    "rate_cards": [
+      {
+        "deliverable": "video",
+        "asking_rate": "850",
+        "minimum_rate": "665"
+      }
+    ]
+  }
+]

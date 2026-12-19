@@ -1,0 +1,4034 @@
+[
+  {
+    "reply_id": "REP029",
+    "campaign_id": "CMP008",
+    "message": "This sounds amazing! I'm totally down for the Wealth Growth Tracker collab. The rate works perfectly for me. When do you want to hop on a call to brainstorm?",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly agrees to the collaboration ('totally down') and confirms the existing rate works perfectly, indicating acceptance of the offer without proposing alternative commercial terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 23.546
+  },
+  {
+    "reply_id": "REP030",
+    "campaign_id": "CMP008",
+    "message": "Thank you so much for considering me for this project. Unfortunately, the proposed compensation is a bit lower than what I require for YouTube Shorts at the moment, so I will have to decline. Best of luck with the launch.",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states 'I will have to decline' because the compensation is lower than required, without proposing a specific alternative rate."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 13.704
+  },
+  {
+    "reply_id": "REP031",
+    "campaign_id": "CMP008",
+    "message": "Hey there, thanks for the invite. I'd love to help with the launch, but I'm looking at $7900 for this deliverable. Let me know if we can make that work!",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": "7900",
+      "currency": "USD"
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": "7900",
+      "currency": "USD",
+      "reasoning": "The creator expresses interest in the collaboration but explicitly proposes a specific compensation amount of $7900 for the deliverable, indicating a counteroffer rather than an acceptance of the original terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 32.509
+  },
+  {
+    "reply_id": "REP032",
+    "campaign_id": "CMP008",
+    "message": "Hey! This looks like a fun project. Quick question before we dive in though\u2014how are you handling usage rights for the Short? Just wanna know if you're planning on whitelisting or running ads. Thanks!",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator expresses interest but explicitly requests additional information regarding usage rights and ad usage before proceeding. There is no acceptance, rejection, or proposal of alternative compensation terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 21.048
+  },
+  {
+    "reply_id": "REP037",
+    "campaign_id": "CMP010",
+    "message": "Thank you for sharing these details. I am pleased to confirm my availability for the campaign within the specified dates and accept the proposed compensation. Please send over the agreement when ready.",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they 'accept the proposed compensation' and confirms availability, indicating agreement to the existing offer without proposing alternative terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 20.921
+  },
+  {
+    "reply_id": "REP038",
+    "campaign_id": "CMP010",
+    "message": "Hey! Thanks for thinking of me. I'm actually fully booked during that window, so I'll have to pass this time. Hope it goes well!",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they are fully booked and will have to pass on the opportunity, indicating a decline."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 18.991
+  },
+  {
+    "reply_id": "REP039",
+    "campaign_id": "CMP010",
+    "message": "Thank you for the opportunity. I'd love to collaborate, but would it be possible to adjust the compensation to $5,550 USD? Please let me know if this is feasible.",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": "5550",
+      "currency": "USD"
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": "5550",
+      "currency": "USD",
+      "reasoning": "The creator expresses interest in collaborating but explicitly requests an adjustment to the compensation amount to $5,550 USD, constituting a counteroffer."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 24.88
+  },
+  {
+    "reply_id": "REP040",
+    "campaign_id": "CMP010",
+    "message": "Hey! This sounds cool. Quick question though\u2014are there any exclusivity rules I need to know about before we proceed?",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator expresses interest but explicitly asks a question about exclusivity rules before proceeding, requesting additional information without proposing alternative terms or accepting/rejecting the offer."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 19.044
+  },
+  {
+    "reply_id": "REP045",
+    "campaign_id": "CMP012",
+    "message": "Hey! This sounds super cool. I'm definitely down for the Lumina Strips tutorial. The $450 works for me, so just let me know what's next!",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they are 'definitely down' and confirms that the existing offer of $450 works for them, indicating acceptance without requesting new terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 29.416
+  },
+  {
+    "reply_id": "REP046",
+    "campaign_id": "CMP012",
+    "message": "Thanks so much for the offer! I actually have an existing partnership with a competitor in the lighting niche, so I'll have to pass this time. Best of luck!",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they need to 'pass this time' due to an existing partnership with a competitor, indicating a decline of the opportunity."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 15.454
+  },
+  {
+    "reply_id": "REP047",
+    "campaign_id": "CMP012",
+    "message": "I really like the idea for the TikTok tutorial. My standard rate for this kind of deliverable is $575 USD though. Is there any flexibility to meet that number?",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": "575",
+      "currency": "USD"
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": "575",
+      "currency": "USD",
+      "reasoning": "The creator expresses interest in the campaign but explicitly states a standard rate of $575 USD and asks if there is flexibility to meet that number, which constitutes a proposal for different compensation terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 22.549
+  },
+  {
+    "reply_id": "REP048",
+    "campaign_id": "CMP012",
+    "message": "Hey, thanks for hitting me up! Just wondering about the payment schedule\u2014do you guys pay upfront or after the video goes live?",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator is requesting additional information regarding the payment schedule (upfront vs. after publication) without accepting, rejecting, or proposing alternative compensation terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 17.792
+  },
+  {
+    "reply_id": "REP049",
+    "campaign_id": "CMP013",
+    "message": "This sounds awesome, definitely something my audience would love. I'm happy to move forward with the Premium Dashboard launch. Just let me know what you need from me to get the ball rolling!",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator expresses enthusiasm and explicitly states they are happy to move forward with the campaign, indicating agreement to the existing offer without requesting changes to terms or compensation."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 16.196
+  },
+  {
+    "reply_id": "REP050",
+    "campaign_id": "CMP013",
+    "message": "Thank you for reaching out regarding the VaultFlow campaign. While I appreciate the opportunity, I don't think this is the right fit for my channel at this time. I wish you the best with the launch.",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states that the opportunity is not the right fit for their channel at this time and wishes the company well, indicating a clear decline of the offer without proposing alternative terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 11.432
+  },
+  {
+    "reply_id": "REP051",
+    "campaign_id": "CMP013",
+    "message": "Hey, this looks super cool and I'd love to help launch the Premium Dashboard. That said, my rate for this kind of integration is usually around $16,300 USD. Let me know if that works for you and we can make it happen!",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": "16300",
+      "currency": "USD"
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": "16300",
+      "currency": "USD",
+      "reasoning": "The creator expresses interest but introduces a specific rate of $16,300 USD as their standard for this integration, asking if that works to proceed, which constitutes a counteroffer."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 16.254
+  },
+  {
+    "reply_id": "REP052",
+    "campaign_id": "CMP013",
+    "message": "Thanks for sending this over! The Premium Dashboard launch sounds interesting. Before we move forward, I was wondering how much flexibility there is on the creative side? I like to keep my content authentic to my usual style.",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator is requesting additional information regarding creative flexibility before deciding to move forward. They have not accepted, rejected, or proposed alternative compensation terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 15.157
+  },
+  {
+    "reply_id": "REP053",
+    "campaign_id": "CMP014",
+    "message": "Yes! I'd love to partner on this. The travel fund concept is perfect for my channel. Send over the details!",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states 'Yes! I'd love to partner on this,' confirming agreement to the opportunity. There are no requests for different compensation or terms, classifying this as an acceptance."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 21.307
+  },
+  {
+    "reply_id": "REP054",
+    "campaign_id": "CMP014",
+    "message": "Thank you for considering me for the VaultFlow Travel Fund campaign. Unfortunately, I won't be able to participate at this time. Best of luck with the initiative.",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly declines the opportunity by stating they won't be able to participate at this time."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 16.21
+  },
+  {
+    "reply_id": "REP055",
+    "campaign_id": "CMP014",
+    "message": "I'm interested in the travel tutorial concept, though I was wondering if there might be some flexibility in the budget? I'd be comfortable moving forward at $625 USD. Let me know if that's possible.",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": "625",
+      "currency": "USD"
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": "625",
+      "currency": "USD",
+      "reasoning": "The creator expresses interest but requests budget flexibility and explicitly conditions moving forward on a specific compensation amount of $625 USD, which constitutes a proposal of different commercial terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 16.991
+  },
+  {
+    "reply_id": "REP056",
+    "campaign_id": "CMP014",
+    "message": "This sounds like such a fun campaign! I'm definitely interested. Quick question though\u2014how many rounds of revisions are included in the agreement? Just want to make sure we're aligned on the workflow!",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator expresses interest but explicitly requests additional information regarding the number of revision rounds included in the agreement without proposing alternative compensation or confirming acceptance."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 11.408
+  },
+  {
+    "reply_id": "REP057",
+    "campaign_id": "CMP015",
+    "message": "This sounds amazing! I'd love to partner with Nexus Pay on this. The terms work perfectly for me. What are the next steps to get this rolling?",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states 'I'd love to partner' and confirms 'The terms work perfectly for me,' which constitutes a clear agreement to the existing offer. The question regarding next steps is logistical and does not change the commercial intent of acceptance."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 11.106
+  },
+  {
+    "reply_id": "REP058",
+    "campaign_id": "CMP015",
+    "message": "I really appreciate you reaching out and I'm a huge fan of what Nexus Pay is doing! However, the proposed rate doesn't quite align with my current pricing structure for this type of deliverable. Thanks so much for thinking of me though!",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator states that the proposed rate does not align with their pricing structure and closes with a thank you message, indicating a decline of the current offer without proposing alternative compensation or asking further questions."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 31.758
+  },
+  {
+    "reply_id": "REP059",
+    "campaign_id": "CMP015",
+    "message": "Thank you for the opportunity. While I am interested in collaborating, my rate for this scope of work is $25,300 USD. Please let me know if this aligns with your budget.",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": "25300",
+      "currency": "USD"
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": "25300",
+      "currency": "USD",
+      "reasoning": "The creator expresses interest in collaborating but explicitly states their required rate is $25,300 USD, proposing specific compensation terms rather than accepting an existing offer."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 12.423
+  },
+  {
+    "reply_id": "REP060",
+    "campaign_id": "CMP015",
+    "message": "Hey! This looks cool. Quick question though \u2013 does the fee include usage rights for ads or is it just organic story placement? Let me know!",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator expresses interest but explicitly asks a clarifying question regarding the scope of the fee (usage rights vs. organic placement) before making a decision. There is no acceptance, rejection, or proposal of alternative compensation terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 19.224
+  },
+  {
+    "reply_id": "REP065",
+    "campaign_id": "CMP017",
+    "message": "Hi there, thanks for reaching out. The $800 fee works for me. Let me know what the next steps are.",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states that the $800 fee works for them, indicating acceptance of the existing offer. According to the classification rules, when the intent is accept, proposed_rate and currency must be null even if an existing compensation amount is mentioned."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 9.34
+  },
+  {
+    "reply_id": "REP066",
+    "campaign_id": "CMP017",
+    "message": "Hey! Appreciate you thinking of me. Honestly, rare ingredients aren't really my vibe so I'm going to pass on this one. Best of luck with the campaign!",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states 'I'm going to pass on this one', which is a clear decline of the opportunity."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 14.204
+  },
+  {
+    "reply_id": "REP067",
+    "campaign_id": "CMP017",
+    "message": "Thank you so much for considering me for this campaign. I'd love to collaborate, but my rate for this deliverable is $975 USD. Let me know if that works for you.",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": "975",
+      "currency": "USD"
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": "975",
+      "currency": "USD",
+      "reasoning": "The creator expresses interest in collaborating but explicitly states their own rate for the deliverable ($975 USD), indicating a proposal for different compensation terms than originally offered."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 12.238
+  },
+  {
+    "reply_id": "REP068",
+    "campaign_id": "CMP017",
+    "message": "Hello, thank you for sending this over. Before we proceed, could you clarify how many rounds of revisions are included in this agreement?",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator is requesting clarification on the number of revision rounds included in the agreement before proceeding, without accepting, rejecting, or proposing alternative compensation terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 9.143
+  },
+  {
+    "reply_id": "REP069",
+    "campaign_id": "CMP018",
+    "message": "This sounds like a great fit for my channel. I'm available during those dates. Just send over the contract whenever you're ready.",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator expresses enthusiasm for the opportunity, confirms availability for the proposed dates, and requests the contract, indicating agreement to proceed with the existing offer without negotiating terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 10.574
+  },
+  {
+    "reply_id": "REP070",
+    "campaign_id": "CMP018",
+    "message": "Wow, this campaign looks amazing! I'd normally jump at this, but I'm actually fully booked during those dates. Hope we can work together another time!",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator declines the opportunity due to scheduling conflicts ('fully booked during those dates'), despite expressing interest in the campaign."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 13.699
+  },
+  {
+    "reply_id": "REP071",
+    "campaign_id": "CMP018",
+    "message": "I am so excited about this concept! To make this work, I'd need to adjust the fee to $6050 USD. Let me know if we can make that happen!",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": "6050",
+      "currency": "USD"
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": "6050",
+      "currency": "USD",
+      "reasoning": "The creator expresses interest in the concept but explicitly states a need to adjust the fee to $6050 USD, which constitutes a proposal for different compensation terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 13.601
+  },
+  {
+    "reply_id": "REP072",
+    "campaign_id": "CMP018",
+    "message": "Thanks for reaching out. Is there any flexibility on the budget for this project?",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator is inquiring about budget flexibility without explicitly proposing a new rate or accepting/rejecting the current offer."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 14.915
+  },
+  {
+    "reply_id": "REP073",
+    "campaign_id": "CMP019",
+    "message": "Hey! Thanks for reaching out. We're down for this and the $11,900 rate works perfectly. Just let us know what you need from us to get started.",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly agrees to the opportunity ('We're down for this') and confirms the existing rate works perfectly. This indicates acceptance of the current offer rather than a counteroffer, so proposed_rate and currency are null."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 14.51
+  },
+  {
+    "reply_id": "REP074",
+    "campaign_id": "CMP019",
+    "message": "Hey! Appreciate you thinking of us. We're actually locked into a partnership with another controller brand at the moment, so we'll have to pass on this one. Good luck with the launch though!",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they will 'pass on this one' due to an existing partnership with another brand, indicating a decline of the offer."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 13.233
+  },
+  {
+    "reply_id": "REP075",
+    "campaign_id": "CMP019",
+    "message": "Hey team! Thanks for the offer, the Elite Controller looks awesome. We'd love to collaborate, but for a TikTok integration like this, our rate is usually around $15,900 USD. Let me know if that works for you and we can move forward!",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": "15900",
+      "currency": "USD"
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": "15900",
+      "currency": "USD",
+      "reasoning": "The creator expresses interest in collaborating but specifies a standard rate of $15,900 USD for the TikTok integration, conditionally moving forward based on acceptance of this new compensation amount."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 18.585
+  },
+  {
+    "reply_id": "REP076",
+    "campaign_id": "CMP019",
+    "message": "Hey! This sounds like a fun campaign. Quick question before we commit though\u2014how many rounds of revisions are included in the deal? Just want to make sure we're aligned on that.",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator expresses interest but explicitly states they have a question before committing. They are asking about revision rounds, which is a request for information without proposing alternative commercial terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 14.495
+  },
+  {
+    "reply_id": "REP077",
+    "campaign_id": "CMP020",
+    "message": "Hey there! Thanks for reaching out. We'd be happy to feature the Immersive Headset in a YouTube short. The timeline and compensation sound good to us. What are the next steps to get this booked?",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly agrees to the offer by stating the compensation and timeline sound good and confirms willingness to feature the product. The inquiry about next steps is procedural and does not change the commercial intent to a question."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 17.088
+  },
+  {
+    "reply_id": "REP078",
+    "campaign_id": "CMP020",
+    "message": "Thank you for contacting us regarding this opportunity. Unfortunately, we are currently engaged in an exclusive partnership with another headset manufacturer, so we are unable to proceed with this campaign. We appreciate your understanding.",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they are unable to proceed with the campaign due to an exclusive partnership with another manufacturer, which constitutes a decline of the opportunity."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 14.791
+  },
+  {
+    "reply_id": "REP079",
+    "campaign_id": "CMP020",
+    "message": "Thank you for the invitation to collaborate. We are interested in featuring the Immersive Headset, however, our standard rate for this deliverable is $2,300 USD. Please let us know if this adjustment is feasible within your budget.",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": "2300",
+      "currency": "USD"
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": "2300",
+      "currency": "USD",
+      "reasoning": "The creator expresses interest in the collaboration but explicitly states a different standard rate of $2,300 USD, requesting confirmation if this adjustment is feasible, which constitutes a counteroffer on compensation."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 18.367
+  },
+  {
+    "reply_id": "REP080",
+    "campaign_id": "CMP020",
+    "message": "Thank you for reaching out with this opportunity. Could you please clarify if there are any exclusivity requirements associated with this campaign? We want to ensure we can fully comply with your guidelines.",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator is requesting clarification regarding exclusivity requirements associated with the campaign without accepting, rejecting, or proposing alternative terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 11.847
+  },
+  {
+    "reply_id": "REP081",
+    "campaign_id": "CMP021",
+    "message": "Hey team! Love this concept. I'm totally in for the SwiftClick collab. $1,250 works perfectly. Send over the details!",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they are 'totally in' and confirms that the mentioned amount '$1,250 works perfectly', indicating acceptance of the existing offer rather than a negotiation for new terms. Per the classification rules, proposed_rate and currency must be null when the intent is accept."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 17.096
+  },
+  {
+    "reply_id": "REP082",
+    "campaign_id": "CMP021",
+    "message": "Hey, thanks for thinking of me! I actually just signed an exclusivity deal with another peripheral brand, so I have to pass on this one. Good luck with the launch though!",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they have to 'pass on this one' due to signing an exclusivity deal with another brand, which clearly indicates a decline of the opportunity."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 15.435
+  },
+  {
+    "reply_id": "REP083",
+    "campaign_id": "CMP021",
+    "message": "Thanks for the offer. Would you be able to move the fee to $1,450 USD? If so, I'm ready to go.",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": "1450",
+      "currency": "USD"
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": "1450",
+      "currency": "USD",
+      "reasoning": "The creator explicitly requests to change the fee to $1,450 USD as a condition for accepting the offer, which constitutes a proposal for different compensation."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 16.861
+  },
+  {
+    "reply_id": "REP084",
+    "campaign_id": "CMP021",
+    "message": "Thank you for reaching out regarding the SwiftClick campaign. Before we proceed, could you please clarify your content approval process? I want to ensure we align on expectations.",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator is requesting additional information about the content approval process before proceeding, without accepting, rejecting, or proposing alternative commercial terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 12.841
+  },
+  {
+    "reply_id": "REP085",
+    "campaign_id": "CMP022",
+    "message": "Hi there, thanks for the offer. I'm happy to move forward with the MechLite partnership at the $15,000 USD rate. Let's get started.",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they are happy to move forward with the partnership at the specified rate, indicating acceptance of the existing offer rather than proposing new commercial terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 20.377
+  },
+  {
+    "reply_id": "REP086",
+    "campaign_id": "CMP022",
+    "message": "Hello, thank you so much for considering me for this campaign. Unfortunately, the proposed compensation doesn't quite meet my current rates for this type of deliverable, so I'll have to decline. I appreciate the opportunity.",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states 'I'll have to decline' because the compensation does not meet their current rates, indicating a clear rejection without proposing alternative terms or a new rate."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 12.224
+  },
+  {
+    "reply_id": "REP087",
+    "campaign_id": "CMP022",
+    "message": "This looks amazing! I'd love to collaborate on the MechLite launch. However, I need to shift the publishing window to early February due to my content calendar. If we can adjust the dates, I'm all in!",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator expresses interest but conditions acceptance on changing the publishing window to early February. This constitutes a counteroffer regarding campaign terms (timeline) rather than compensation. As no new monetary rate is requested, rate fields are null."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 24.389
+  },
+  {
+    "reply_id": "REP088",
+    "campaign_id": "CMP022",
+    "message": "Thank you for sharing these details. Could you please specify how many rounds of revisions are included in this agreement? I want to ensure we have a clear workflow established.",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator is requesting clarification on the number of revision rounds included in the agreement. This is a request for additional information without proposing alternative terms or confirming acceptance."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 14.745
+  },
+  {
+    "reply_id": "REP089",
+    "campaign_id": "CMP023",
+    "message": "Thank you for sending over the details. I am happy to accept the offer as outlined. Please let me know how you would like to proceed with the contract.",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they are happy to accept the offer as outlined, indicating agreement to the existing terms without proposing changes or new compensation."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 12.087
+  },
+  {
+    "reply_id": "REP090",
+    "campaign_id": "CMP023",
+    "message": "Thank you so much for considering me for this campaign. Unfortunately, I won't be able to move forward at this time. I wish you the best with the launch.",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they will not be able to move forward with the campaign, which constitutes a decline of the opportunity. No alternative terms or compensation amounts are proposed."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 16.257
+  },
+  {
+    "reply_id": "REP091",
+    "campaign_id": "CMP023",
+    "message": "Hey! Thanks for reaching out. I'd love to collaborate on this, but my rate for this type of content is $1,050. Let me know if that works for you!",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": "1050",
+      "currency": "USD"
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": "1050",
+      "currency": "USD",
+      "reasoning": "The creator expresses interest in collaborating but explicitly states a specific rate of $1,050 as a condition for the work, which constitutes a counteroffer to the existing commercial terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 12.795
+  },
+  {
+    "reply_id": "REP092",
+    "campaign_id": "CMP023",
+    "message": "Hey, thanks for the info! Quick question before we dive in\u2014what are the usage rights looking like for this video? Just want to clarify where else it might be posted.",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they have a 'Quick question' regarding usage rights and where the video might be posted, indicating a request for additional information without proposing alternative terms or accepting/rejecting the offer."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 14.186
+  },
+  {
+    "reply_id": "REP093",
+    "campaign_id": "CMP024",
+    "message": "This sounds awesome, count me in! The fee works great on my end. Just send over the next steps whenever you're ready.",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states 'count me in' and confirms that 'The fee works great', indicating acceptance of the current offer without requesting changes or additional information."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 12.562
+  },
+  {
+    "reply_id": "REP094",
+    "campaign_id": "CMP024",
+    "message": "Thank you for thinking of me for this opportunity. However, I currently have an exclusive partnership with a competitor in this category, so I must decline. Best of luck with the campaign.",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they must decline the opportunity due to an exclusive partnership with a competitor."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 12.546
+  },
+  {
+    "reply_id": "REP095",
+    "campaign_id": "CMP024",
+    "message": "Thanks for reaching out! I'd love to help showcase the cream, but I'd need $1,700 for this project. Let me know if we can make that work.",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": "1700",
+      "currency": "USD"
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": "1700",
+      "currency": "USD",
+      "reasoning": "The creator expresses interest but explicitly states a required compensation amount of $1,700 to proceed, which constitutes a proposal for different commercial terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 15.47
+  },
+  {
+    "reply_id": "REP096",
+    "campaign_id": "CMP024",
+    "message": "Hey! Definitely interested in this. Just wondering how you guys handle product shipping? Do you send it directly or is there a specific process?",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator expresses interest but primarily requests additional information regarding product shipping logistics. This fits the definition of a question as they are seeking clarification without proposing alternative terms or explicitly accepting the offer."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 18.516
+  },
+  {
+    "reply_id": "REP101",
+    "campaign_id": "CMP026",
+    "message": "Hey, thanks for the offer. I'm definitely interested and happy to accept the $5000 fee for the Reel. Send over the next steps whenever you're ready.",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they are 'happy to accept' the offered fee. This confirms agreement to the existing terms rather than proposing new ones. Per the rules, acceptance means proposed_rate and currency must be null even when an existing amount is confirmed."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 11.5
+  },
+  {
+    "reply_id": "REP102",
+    "campaign_id": "CMP026",
+    "message": "Wow, thank you for reaching out! The campaign sounds incredible and I'm a huge fan of the brand, but I'm going to have to pass on this one. Hope you find the perfect creator for it!",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they are going to 'pass on this one', indicating a decline of the opportunity without proposing alternative terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 16.173
+  },
+  {
+    "reply_id": "REP103",
+    "campaign_id": "CMP026",
+    "message": "Thank you for considering me for this launch. Regarding the compensation, would your budget allow for a rate of $6,700 USD for this deliverable? I look forward to hearing your thoughts.",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": "6700",
+      "currency": "USD"
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": "6700",
+      "currency": "USD",
+      "reasoning": "The creator explicitly proposes a specific compensation amount of $6,700 USD for the deliverable, which constitutes a counteroffer regarding commercial terms rather than a simple request for information."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 17.912
+  },
+  {
+    "reply_id": "REP104",
+    "campaign_id": "CMP026",
+    "message": "Thanks for hitting me up! Before we move forward, could you clarify what the usage rights look like for this Reel? Just wanna know how long you guys plan to run ads on it.",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator is requesting clarification on usage rights and ad duration before proceeding, which classifies as a request for additional information without proposing alternative terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 11.384
+  },
+  {
+    "reply_id": "REP109",
+    "campaign_id": "CMP028",
+    "message": "This sounds fantastic! I'd love to help launch the Essential Grip mat. Send over the details whenever you're ready.",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly agrees to participate ('I'd love to help launch') and expresses enthusiasm ('sounds fantastic'), indicating acceptance of the opportunity without requesting changes to terms or compensation."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 14.287
+  },
+  {
+    "reply_id": "REP110",
+    "campaign_id": "CMP028",
+    "message": "Appreciate you thinking of me. I'm currently working with a competitor in the yoga space, so I can't commit to this. Thanks anyway!",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they cannot commit to the opportunity due to an existing partnership with a competitor, indicating a rejection of the offer."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 10.072
+  },
+  {
+    "reply_id": "REP111",
+    "campaign_id": "CMP028",
+    "message": "Hey! Thanks for the invite. Would you be open to $375 USD for this reel? Let me know!",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": "375",
+      "currency": "USD"
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": "375",
+      "currency": "USD",
+      "reasoning": "The creator explicitly proposes a specific compensation amount of $375 USD for the reel, indicating a negotiation of commercial terms rather than a simple acceptance, rejection, or informational query."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 14.868
+  },
+  {
+    "reply_id": "REP112",
+    "campaign_id": "CMP028",
+    "message": "Ooh, I love this campaign idea! Could you clarify what the usage rights look like for this reel? Thanks!",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator expresses interest but explicitly requests clarification regarding usage rights, which classifies as a request for additional information without proposing alternative terms or confirming acceptance."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 9.086
+  },
+  {
+    "reply_id": "REP113",
+    "campaign_id": "CMP029",
+    "message": "Thank you for reaching out regarding the Gentle Comparison Project. I appreciate the offer and am happy to accept the partnership at the proposed rate of $4150. Please send over the next steps when you have a moment.",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they are 'happy to accept the partnership'. The mention of $4150 confirms the existing proposed rate rather than proposing a new one, so intent is accept with null compensation fields per the extraction rules."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 14.847
+  },
+  {
+    "reply_id": "REP114",
+    "campaign_id": "CMP029",
+    "message": "Thanks for thinking of me for this one. I don't think this campaign is the right fit for my channel at the moment, so I'll have to pass. Best of luck with the launch.",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states 'I'll have to pass' and indicates the campaign is not the right fit, which constitutes a decline of the opportunity."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 12.102
+  },
+  {
+    "reply_id": "REP115",
+    "campaign_id": "CMP029",
+    "message": "This sounds amazing! I love the concept and would be thrilled to work with BloomCare on this. To make this work with my current schedule and production costs, I'd need to adjust the fee to $5300. Let me know if that works for you!",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": "5300",
+      "currency": "USD"
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": "5300",
+      "currency": "USD",
+      "reasoning": "The creator expresses enthusiasm for the collaboration but explicitly states a requirement to adjust the fee to $5300 to accommodate their schedule and production costs, indicating a proposal for new compensation terms rather than acceptance of the original offer."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 19.814
+  },
+  {
+    "reply_id": "REP116",
+    "campaign_id": "CMP029",
+    "message": "Thank you for sending this over. Before we move forward, could you clarify what the usage rights would be for the video content? I'd like to understand how long you plan to run ads or use the footage outside of organic reach.",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator is requesting clarification on usage rights and ad duration before proceeding, without accepting, rejecting, or proposing new compensation terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 10.82
+  },
+  {
+    "reply_id": "REP117",
+    "campaign_id": "CMP030",
+    "message": "Hello, thank you for the invitation to collaborate on the Hydration Boost Serum campaign. I am interested in moving forward and accept the proposed compensation of $2700. Please let me know the next steps for contracting.",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they 'accept the proposed compensation'. Although $2700 is mentioned, it is a confirmation of the existing offer rather than a new rate proposal. According to the rules, proposed_rate and currency must be null when the intent is accept."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 9.966
+  },
+  {
+    "reply_id": "REP118",
+    "campaign_id": "CMP030",
+    "message": "Hey! Thanks for reaching out. I'd love to work together, but I'm actually locked into an exclusivity deal with another skincare brand right now. Gonna have to sit this one out.",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly declines the opportunity by stating they are 'locked into an exclusivity deal' and 'Gonna have to sit this one out.' This is a clear rejection without any alternative terms or compensation proposals."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 8.024
+  },
+  {
+    "reply_id": "REP119",
+    "campaign_id": "CMP030",
+    "message": "Hey, thanks for the offer! I'm down to partner up, but I'd need full creative control over the script and visuals to make sure it feels authentic to my audience. If you're cool with that, let's make it happen.",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly agrees to the partnership ('I'm down to partner up', 'let's make it happen'). The request for creative control is a condition regarding content authenticity and execution rather than a negotiation of compensation or core commercial terms."
+    },
+    "intent_match": false,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": false,
+    "latency_seconds": 273.028
+  },
+  {
+    "reply_id": "REP120",
+    "campaign_id": "CMP030",
+    "message": "This looks interesting. I was wondering how the review process usually works on your end? Just curious if there are multiple rounds of revisions expected before posting.",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator expresses interest but specifically asks about the review process and revision expectations, seeking additional information without accepting, rejecting, or proposing new commercial terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 9.811
+  },
+  {
+    "reply_id": "REP121",
+    "campaign_id": "CMP031",
+    "message": "Hey team! This sounds amazing. I'd love to partner up on this. The $3800 works perfectly for me. Let me know what the next steps are!",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly agrees to the partnership and confirms the existing compensation amount works for them, indicating acceptance of the offer without proposing new terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 13.927
+  },
+  {
+    "reply_id": "REP122",
+    "campaign_id": "CMP031",
+    "message": "Hi there, thanks so much for reaching out. Unfortunately, I'm fully booked during those dates in January. I'll have to pass this time, but I appreciate the offer.",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they are fully booked and will 'pass this time,' indicating a decline of the opportunity without proposing alternative terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 11.924
+  },
+  {
+    "reply_id": "REP123",
+    "campaign_id": "CMP031",
+    "message": "Hey! Thanks for thinking of me. I'm definitely interested, but my rate for this kind of integration is usually around $4450. If that works for you, let's make it happen.",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": "4450",
+      "currency": "USD"
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": "4450",
+      "currency": "USD",
+      "reasoning": "The creator expresses interest but explicitly states a rate of $4450 as a condition for proceeding, which constitutes a proposal for different compensation terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 23.652
+  },
+  {
+    "reply_id": "REP124",
+    "campaign_id": "CMP031",
+    "message": "Hello, thank you for the opportunity. Before we proceed, could you please clarify the usage rights associated with the content? Specifically, I'd like to know if there are any restrictions on repurposing the footage.",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly requests clarification on usage rights and restrictions before proceeding, indicating a request for information rather than an acceptance, rejection, or counteroffer."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 8.347
+  },
+  {
+    "reply_id": "REP125",
+    "campaign_id": "CMP032",
+    "message": "Hey! Yes, I'm down for this. Send over the details.",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly agrees to the opportunity with the statement 'Yes, I'm down for this' and requests further details, indicating acceptance of the existing offer without negotiating terms or proposing new compensation."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 13.523
+  },
+  {
+    "reply_id": "REP126",
+    "campaign_id": "CMP032",
+    "message": "Hi! Wow, thank you so much for the offer. I love what you're doing, but I'm focusing strictly on budget travel right now so this isn't quite the right fit for my channel. Best of luck!",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states the offer is not the right fit for their channel due to their current focus on budget travel, indicating a decline of the opportunity."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 11.061
+  },
+  {
+    "reply_id": "REP127",
+    "campaign_id": "CMP032",
+    "message": "Thanks for reaching out. I can do this, but I need to push the start date to Feb 5th. Let me know if that works.",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator agrees to the project but proposes a change to the start date (Feb 5th), which modifies the existing terms. Since this is a non-monetary adjustment to the agreement rather than a straight acceptance of the existing offer or a simple question, it is classified as a counteroffer."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 55.7
+  },
+  {
+    "reply_id": "REP128",
+    "campaign_id": "CMP032",
+    "message": "Hey, this looks interesting. I was just wondering how the review process usually handles drafts on your end? Just curious before we dive in.",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator expresses interest but explicitly asks a question about the review process for drafts before proceeding. There is no acceptance, rejection, or negotiation of commercial terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 8.13
+  },
+  {
+    "reply_id": "REP129",
+    "campaign_id": "CMP033",
+    "message": "Hey team! This looks awesome. I'm totally down for the Artisan Ceramic Collection post. The fee works for me, so just let me know the next steps!",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator states they are 'totally down' for the post and confirms 'The fee works for me', indicating agreement to the existing offer without requesting changes."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 13.524
+  },
+  {
+    "reply_id": "REP130",
+    "campaign_id": "CMP033",
+    "message": "Thank you so much for reaching out. While I appreciate the offer, I don't think I'll be able to participate in this campaign. Best of luck with the launch.",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they will not be able to participate in the campaign, indicating a decline of the opportunity without proposing alternative terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 16.231
+  },
+  {
+    "reply_id": "REP131",
+    "campaign_id": "CMP033",
+    "message": "Thanks for sending this over. I'm really interested in the concept, though I would need to come in at $27,300 USD for this deliverable. Let me know if that's something you can work with.",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": "27300",
+      "currency": "USD"
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": "27300",
+      "currency": "USD",
+      "reasoning": "The creator expresses interest but explicitly states a requirement of $27,300 USD for the deliverable, proposing new commercial terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 19.707
+  },
+  {
+    "reply_id": "REP132",
+    "campaign_id": "CMP033",
+    "message": "Hi there, thanks for thinking of me. I was wondering how much creative control I'd have over the storytelling angle? Just want to make sure it fits my feed before committing.",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator is requesting additional information regarding creative control and storytelling angle before making a commitment. They are not accepting, rejecting, or proposing alternative compensation terms at this stage."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 14.662
+  },
+  {
+    "reply_id": "REP133",
+    "campaign_id": "CMP034",
+    "message": "Hey! Yeah, I'm around during those dates. The throw set comparison sounds good to me. Happy to lock it in at the proposed rate.",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator confirms availability and explicitly states they are happy to lock in the deal at the proposed rate, signifying acceptance of the existing offer without proposing new terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 7.168
+  },
+  {
+    "reply_id": "REP134",
+    "campaign_id": "CMP034",
+    "message": "Thanks for the invite. Unfortunately, I'm booked solid during that window so I can't take this on. Hope you find someone great!",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they are booked solid and cannot take on the opportunity, indicating a decline of the offer."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 11.867
+  },
+  {
+    "reply_id": "REP135",
+    "campaign_id": "CMP034",
+    "message": "I'd be open to collaborating on this, provided we could adjust the compensation to $2,250 USD. Let me know what you think.",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": "2250",
+      "currency": "USD"
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": "2250",
+      "currency": "USD",
+      "reasoning": "The creator indicates willingness to collaborate but explicitly conditions acceptance on adjusting the compensation to a specific new amount ($2,250 USD), which constitutes a counteroffer rather than a straight acceptance or question."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 10.331
+  },
+  {
+    "reply_id": "REP136",
+    "campaign_id": "CMP034",
+    "message": "Hey! Quick question before we move forward\u2014is there any flexibility on the budget for this campaign? Just curious where things stand.",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator is asking about budget flexibility without proposing a specific alternative compensation amount or accepting/rejecting the existing offer."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 14.925
+  },
+  {
+    "reply_id": "REP137",
+    "campaign_id": "CMP035",
+    "message": "Thank you for reaching out regarding the Vesta Apparel collaboration. I am available during the proposed campaign dates and accept the offer of $2150 USD. Please let me know the next steps to finalize the agreement.",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states 'accept the offer', indicating agreement to the existing terms. Although $2150 USD is mentioned, it is the accepted amount, not a counteroffer, so proposed_rate and currency remain null per the rules."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 13.929
+  },
+  {
+    "reply_id": "REP138",
+    "campaign_id": "CMP035",
+    "message": "Hey, thanks so much for thinking of me for this! I'm gonna have to pass though, the rate is just a bit lower than what I'm looking for right now. Really appreciate the offer anyway!",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states 'I'm gonna have to pass though', which clearly indicates a decline of the opportunity. Although they mention the rate is lower than desired, they do not propose a specific alternative compensation amount or explicitly request to renegotiate terms, so this is classified as a rejection rather than a counteroffer."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 28.69
+  },
+  {
+    "reply_id": "REP139",
+    "campaign_id": "CMP035",
+    "message": "Thank you for the invitation to collaborate. While I am interested in the campaign, my rate for this deliverable would be $2,950 USD. Please let me know if this aligns with your budget.",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": "2950",
+      "currency": "USD"
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": "2950",
+      "currency": "USD",
+      "reasoning": "The creator expresses interest but explicitly states their own rate of $2,950 USD for the deliverable, indicating a negotiation on price rather than accepting the existing offer."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 21.541
+  },
+  {
+    "reply_id": "REP140",
+    "campaign_id": "CMP035",
+    "message": "Thanks for the offer. Will you be shipping the blazer sample to me, and if so, who covers the shipping costs?",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator is requesting clarification on logistics regarding sample shipping and associated costs without accepting, rejecting, or proposing alternative compensation terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 17.594
+  },
+  {
+    "reply_id": "REP141",
+    "campaign_id": "CMP036",
+    "message": "This is a wonderful opportunity and I would be delighted to partner with Vesta Apparel on the Executive Edge campaign. I confirm my availability for the dates and accept the compensation of $12,700 USD. Eager to get started.",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they 'accept the compensation' and expresses delight in partnering, indicating agreement to the existing offer terms. Although $12,700 USD is mentioned, it is a confirmation of the existing offer rather than a new proposal, so proposed_rate and currency must be null per classification rules."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 17.399
+  },
+  {
+    "reply_id": "REP142",
+    "campaign_id": "CMP036",
+    "message": "Wow, the Executive Edge campaign sounds amazing! I'd love to be involved, but unfortunately the compensation doesn't quite meet my threshold for a dedicated YouTube video at this time. Hope we can connect on something else soon!",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator declines the current opportunity by stating the compensation does not meet their threshold for a dedicated YouTube video. Although they express interest in future collaborations, they do not propose a specific alternative rate, making this a rejection rather than a counteroffer."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 22.999
+  },
+  {
+    "reply_id": "REP143",
+    "campaign_id": "CMP036",
+    "message": "I really like the direction of this campaign. For a dedicated YouTube video of this scope, I typically work around $15,400 USD. Let me know if that might be possible on your end.",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": "15400",
+      "currency": "USD"
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": "15400",
+      "currency": "USD",
+      "reasoning": "The creator expresses interest in the campaign but explicitly states a specific compensation amount ($15,400 USD) they typically work for regarding the scope. By asking if this rate is possible, they are proposing alternative commercial terms rather than simply accepting or asking for information without terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 28.843
+  },
+  {
+    "reply_id": "REP144",
+    "campaign_id": "CMP036",
+    "message": "Hey, thanks for sending this over! Quick question though \u2013 what are the usage rights looking like for this video? Just wanna know if you're planning on running ads or anything.",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator is requesting additional information regarding usage rights and ad plans without accepting, rejecting, or proposing alternative commercial terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 11.768
+  },
+  {
+    "reply_id": "REP145",
+    "campaign_id": "CMP037",
+    "message": "Hi team! Thanks so much for reaching out. I'd love to work with you on the Everyday Luxury campaign. The $450 rate works perfectly for me. Let me know what the next steps are!",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they would love to work on the campaign and confirms that the existing $450 rate works perfectly for them, indicating acceptance of the offer without proposing new commercial terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 23.93
+  },
+  {
+    "reply_id": "REP146",
+    "campaign_id": "CMP037",
+    "message": "Hello, thank you for considering me for this campaign. Unfortunately, I am currently partnered with a competitor in the leather goods space and cannot proceed with this offer. I appreciate you thinking of me.",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they 'cannot proceed with this offer' due to an existing partnership with a competitor, indicating a decline of the opportunity."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 11.838
+  },
+  {
+    "reply_id": "REP147",
+    "campaign_id": "CMP037",
+    "message": "Hi there, thanks for sending this over. The campaign sounds lovely, though I'm wondering if we might be able to shift the start date slightly? January 7th is a bit tight for my schedule, but I could make something work later in the month if that's flexible on your end.",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator proposes a modification to the campaign start date, suggesting a later timeframe than the original offer. This constitutes a change to existing commercial terms, qualifying as a counteroffer, though no monetary adjustment is requested."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 66.486
+  },
+  {
+    "reply_id": "REP148",
+    "campaign_id": "CMP037",
+    "message": "Dear GildedThread Team, Thank you for the invitation. Before we proceed, could you please clarify your standard payment timeline for partnerships? I want to ensure our administrative processes align. Best regards.",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator is requesting additional information regarding the payment timeline before proceeding. They are not accepting, rejecting, or proposing alternative compensation terms, which classifies this as a question."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 14.873
+  },
+  {
+    "reply_id": "REP149",
+    "campaign_id": "CMP038",
+    "message": "Hello, I am writing to formally accept the offer for the Timeless Compare campaign. The terms outlined, including the budget of $4,850 USD, are agreed upon. Please send over the contract when ready.",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they are 'formally accept[ing] the offer' and confirms that the outlined terms are agreed upon. The mentioned budget of $4,850 USD is the existing offer amount being confirmed, not a new compensation proposal, so proposed_rate and currency must be null according to the acceptance rules."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 13.928
+  },
+  {
+    "reply_id": "REP150",
+    "campaign_id": "CMP038",
+    "message": "Hey, thanks for reaching out. This looks like a fun campaign, but I don't think the budget quite aligns with where I'm at for TikTok integrations right now. I'll have to pass this time, but I appreciate the offer.",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states 'I'll have to pass this time', indicating a decline of the opportunity. Although they mention the budget does not align, no alternative compensation amount is proposed, so this is classified as a rejection."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 20.923
+  },
+  {
+    "reply_id": "REP151",
+    "campaign_id": "CMP038",
+    "message": "Hey! This campaign sounds amazing and I'd love to be involved. To make this work, I'd need to adjust the fee to $5,600 USD. If that works for you, I'm ready to jump in!",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": "5600",
+      "currency": "USD"
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": "5600",
+      "currency": "USD",
+      "reasoning": "The creator expresses interest in the campaign but explicitly states a need to adjust the fee to $5,600 USD to proceed, which constitutes a counteroffer regarding compensation."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 16.684
+  },
+  {
+    "reply_id": "REP152",
+    "campaign_id": "CMP038",
+    "message": "Hey! Thanks for the info. Quick question\u2014are you guys shipping the necklace from the US or internationally? Just wanna know how long delivery might take. Thanks!",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator is requesting additional information regarding shipping origin and delivery timelines without accepting, rejecting, or proposing changes to the commercial terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 14.239
+  },
+  {
+    "reply_id": "REP153",
+    "campaign_id": "CMP039",
+    "message": "Thank you for reaching out regarding the ZenPath Morning Flow campaign. I am available during the specified dates and would be happy to accept the offer of $550 USD. Please let me know the next steps for contracting.",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they are happy to 'accept the offer' and asks for contracting next steps. This indicates agreement to existing terms. Per rules, when intent is accept, proposed_rate and currency must be null even if an amount is confirmed."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 20.445
+  },
+  {
+    "reply_id": "REP154",
+    "campaign_id": "CMP039",
+    "message": "Hey team, thanks for thinking of me for this! I'd love to work together, but I'm actually partnered with another yoga brand right now so I can't take this on. Hope you find the perfect creator for it though!",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they cannot take on the opportunity due to an existing partnership with another yoga brand."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 14.195
+  },
+  {
+    "reply_id": "REP155",
+    "campaign_id": "CMP039",
+    "message": "This campaign sounds amazing! I'm really vibing with the Morning Flow launch and would love to create something cinematic for you. That said, my rate for this type of deliverable is $750 USD. Let me know if that works so we can get started!",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": "750",
+      "currency": "USD"
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": "750",
+      "currency": "USD",
+      "reasoning": "The creator expresses interest in the campaign but explicitly states their own rate of $750 USD as a condition for proceeding. This constitutes a proposal of specific compensation terms rather than an unconditional acceptance of an existing offer."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 17.216
+  },
+  {
+    "reply_id": "REP156",
+    "campaign_id": "CMP039",
+    "message": "Thanks for the offer. Is there any flexibility on the budget for this project?",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator acknowledges the offer but asks about budget flexibility without proposing a specific alternative compensation amount or accepting/rejecting the current offer. This constitutes a request for information regarding negotiation space."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 31.729
+  },
+  {
+    "reply_id": "REP157",
+    "campaign_id": "CMP040",
+    "message": "Hey, this looks great. I'm in for the Mindful Moments campaign. Send over the details when you're ready.",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states 'I'm in for the Mindful Moments campaign,' indicating agreement to the offer without requesting changes or additional information."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 10.079
+  },
+  {
+    "reply_id": "REP158",
+    "campaign_id": "CMP040",
+    "message": "Thank you so much for reaching out and for the kind words about my community. Unfortunately, the timing for this campaign window is a bit difficult for me right now due to prior commitments, so I won't be able to move forward.",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they won't be able to move forward due to timing difficulties and prior commitments, indicating a decline of the opportunity."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 17.396
+  },
+  {
+    "reply_id": "REP159",
+    "campaign_id": "CMP040",
+    "message": "Thanks for reaching out! I'd love to collab on this, but I'm looking at $8600 USD for this deliverable. Let me know if you can make that work!",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": "8600",
+      "currency": "USD"
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": "8600",
+      "currency": "USD",
+      "reasoning": "The creator expresses interest in collaborating but explicitly states a required compensation amount of $8600 USD for the deliverable, proposing new commercial terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 17.467
+  },
+  {
+    "reply_id": "REP160",
+    "campaign_id": "CMP040",
+    "message": "Thank you for this opportunity. Could you please clarify the payment schedule for this collaboration? I would like to know when invoices are processed.",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator is requesting additional information regarding the payment schedule and invoice processing without accepting, rejecting, or proposing alternative compensation terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 13.012
+  },
+  {
+    "reply_id": "REP161",
+    "campaign_id": "CMP041",
+    "message": "Hey team, thanks for reaching out! The evening self-care concept sounds right up my alley. I'm comfortable with the $450 fee mentioned, so just let me know what the next steps look like on your end.",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they are comfortable with the mentioned fee and asks for next steps, indicating agreement to the existing offer without proposing alternative compensation terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 17.086
+  },
+  {
+    "reply_id": "REP162",
+    "campaign_id": "CMP041",
+    "message": "Hi there! Oh wow, I absolutely love the Lumina Serum and this campaign concept looks amazing. Unfortunately, I'm fully booked during those dates in January so I won't be able to make it work this time. Hope we can collaborate in the future!",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they are fully booked during the proposed dates and won't be able to make it work, indicating a decline of the opportunity despite positive sentiment towards the brand."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 16.393
+  },
+  {
+    "reply_id": "REP163",
+    "campaign_id": "CMP041",
+    "message": "Hey! Thanks for thinking of me for this. The concept is cool, but my rate for a dedicated post like this is usually a bit higher. Would you be open to doing $600 for this one? Let me know!",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": "600",
+      "currency": "USD"
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": "600",
+      "currency": "USD",
+      "reasoning": "The creator indicates that their standard rate is higher than the initial offer and explicitly proposes a new compensation amount of $600 for the dedicated post."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 29.886
+  },
+  {
+    "reply_id": "REP164",
+    "campaign_id": "CMP041",
+    "message": "This sounds so fun! I'm definitely interested in learning more. Quick question though\u2014how does product shipping work for this campaign? Do you send it directly to me before the start date?",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator expresses interest but explicitly asks for clarification on logistics regarding product shipping. This constitutes a request for additional information without accepting, rejecting, or proposing alternative commercial terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 22.368
+  },
+  {
+    "reply_id": "REP165",
+    "campaign_id": "CMP042",
+    "message": "Hey! This looks awesome, I'm totally down for the Festive Radiance Kit launch. The tutorial style fits my feed perfectly. Send over the details whenever you're ready!",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they are 'totally down for the Festive Radiance Kit launch,' indicating agreement to the opportunity without negotiating compensation or declining."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 18.21
+  },
+  {
+    "reply_id": "REP166",
+    "campaign_id": "CMP042",
+    "message": "Hello, thank you for considering me for this launch. While I appreciate the offer, the compensation provided does not align with my current rates for this type of deliverable. I will have to pass on this occasion.",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states 'I will have to pass on this occasion', which constitutes a decline of the opportunity. While they mention the compensation does not align with their rates, they do not propose a specific alternative amount or negotiate terms, confirming this is a rejection rather than a counteroffer."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 16.621
+  },
+  {
+    "reply_id": "REP167",
+    "campaign_id": "CMP042",
+    "message": "Hey guys, thanks for the offer! I'd love to work on this but my minimum for a TikTok review like this is $4000. If that works for your budget, let's chat!",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": "4000",
+      "currency": "USD"
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": "4000",
+      "currency": "USD",
+      "reasoning": "The creator expresses interest in the collaboration but explicitly states a minimum compensation requirement of $4000 for the TikTok review, which constitutes a counteroffer to the original terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 18.811
+  },
+  {
+    "reply_id": "REP168",
+    "campaign_id": "CMP042",
+    "message": "Hi, thanks for reaching out. Could you clarify the payment timeline for this deliverable? Is it paid upfront or upon completion?",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator is requesting additional information about the payment timeline without accepting, rejecting, or proposing alternative compensation terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 21.862
+  },
+  {
+    "reply_id": "REP169",
+    "campaign_id": "CMP043",
+    "message": "This looks great. I accept. Please send over the next steps.",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states 'I accept', confirming agreement to the offer without negotiating terms or asking questions."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 16.107
+  },
+  {
+    "reply_id": "REP170",
+    "campaign_id": "CMP043",
+    "message": "Thank you for considering me for this launch. Unfortunately, I won't be able to move forward with this opportunity at this time.",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they won't be able to move forward with the opportunity, which constitutes a decline."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 18.724
+  },
+  {
+    "reply_id": "REP171",
+    "campaign_id": "CMP043",
+    "message": "I really love the vision for the lamp. I think we could make this work if we adjusted the publishing window slightly\u2014would shifting the dates to early February be possible on your end?",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator conditions their agreement on adjusting the publishing window to early February, which constitutes a proposed change to existing commercial terms without altering compensation."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 50.622
+  },
+  {
+    "reply_id": "REP172",
+    "campaign_id": "CMP043",
+    "message": "Thank you for sending this over. Before we proceed, could you please clarify what level of creative control I would have regarding the script and final edit?",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator requests clarification on creative control regarding the script and final edit before proceeding. This constitutes a request for additional information without proposing alternative terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 19.204
+  },
+  {
+    "reply_id": "REP173",
+    "campaign_id": "CMP044",
+    "message": "I'm in. Please forward the agreement and briefs.",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The phrase 'I'm in' signifies agreement to the existing offer. The request for agreement and briefs confirms readiness to proceed without negotiating terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 14.085
+  },
+  {
+    "reply_id": "REP174",
+    "campaign_id": "CMP044",
+    "message": "This looks like such an amazing product! I'm going to have to pass this time, but I really appreciate you reaching out!",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states 'I'm going to have to pass this time', which clearly indicates a decline of the offered opportunity."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 19.969
+  },
+  {
+    "reply_id": "REP175",
+    "campaign_id": "CMP044",
+    "message": "I'd love to collaborate, but I need to shift the campaign start date to February 5th. Let me know if that's feasible.",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator proposes a change to the campaign start date, which constitutes a modification of the existing commercial terms. This classifies as a counteroffer. Since no monetary compensation change was requested, proposed_rate and currency are null."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 57.537
+  },
+  {
+    "reply_id": "REP176",
+    "campaign_id": "CMP044",
+    "message": "Looks cool. Just curious though, how much flexibility would I have with the creative direction and scripting?",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator is requesting additional information about creative control and scripting flexibility without accepting, rejecting, or proposing alternative commercial terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 14.253
+  },
+  {
+    "reply_id": "REP177",
+    "campaign_id": "CMP045",
+    "message": "Thanks for reaching out! I'd love to collaborate and I'm available during those dates. Just send over the next steps.",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they would love to collaborate and confirms availability for the proposed dates. By asking for the next steps without requesting changes or additional information, they indicate acceptance of the opportunity without negotiating terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 17.756
+  },
+  {
+    "reply_id": "REP178",
+    "campaign_id": "CMP045",
+    "message": "Hi there, thank you so much for thinking of me for this. Unfortunately, I have a scheduling conflict during those dates in January so I won't be able to participate. Best of luck with the launch!",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they have a scheduling conflict and won't be able to participate, which constitutes a decline of the opportunity."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 15.343
+  },
+  {
+    "reply_id": "REP179",
+    "campaign_id": "CMP045",
+    "message": "Hey! This sounds cool. I'm down to work together but I'd need full creative control over the storytelling for it to work. If you're cool with that, let's make it happen.",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator expresses willingness to collaborate but conditions the agreement on a change to the commercial terms (full creative control over storytelling). As this proposes a modification to the existing offer without requesting new monetary compensation, it is classified as a counteroffer with null rate and currency."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 85.176
+  },
+  {
+    "reply_id": "REP180",
+    "campaign_id": "CMP045",
+    "message": "Hey, thanks for the offer! Quick question though\u2014how many rounds of revisions are included in this? Just wanna know what to expect before we get started.",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator is asking for clarification on the number of revision rounds included in the offer before committing. They are seeking additional information without accepting, rejecting, or proposing alternative compensation terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 18.122
+  },
+  {
+    "reply_id": "REP181",
+    "campaign_id": "CMP046",
+    "message": "Hey, yes I'm definitely interested! The fee works for me and I love the morning routine concept. Count me in.",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states 'yes I'm definitely interested' and confirms 'The fee works for me', indicating acceptance of the existing offer without proposing alternative terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 24.251
+  },
+  {
+    "reply_id": "REP182",
+    "campaign_id": "CMP046",
+    "message": "Hey, appreciate you reaching out! Unfortunately I'm already booked during those dates in January so I'll have to pass this time.",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they are unavailable due to being booked and says they will 'have to pass this time,' indicating a decline of the opportunity without proposing alternative terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 24.559
+  },
+  {
+    "reply_id": "REP183",
+    "campaign_id": "CMP046",
+    "message": "Hey, cool campaign! For a tutorial like this my rate is usually $6200 USD. Would you be open to matching that?",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": "6200",
+      "currency": "USD"
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": "6200",
+      "currency": "USD",
+      "reasoning": "The creator explicitly states their usual rate for this type of content is $6200 USD and asks if the brand is open to matching that amount, which constitutes a proposal for different compensation terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 20.089
+  },
+  {
+    "reply_id": "REP184",
+    "campaign_id": "CMP046",
+    "message": "Hey, this looks good! Just curious though, how are you handling product shipping for the elixir? Do you send it directly to me?",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator expresses interest but primarily requests additional information regarding product shipping logistics without confirming acceptance or proposing alternative commercial terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 22.147
+  },
+  {
+    "reply_id": "REP185",
+    "campaign_id": "CMP047",
+    "message": "Hey there! Thanks for reaching out. I'm definitely down for the Smart Saver Tool campaign. Those dates work perfectly for me, so I'm happy to proceed at the offered rate. Just let me know what's next!",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they are 'down for the... campaign' and happy to 'proceed at the offered rate,' confirming acceptance of the existing offer without requesting new compensation terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 19.818
+  },
+  {
+    "reply_id": "REP186",
+    "campaign_id": "CMP047",
+    "message": "Appreciate the offer, but the rate is a bit lower than I'm comfortable with right now. Going to pass on this one, thanks.",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly declines the opportunity by stating 'Going to pass on this one.' Although dissatisfaction with the rate is mentioned as the reason, no new compensation amount is proposed, confirming this as a rejection rather than a counteroffer."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 22.215
+  },
+  {
+    "reply_id": "REP187",
+    "campaign_id": "CMP047",
+    "message": "Hey! This sounds like a cool fit. I'd be down to collaborate, but would you be open to $5,950 USD for the Story?",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": "5950",
+      "currency": "USD"
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": "5950",
+      "currency": "USD",
+      "reasoning": "The creator expresses interest in collaborating but explicitly proposes a specific compensation amount of $5,950 USD, indicating a negotiation on price rather than an outright acceptance of existing terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 34.424
+  },
+  {
+    "reply_id": "REP188",
+    "campaign_id": "CMP047",
+    "message": "Thank you so much for considering me for this! Before we move forward, could you please clarify what the usage rights would be for the content? I'd love to know more about that.",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly requests clarification on usage rights before moving forward, indicating a request for additional information without accepting, rejecting, or proposing alternative compensation terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 12.693
+  },
+  {
+    "reply_id": "REP189",
+    "campaign_id": "CMP048",
+    "message": "This sounds amazing! I would absolutely love to collaborate on the Investment Starter Kit launch. The timeline works perfectly for me, so count me in!",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly agrees to collaborate using phrases like 'count me in' and confirms the timeline works, indicating acceptance of the offer without negotiating terms or asking questions."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 25.393
+  },
+  {
+    "reply_id": "REP190",
+    "campaign_id": "CMP048",
+    "message": "Hey, thanks for hitting me up. Honestly, the budget doesn't quite match what I'm looking for right now, so I'll have to skip this one.",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they will 'skip this one' because the budget does not match their expectations, indicating a clear decline of the opportunity without proposing alternative compensation terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 24.753
+  },
+  {
+    "reply_id": "REP191",
+    "campaign_id": "CMP048",
+    "message": "I'm really excited about this concept! My minimum rate for a YouTube Short like this is $12,800 USD. If that works for you, I'd love to make it happen!",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": "12800",
+      "currency": "USD"
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": "12800",
+      "currency": "USD",
+      "reasoning": "The creator expresses enthusiasm but conditions acceptance on a specific minimum compensation amount of $12,800 USD, effectively proposing new commercial terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 33.894
+  },
+  {
+    "reply_id": "REP192",
+    "campaign_id": "CMP048",
+    "message": "Hey! This looks super interesting. Just curious, will you be shipping the Investment Starter Kit to me, or is it digital only? Let me know!",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator expresses interest but asks a clarifying question about product delivery specifics without accepting, rejecting, or negotiating commercial terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 19.967
+  },
+  {
+    "reply_id": "REP193",
+    "campaign_id": "CMP049",
+    "message": "Hey! Thanks for reaching out. This sounds like a fun fit for my content, so I think we can make this work.",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator expresses enthusiasm and confirms willingness to proceed with the opportunity ('make this work') without requesting changes to compensation or terms, indicating acceptance of the existing offer."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 19.676
+  },
+  {
+    "reply_id": "REP194",
+    "campaign_id": "CMP049",
+    "message": "Hey, appreciate you thinking of me for this! Unfortunately I'm gonna pass on this one, but wish you guys the best with the launch.",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states 'Unfortunately I'm gonna pass on this one', which clearly indicates a rejection of the offer."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 23.643
+  },
+  {
+    "reply_id": "REP195",
+    "campaign_id": "CMP049",
+    "message": "Thank you for the invitation. I am interested in collaborating, however my rate for this deliverable is $800 USD. Please let me know if that works within your budget.",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": "800",
+      "currency": "USD"
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": "800",
+      "currency": "USD",
+      "reasoning": "The creator expresses interest in collaborating but explicitly states their rate is $800 USD, proposing different compensation terms than the original offer."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 22.855
+  },
+  {
+    "reply_id": "REP196",
+    "campaign_id": "CMP049",
+    "message": "This looks interesting! Just wanted to check before we go further\u2014how much flexibility would I have with the script and editing on my end?",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator expresses interest but requests additional information regarding creative control (script and editing flexibility) before proceeding, without accepting, rejecting, or proposing new commercial terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 17.14
+  },
+  {
+    "reply_id": "REP197",
+    "campaign_id": "CMP050",
+    "message": "Thank you for reaching out. I would be delighted to partner with you on this campaign. Could you please send over the contract details so we can get started?",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they are delighted to partner on the campaign, indicating agreement to the offer. The request for contract details is a procedural step to finalize the acceptance rather than a negotiation or request for information prior to decision."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 35.159
+  },
+  {
+    "reply_id": "REP198",
+    "campaign_id": "CMP050",
+    "message": "Hi there, thanks so much for the offer. I don't think this is the right fit for me at the moment, but I appreciate you considering me.",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states that the opportunity is not the right fit for them at the moment, which constitutes a decline of the offer without proposing alternative terms or requesting further information."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 14.95
+  },
+  {
+    "reply_id": "REP199",
+    "campaign_id": "CMP050",
+    "message": "Hey! I'd love to work on this, but I'm booked solid until mid-February. Could we push the start date to the 15th instead?",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator expresses interest but explicitly proposes a change to the start date (mid-February/15th), which constitutes a change to existing commercial terms under the counteroffer definition. No new compensation amount is requested."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 89.48
+  },
+  {
+    "reply_id": "REP200",
+    "campaign_id": "CMP050",
+    "message": "Thanks for the info. Are there any exclusivity clauses attached to this agreement regarding other travel brands?",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator is requesting additional information about exclusivity clauses without accepting, rejecting, or proposing alternative commercial terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 17.307
+  },
+  {
+    "reply_id": "REP201",
+    "campaign_id": "CMP051",
+    "message": "Hey team! This sounds awesome, I'd love to work with you on this. The Obsidian Onyx Pro looks sick and I'm definitely down for the $250 fee. Let me know what the next steps are!",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly expresses enthusiasm to work on the project and confirms acceptance of the stated $250 fee without requesting changes to the compensation or terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 19.967
+  },
+  {
+    "reply_id": "REP202",
+    "campaign_id": "CMP051",
+    "message": "Thanks so much for reaching out about this opportunity. It looks like a great campaign, but I'm currently locked into an exclusivity period with another controller brand so I won't be able to move forward this time. Really appreciate you thinking of me though!",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they 'won't be able to move forward this time' due to an exclusivity conflict with another brand, indicating a decline of the opportunity."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 16.102
+  },
+  {
+    "reply_id": "REP203",
+    "campaign_id": "CMP051",
+    "message": "Hi there, thanks for sending this over. I'm interested in the concept, though my standard rate for this type of deliverable is usually around $350 USD. If we can adjust the budget to match that, I'd be happy to lock in the dates.",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": "350",
+      "currency": "USD"
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": "350",
+      "currency": "USD",
+      "reasoning": "The creator expresses interest but explicitly conditions acceptance on adjusting the budget to their standard rate of $350 USD, proposing a specific new compensation amount."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 28.56
+  },
+  {
+    "reply_id": "REP204",
+    "campaign_id": "CMP051",
+    "message": "Hey, this looks interesting! Before I commit, could you clarify what the usage rights would be for the content? Just want to make sure I understand how long you'd be able to use the post beyond the campaign window.",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator expresses interest but explicitly requests clarification on usage rights before committing, without accepting, rejecting, or proposing new compensation terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 15.359
+  },
+  {
+    "reply_id": "REP205",
+    "campaign_id": "CMP052",
+    "message": "Hi, yes I am available for this. The terms work for me and I accept the offer. Please send over the contract.",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states 'I accept the offer' and confirms that the terms work for them, indicating agreement without negotiation."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 18.988
+  },
+  {
+    "reply_id": "REP206",
+    "campaign_id": "CMP052",
+    "message": "Wow, thank you so much for reaching out! This looks like an amazing campaign, but I'm going to have to pass on this one. Really appreciate the offer though and hope we can connect in the future!",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states 'I'm going to have to pass on this one,' which clearly indicates a decline of the opportunity. There are no counter-proposals or requests for additional information present in the message."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 13.443
+  },
+  {
+    "reply_id": "REP207",
+    "campaign_id": "CMP052",
+    "message": "Hey! I'd love to make this work but the Feb 5th deadline is a bit tight for my production schedule. Could we push the campaign end date to mid-February? If that works for you, I'm in.",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator proposes changing the campaign end date from Feb 5th to mid-February as a condition for acceptance. This constitutes a change to existing commercial terms, which classifies the reply as a counteroffer. Since no monetary compensation changes are requested, proposed_rate and currency are null."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 49.305
+  },
+  {
+    "reply_id": "REP208",
+    "campaign_id": "CMP052",
+    "message": "This sounds super cool! I'd love to know more about how the approval process works on your end. Do you need to see a script or cut before I publish the video?",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator expresses positive interest but explicitly requests additional information regarding the approval process and deliverable requirements without accepting the offer or proposing new compensation terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 11.579
+  },
+  {
+    "reply_id": "REP209",
+    "campaign_id": "CMP053",
+    "message": "This sounds like such a perfect fit for my channel. Count me in!",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator expresses enthusiasm and explicitly agrees to participate using the phrase 'Count me in!', which signifies acceptance of the offer without negotiating terms or requesting additional information."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 15.307
+  },
+  {
+    "reply_id": "REP210",
+    "campaign_id": "CMP053",
+    "message": "Really appreciate you thinking of me for this, but my calendar is completely full during that window.",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator declines the opportunity due to scheduling conflicts, stating their calendar is full during the proposed window."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 13.588
+  },
+  {
+    "reply_id": "REP211",
+    "campaign_id": "CMP053",
+    "message": "I'd love to collaborate on this, though I'd need to push the start date back slightly. Would January 25th work on your end?",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator proposes a change to the campaign start date (January 25th), which constitutes a modification to existing commercial terms, without requesting different compensation."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 70.722
+  },
+  {
+    "reply_id": "REP212",
+    "campaign_id": "CMP053",
+    "message": "This looks awesome! Quick question though\u2014what's your usual payment schedule look like?",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator expresses interest but explicitly asks for information regarding the payment schedule without accepting, rejecting, or proposing new terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 11.928
+  },
+  {
+    "reply_id": "REP213",
+    "campaign_id": "CMP054",
+    "message": "Thank you so much for this opportunity. I would be delighted to move forward with the partnership as outlined.",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator states they are delighted to move forward with the partnership as outlined, which constitutes an agreement to the existing offer."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 20.134
+  },
+  {
+    "reply_id": "REP214",
+    "campaign_id": "CMP054",
+    "message": "Thanks for reaching out, but I'm unavailable during those dates.",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly declines the opportunity due to scheduling conflicts without proposing alternative terms or compensation."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 21.34
+  },
+  {
+    "reply_id": "REP215",
+    "campaign_id": "CMP054",
+    "message": "I'm very interested in this campaign, though my rate for this scope would be $33,100 USD. Please let me know if that works for you.",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": "33100",
+      "currency": "USD"
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": "33100",
+      "currency": "USD",
+      "reasoning": "The creator expresses interest but explicitly proposes a specific rate of $33,100 USD for the scope and asks if this amount works, indicating a proposal of different compensation terms rather than an acceptance of existing ones."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 19.539
+  },
+  {
+    "reply_id": "REP216",
+    "campaign_id": "CMP054",
+    "message": "Hey, this looks great! Just curious\u2014what are the usage rights looking like on this one?",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator is requesting additional information about usage rights without proposing alternative terms or confirming the offer."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 21.508
+  },
+  {
+    "reply_id": "REP217",
+    "campaign_id": "CMP055",
+    "message": "Hey team! Thanks for reaching out. I'd love to work with you on this. The Horizon Leather Carry-On sounds perfect for my content. Count me in! Let me know what's next.",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly accepts the collaboration using phrases like 'Count me in!' and 'I'd love to work with you', with no mention of alternative terms or questions."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 19.04
+  },
+  {
+    "reply_id": "REP218",
+    "campaign_id": "CMP055",
+    "message": "Hi, thanks for thinking of me. Unfortunately, I'm fully booked during that campaign window so I'll have to pass. Best of luck!",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator states they are fully booked and will have to pass, clearly declining the opportunity."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 20.909
+  },
+  {
+    "reply_id": "REP219",
+    "campaign_id": "CMP055",
+    "message": "Hey! Thanks for reaching out. The concept sounds cool, but my rate for this type of deliverable is usually around $600 USD. Would you be open to matching that?",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": "600",
+      "currency": "USD"
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": "600",
+      "currency": "USD",
+      "reasoning": "The creator explicitly states their rate for the deliverable is $600 USD and asks if the agency is open to matching that amount, which constitutes a proposal for different compensation terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 25.768
+  },
+  {
+    "reply_id": "REP220",
+    "campaign_id": "CMP055",
+    "message": "Hey there, thanks for the invite! Quick question before we move forward\u2014are there any exclusivity clauses regarding other travel brands during this period? Just want to check.",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they have a quick question regarding exclusivity clauses before moving forward. This is a request for additional information about contract terms without proposing alternative compensation or accepting/rejecting the offer."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 12.376
+  },
+  {
+    "reply_id": "REP221",
+    "campaign_id": "CMP056",
+    "message": "This looks like a fantastic fit for my channel. I'd be really happy to move forward with the Apex Carry-On integration. Feel free to send over the agreement whenever you're ready.",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they are happy to move forward with the integration and requests the agreement, indicating acceptance of the existing offer without proposing changes to compensation or terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 11.854
+  },
+  {
+    "reply_id": "REP222",
+    "campaign_id": "CMP056",
+    "message": "Hey, appreciate you reaching out! I'm going to pass on this one though. Thanks anyway!",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states 'I'm going to pass on this one though', indicating a decline of the opportunity without proposing alternative terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 14.692
+  },
+  {
+    "reply_id": "REP223",
+    "campaign_id": "CMP056",
+    "message": "Hey! I'm interested in this collab, but I can't start on Jan 31st. Could we push the campaign start date to mid-February instead? Let me know if that works.",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator proposes a change to the campaign start date (from Jan 31st to mid-February), which constitutes a change to existing commercial terms. No new compensation amount is requested, so proposed_rate and currency are null."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 66.751
+  },
+  {
+    "reply_id": "REP224",
+    "campaign_id": "CMP056",
+    "message": "Thanks for the offer. Could you clarify how the content approval process works for the YouTube integration? Need to know how many revisions are included.",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator is requesting additional information about the content approval process and revision limits without accepting, rejecting, or proposing alternative compensation terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 13.911
+  },
+  {
+    "reply_id": "REP225",
+    "campaign_id": "CMP057",
+    "message": "Hey! Thanks for reaching out. I'd love to collaborate on this. The $1000 offer works for me. Let me know the next steps!",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they would love to collaborate and confirms the existing $1000 offer works for them, indicating acceptance of the current terms. According to the rules, proposed_rate and currency must be null when the intent is accept, even if an existing compensation amount is mentioned."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 11.874
+  },
+  {
+    "reply_id": "REP226",
+    "campaign_id": "CMP057",
+    "message": "Hi! Thanks so much for thinking of me for the Pulse Glow launch. Unfortunately, I'm currently committed to a similar partnership in the lighting space, so I won't be able to move forward with this one. Appreciate you reaching out though!",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they are committed to a similar partnership and won't be able to move forward with the opportunity, indicating a clear decline."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 11.324
+  },
+  {
+    "reply_id": "REP227",
+    "campaign_id": "CMP057",
+    "message": "Hi there! Thank you for sending this over. I really like the concept for the night-time setup video. I'd be keen to collaborate, though my rate for this type of deliverable is $1200 USD. Let me know if that works for you!",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": "1200",
+      "currency": "USD"
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": "1200",
+      "currency": "USD",
+      "reasoning": "The creator expresses interest in collaborating but explicitly states their rate for the deliverable is $1200 USD, proposing new compensation terms rather than accepting the original offer."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 20.416
+  },
+  {
+    "reply_id": "REP228",
+    "campaign_id": "CMP057",
+    "message": "Hey! Thanks for reaching out about the Pulse Glow lamp. The campaign sounds interesting. Before we move forward, could you let me know how product shipping works for this one? Just want to make sure I have everything in time for the dates.",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator expresses interest but explicitly requests clarification on product shipping logistics before moving forward. This constitutes a request for additional information without accepting, rejecting, or proposing alternative compensation terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 19.494
+  },
+  {
+    "reply_id": "REP229",
+    "campaign_id": "CMP058",
+    "message": "Hey! This sounds awesome, I'm definitely down for the Smart Skin Analyzer collab. The unboxing concept fits my feed well. Just send over the next steps whenever you're ready!",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they are 'definitely down for the... collab' and asks to proceed with next steps, indicating clear agreement to the existing offer without requesting changes to terms or compensation."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 13.892
+  },
+  {
+    "reply_id": "REP230",
+    "campaign_id": "CMP058",
+    "message": "Hello, thank you for the invitation to collaborate on the Smart Skin Analyzer launch. Unfortunately, due to prior commitments during the proposed campaign window, I am unable to participate at this time. I wish you the best with the launch.",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they are unable to participate due to prior commitments, which constitutes a decline of the collaboration opportunity."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 18.478
+  },
+  {
+    "reply_id": "REP231",
+    "campaign_id": "CMP058",
+    "message": "Hi there, thanks for sharing this opportunity. The unboxing concept sounds engaging for my audience. I would be open to discussing this further, though I typically look for around $6800 USD for this scope of work. Is there any flexibility there?",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": "6800",
+      "currency": "USD"
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": "6800",
+      "currency": "USD",
+      "reasoning": "The creator expresses interest but explicitly states a typical rate of $6800 USD for the scope of work and inquiries about flexibility regarding this amount, which constitutes a proposal for alternative compensation terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 50.639
+  },
+  {
+    "reply_id": "REP232",
+    "campaign_id": "CMP058",
+    "message": "Hello, thank you for considering me for this campaign. Before confirming availability, could you please clarify the terms regarding content usage rights? Specifically, I'd like to know if there are any restrictions on whitelisting or long-term usage.",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator is requesting clarification on content usage rights and restrictions before confirming availability. They are not accepting, rejecting, or negotiating price, but seeking additional information."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 15.727
+  },
+  {
+    "reply_id": "REP233",
+    "campaign_id": "CMP059",
+    "message": "Thank you for reaching out. I would be delighted to partner with Harvest Table on this TikTok video. The proposed dates work well with my schedule, and I am happy to proceed with the $500 flat fee. Please let me know the next steps.",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they are delighted to partner and happy to proceed with the mentioned fee, confirming acceptance of the existing offer. According to rules, acceptance requires proposed_rate and currency to be null."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 20.841
+  },
+  {
+    "reply_id": "REP234",
+    "campaign_id": "CMP059",
+    "message": "Hey there! Thanks so much for thinking of me for this campaign. I absolutely love what Harvest Table is doing, but unfortunately I'm fully booked during those specific dates in January. I'd love to stay in touch for future opportunities though!",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly states they are fully booked during the campaign dates, which constitutes a decline of the current opportunity despite interest in future collaborations."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 15.826
+  },
+  {
+    "reply_id": "REP235",
+    "campaign_id": "CMP059",
+    "message": "Hey! This sounds like a fun concept. I'm definitely interested in collaborating, but my rate for this type of content is usually a bit higher. Would you be open to $575 for the video? Let me know if that works!",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": "575",
+      "currency": "USD"
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": "575",
+      "currency": "USD",
+      "reasoning": "The creator expresses interest in collaborating but explicitly states their rate is higher and proposes a specific new compensation amount of $575 for the video."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 11.015
+  },
+  {
+    "reply_id": "REP236",
+    "campaign_id": "CMP059",
+    "message": "Hey, thanks for the offer! Quick question before we move forward\u2014how does your content approval process usually work? Just wanna know if I need to submit drafts for review before posting.",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator is requesting information about the content approval process and draft submission requirements before proceeding, without accepting, rejecting, or negotiating compensation terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 11.913
+  },
+  {
+    "reply_id": "REP237",
+    "campaign_id": "CMP060",
+    "message": "Hey! Thanks for reaching out. I'm definitely available during those dates and would love to hop on board for the Wellness Week Plan. The offer sounds great too. Send over the details whenever you're ready!",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly confirms availability and states they would love to 'hop on board', indicating agreement to participate. They also mention 'The offer sounds great too', which confirms acceptance of the existing commercial terms without proposing changes or asking questions."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 15.453
+  },
+  {
+    "reply_id": "REP238",
+    "campaign_id": "CMP060",
+    "message": "Wow, thank you so much for the kind words and this incredible offer! I'm really flattered. At the moment though, I'm focusing on different types of partnerships for my stories, so I'll have to pass this time. Keep up the amazing work!",
+    "expected": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "reject",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator explicitly declines the opportunity by stating 'I'll have to pass this time' due to focusing on different types of partnerships."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 11.908
+  },
+  {
+    "reply_id": "REP239",
+    "campaign_id": "CMP060",
+    "message": "Thank you for considering me for this collaboration. I am very interested in the Wellness Week Plan, but would it be possible to shift the start date to January 2nd? That would fit my schedule much better. Please let me know if this adjustment is feasible.",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator proposes a specific change to the campaign start date (January 2nd), which constitutes a modification to the existing terms. According to the rules, proposing alternative terms classifies as a counteroffer, even if non-monetary. No new compensation amount is requested."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 66.117
+  },
+  {
+    "reply_id": "REP240",
+    "campaign_id": "CMP060",
+    "message": "Thank you for reaching out with this opportunity. Could you please clarify how the content approval process works for this campaign? I want to ensure I align with your guidelines before proceeding.",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "reasoning": "The creator is requesting clarification on the content approval process before making a decision, without accepting, rejecting, or proposing new commercial terms."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "exact_match": true,
+    "latency_seconds": 12.372
+  }
+]

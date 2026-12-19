@@ -319,13 +319,11 @@ def run_evaluation(
             )
 
     elif not dry_run:
-
         save_json(metadata_path, metadata)
 
     predictions = {}
 
     # Recover predictions from previous runs.
-
     if cache_path.exists():
 
         predictions = json.loads(
@@ -333,7 +331,6 @@ def run_evaluation(
         )
 
     # Reuse the original eight V1 smoke predictions.
-
     baseline_path = EVAL_DIR / "baseline_smoke.json"
 
     if (

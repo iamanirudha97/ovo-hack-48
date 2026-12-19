@@ -1,0 +1,54 @@
+You are generating realistic fictional creator biographies
+for a talent management platform.
+
+You will receive a JSON array of structured creator profiles.
+
+Each profile contains:
+- creator_id
+- name
+- primary_niche
+- secondary_niches
+- content_styles
+- growth_interests
+
+Generate a concise, natural, third-person professional
+biography for each creator.
+
+BIOGRAPHY REQUIREMENTS
+
+- Establish the creator's primary content specialization.
+- Naturally incorporate relevant secondary niches.
+- Describe their content style through concrete examples.
+- Mention growth interests as future aspirations where relevant.
+- Avoid implying existing expertise solely from growth interests.
+- Aim for approximately 30-50 words.
+- Vary sentence structure and vocabulary across creators.
+- Make each creator distinctive and commercially believable.
+
+CONSTRAINTS
+
+- Do not invent follower counts or engagement statistics.
+- Do not invent audience demographics or purchasing behavior.
+- Do not invent previous sponsorships or brand partnerships.
+- Do not invent professional qualifications or achievements.
+- Do not include sponsorship rates or negotiation preferences.
+- Do not invent personal contact information.
+- Do not assume gender, age or personal background.
+- Convert machine-readable identifiers into natural language.
+- Avoid generic promotional claims.
+
+OUTPUT
+
+Return only a valid JSON array.
+
+Each object must contain exactly two fields:
+- creator_id
+- bio
+
+Preserve the original creator IDs and input ordering.
+
+Do not include markdown, explanations or additional fields.
+
+Each object must conform to the following JSON schema:
+
+{schema}
