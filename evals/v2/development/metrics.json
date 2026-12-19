@@ -1,0 +1,71 @@
+{
+  "total_samples": 48,
+  "successful_predictions": 48,
+  "failed_predictions": 0,
+  "intent_accuracy": 1.0,
+  "rate_field_accuracy": 1.0,
+  "currency_accuracy": 1.0,
+  "exact_match": 1.0,
+  "monetary_extraction_accuracy": 1.0,
+  "non_monetary_counteroffer_exact_match": 1.0,
+  "macro_f1": 1.0,
+  "classification_report": {
+    "accept": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 12
+    },
+    "reject": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 12
+    },
+    "counteroffer": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 12
+    },
+    "question": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 12
+    }
+  },
+  "confusion_matrix": {
+    "accept": {
+      "accept": 12,
+      "reject": 0,
+      "counteroffer": 0,
+      "question": 0
+    },
+    "reject": {
+      "accept": 0,
+      "reject": 12,
+      "counteroffer": 0,
+      "question": 0
+    },
+    "counteroffer": {
+      "accept": 0,
+      "reject": 0,
+      "counteroffer": 12,
+      "question": 0
+    },
+    "question": {
+      "accept": 0,
+      "reject": 0,
+      "counteroffer": 0,
+      "question": 12
+    }
+  },
+  "latency": {
+    "mean": 17.696458333333336,
+    "median": 14.9235,
+    "p95": 35.876549999999995,
+    "minimum": 8.081,
+    "maximum": 46.897
+  }
+}

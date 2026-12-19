@@ -1,0 +1,66 @@
+[
+  {
+    "reply_id": "REP009",
+    "campaign_id": "CMP003",
+    "message": "Hey! Thanks for reaching out. I'm down for the Lumina launch—the $1,650 rate works for me. Send over the next steps when you can!",
+    "expected_intent": "accept",
+    "expected_proposed_rate": null,
+    "expected_currency": null
+  },
+  {
+    "reply_id": "REP010",
+    "campaign_id": "CMP003",
+    "message": "Wow, thank you so much for thinking of me! Lumina looks amazing, but I'm actually locked into a partnership with another skincare brand right now. I'd love to connect down the line though!",
+    "expected_intent": "reject",
+    "expected_proposed_rate": null,
+    "expected_currency": null
+  },
+  {
+    "reply_id": "REP011",
+    "campaign_id": "CMP003",
+    "message": "Thanks for the offer. I'd be interested at $1,850 USD for this project. Does that work for your budget?",
+    "expected_intent": "counteroffer",
+    "expected_proposed_rate": "1850",
+    "expected_currency": "USD"
+  },
+  {
+    "reply_id": "REP012",
+    "campaign_id": "CMP003",
+    "message": "Hey, this looks great! Quick question though—what's your payment schedule like? Just trying to plan things out on my end.",
+    "expected_intent": "question",
+    "expected_proposed_rate": null,
+    "expected_currency": null
+  },
+  {
+    "reply_id": "REP017",
+    "campaign_id": "CMP005",
+    "message": "Hi there! I'd love to work with Gilded Estate on this. The $900 offer is fine with me. What do you need from me to kick things off?",
+    "expected_intent": "accept",
+    "expected_proposed_rate": null,
+    "expected_currency": null
+  },
+  {
+    "reply_id": "REP018",
+    "campaign_id": "CMP005",
+    "message": "Thanks for the offer. I'm currently working with a competitor in the home decor niche, so I can't participate. Best of luck.",
+    "expected_intent": "reject",
+    "expected_proposed_rate": null,
+    "expected_currency": null
+  },
+  {
+    "reply_id": "REP019",
+    "campaign_id": "CMP005",
+    "message": "Thank you for this opportunity. I would be happy to collaborate, provided we could extend the campaign end date to mid-February. Please let me know if that is possible.",
+    "expected_intent": "counteroffer",
+    "expected_proposed_rate": null,
+    "expected_currency": null
+  },
+  {
+    "reply_id": "REP020",
+    "campaign_id": "CMP005",
+    "message": "This sounds so cool! I'm definitely interested. Could you let me know if there are any exclusivity requirements I should be aware of?",
+    "expected_intent": "question",
+    "expected_proposed_rate": null,
+    "expected_currency": null
+  }
+]

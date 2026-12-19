@@ -1,0 +1,212 @@
+[
+  {
+    "brand_id": "BR001",
+    "name": "AuraVibe Collective",
+    "description": "Curated wellness kits and mindful living accessories for the modern professional. AuraVibe Collective elevates daily routines with high-quality materials and sustainable design, targeting individuals who prioritize self-care and aesthetic harmony in their busy lives.",
+    "category": "lifestyle",
+    "market_segment": "premium"
+  },
+  {
+    "brand_id": "BR002",
+    "name": "Lumina Dermatology",
+    "description": "Advanced clinical formulations designed to restore radiance and combat aging. Lumina Dermatology serves discerning clients seeking effective, dermatologist-tested solutions. Our premium serums and creams blend cutting-edge science with botanical extracts for visible, luxurious results.",
+    "category": "skincare",
+    "market_segment": "premium"
+  },
+  {
+    "brand_id": "BR003",
+    "name": "Gilded Estate Interiors",
+    "description": "Bespoke furnishings and artisanal decor pieces for discerning homeowners. Gilded Estate Interiors offers exclusive, handcrafted designs using rare materials. Perfect for elite clients transforming estates into sanctuaries of opulence, emphasizing timeless elegance and unparalleled craftsmanship in every detailed creation.",
+    "category": "home_decor",
+    "market_segment": "luxury"
+  },
+  {
+    "brand_id": "BR004",
+    "name": "Vestige Capital",
+    "description": "Exclusive wealth management tools and investment platforms for growing portfolios. Vestige Capital empowers affluent individuals and entrepreneurs with personalized financial strategies. Our premium services provide secure, insightful guidance to maximize assets and secure long-term prosperity for sophisticated investors.",
+    "category": "finance",
+    "market_segment": "premium"
+  },
+  {
+    "brand_id": "BR005",
+    "name": "GlowDaily Essentials",
+    "description": "Affordable yet effective skincare routines for everyday confidence. GlowDaily Essentials provides reliable moisturizers and cleansers for young adults. Our mid-range products balance quality ingredients with accessible pricing, ensuring everyone can maintain healthy, glowing skin without breaking their monthly budget constraints.",
+    "category": "skincare",
+    "market_segment": "mid_range"
+  },
+  {
+    "brand_id": "BR006",
+    "name": "Aureate Systems",
+    "description": "Aureate Systems crafts bespoke smart home ecosystems using precious metals and rare materials. Designed for affluent technophiles seeking exclusivity, their devices blend seamless automation with artisanal aesthetics, redefining opulence in connected living spaces worldwide.",
+    "category": "technology",
+    "market_segment": "luxury"
+  },
+  {
+    "brand_id": "BR007",
+    "name": "VaultFlow",
+    "description": "VaultFlow offers intuitive budgeting tools and investment accounts for everyday professionals. Providing transparent fees and reliable customer support, the platform empowers middle-income users to manage wealth confidently without requiring extensive financial knowledge or high minimum balances.",
+    "category": "finance",
+    "market_segment": "mid_range"
+  },
+  {
+    "brand_id": "BR008",
+    "name": "Nexus Pay",
+    "description": "Nexus Pay provides flexible credit solutions and rewards cards for growing families. Focused on building credit health, their services offer competitive rates and cashback incentives tailored to responsible spenders seeking stability and practical financial growth opportunities.",
+    "category": "finance",
+    "market_segment": "mid_range"
+  },
+  {
+    "brand_id": "BR009",
+    "name": "Culinara Reserve",
+    "description": "Culinara Reserve delivers rare, globally sourced ingredients directly to discerning chefs and home cooks. Specializing in limited-edition harvests and artisanal preparations, the brand epitomizes gastronomic excellence for those who prioritize exceptional quality and unique culinary experiences above all else.",
+    "category": "food",
+    "market_segment": "luxury"
+  },
+  {
+    "brand_id": "BR010",
+    "name": "PixelGear",
+    "description": "PixelGear manufactures durable controllers and headsets designed for consistent performance without premium price tags. Targeting dedicated enthusiasts, their products balance comfort and functionality, ensuring reliable gameplay experiences for users seeking quality equipment on a reasonable budget.",
+    "category": "gaming",
+    "market_segment": "mid_range"
+  },
+  {
+    "brand_id": "BR011",
+    "name": "VoltGear",
+    "description": "VoltGear offers essential gaming peripherals like mice and keyboards designed for casual players seeking value. Our durable equipment delivers reliable performance without breaking the bank, making competitive gaming accessible to everyone on a tight budget.",
+    "category": "gaming",
+    "market_segment": "budget"
+  },
+  {
+    "brand_id": "BR012",
+    "name": "AuraSkin",
+    "description": "AuraSkin provides effective daily skincare routines featuring serums and moisturizers for busy professionals. We balance quality ingredients with accessible pricing, ensuring healthy skin maintenance fits seamlessly into your lifestyle without requiring luxury spending or complex regimens.",
+    "category": "skincare",
+    "market_segment": "mid_range"
+  },
+  {
+    "brand_id": "BR013",
+    "name": "Ethereal Vantage",
+    "description": "Ethereal Vantage crafts exclusive skincare formulations using rare botanical extracts for discerning clients. Our premium anti-aging treatments offer a transformative experience, combining scientific innovation with opulent packaging to deliver unparalleled radiance and status for the ultimate self-care ritual.",
+    "category": "skincare",
+    "market_segment": "luxury"
+  },
+  {
+    "brand_id": "BR014",
+    "name": "PulseFit",
+    "description": "PulseFit supplies essential home workout equipment like resistance bands and mats for beginners. We focus on durability and affordability, empowering individuals to start their fitness journey without expensive gym memberships or high-end gear investments.",
+    "category": "fitness",
+    "market_segment": "budget"
+  },
+  {
+    "brand_id": "BR015",
+    "name": "BloomCare",
+    "description": "BloomCare delivers reliable skincare solutions using naturally derived ingredients for sensitive skin types. Our mid-range products provide consistent hydration and protection, offering trustworthy results for everyday users who prioritize safety and effectiveness over extravagant marketing claims.",
+    "category": "skincare",
+    "market_segment": "mid_range"
+  },
+  {
+    "brand_id": "BR016",
+    "name": "RoamEasy",
+    "description": "RoamEasy connects budget-conscious travelers with affordable hostels and shared accommodations worldwide. Designed for students and backpackers, the platform prioritizes cost-effective booking without compromising safety, making global exploration accessible to everyone regardless of financial constraints.",
+    "category": "travel",
+    "market_segment": "budget"
+  },
+  {
+    "brand_id": "BR017",
+    "name": "AuraLiving",
+    "description": "AuraLiving offers curated home decor and exclusive lifestyle accessories for discerning customers. Emphasizing artisanal craftsmanship and sustainable materials, the brand caters to individuals seeking elevated everyday experiences that reflect sophistication and a commitment to refined living standards.",
+    "category": "lifestyle",
+    "market_segment": "premium"
+  },
+  {
+    "brand_id": "BR018",
+    "name": "Vesta Apparel",
+    "description": "Vesta Apparel delivers trend-forward clothing inspired by high-fashion runways at accessible price points. Targeting style-conscious professionals, the brand balances quality fabrics with modern designs, offering a sophisticated wardrobe suitable for work and leisure without the exclusive luxury markup.",
+    "category": "luxury_fashion",
+    "market_segment": "mid_range"
+  },
+  {
+    "brand_id": "BR019",
+    "name": "GildedThread",
+    "description": "GildedThread specializes in premium accessories and ready-to-wear collections blending contemporary aesthetics with timeless elegance. Aimed at aspirational shoppers, the brand provides polished looks using durable materials, ensuring customers feel luxurious while staying within a reasonable monthly clothing budget.",
+    "category": "luxury_fashion",
+    "market_segment": "mid_range"
+  },
+  {
+    "brand_id": "BR020",
+    "name": "ZenPath",
+    "description": "ZenPath provides essential wellness products including yoga mats and basic supplements at wallet-friendly prices. Focused on beginners and cost-aware consumers, the brand democratizes self-care routines, ensuring mental and physical health tools are available to all without requiring significant financial investment.",
+    "category": "wellness",
+    "market_segment": "budget"
+  },
+  {
+    "brand_id": "BR021",
+    "name": "Aura Botanics",
+    "description": "Aura Botanics offers plant-based skincare formulations designed for discerning individuals seeking visible results. Positioned at the premium level, the brand combines scientific innovation with natural ingredients to deliver radiant complexion solutions for modern beauty enthusiasts.",
+    "category": "beauty",
+    "market_segment": "premium"
+  },
+  {
+    "brand_id": "BR022",
+    "name": "Ethos Home",
+    "description": "Ethos Home curates sophisticated home accessories and decor for the modern urbanite. Emphasizing craftsmanship and timeless design, this premium lifestyle brand empowers customers to elevate their living spaces with unique, high-quality pieces that reflect personal style and comfort.",
+    "category": "lifestyle",
+    "market_segment": "premium"
+  },
+  {
+    "brand_id": "BR023",
+    "name": "Vitalis Elite",
+    "description": "Vitalis Elite provides exclusive holistic health solutions and personalized supplementation for affluent clients. As a luxury wellness brand, it focuses on bespoke nutrition plans and rare adaptogens, ensuring optimal vitality and longevity for those who demand the utmost in self-care.",
+    "category": "wellness",
+    "market_segment": "luxury"
+  },
+  {
+    "brand_id": "BR024",
+    "name": "FundFlow",
+    "description": "FundFlow delivers accessible financial planning tools and banking services for everyday consumers. This mid-range brand simplifies money management through intuitive apps and low-fee investment options, helping users build stability and achieve goals without requiring extensive financial expertise or high capital.",
+    "category": "finance",
+    "market_segment": "mid_range"
+  },
+  {
+    "brand_id": "BR025",
+    "name": "Nomad Nest",
+    "description": "Nomad Nest offers affordable accommodation booking and travel gear for backpackers and students. Focused on budget-conscious explorers, this brand provides practical solutions for safe, comfortable journeys without breaking the bank, ensuring everyone can experience the world regardless of financial constraints.",
+    "category": "travel",
+    "market_segment": "budget"
+  },
+  {
+    "brand_id": "BR026",
+    "name": "Obsidian Vault",
+    "description": "Obsidian Vault crafts bespoke gaming consoles and peripherals using aerospace-grade aluminum and genuine leather. Designed for elite collectors and professional streamers, each piece is hand-finished to offer unparalleled performance and exclusivity in the high-stakes gaming world.",
+    "category": "gaming",
+    "market_segment": "luxury"
+  },
+  {
+    "brand_id": "BR027",
+    "name": "Lumina Living",
+    "description": "Lumina Living offers curated furniture and lighting solutions for modern interiors. Targeting design-conscious homeowners, the brand combines sustainable materials with contemporary aesthetics. Each piece reflects sophisticated craftsmanship, ensuring your living space exudes elegance and comfort without compromising on functional durability.",
+    "category": "home_decor",
+    "market_segment": "premium"
+  },
+  {
+    "brand_id": "BR028",
+    "name": "Stratos Journeys",
+    "description": "Stratos Journeys provides premium travel planning and luxury luggage for discerning explorers. We specialize in curated itineraries and durable, stylish gear designed for frequent flyers. Our service ensures seamless transitions between destinations, catering to professionals who value time, comfort, and reliable elegance abroad.",
+    "category": "travel",
+    "market_segment": "premium"
+  },
+  {
+    "brand_id": "BR029",
+    "name": "Daily Pulse",
+    "description": "Daily Pulse delivers affordable lifestyle accessories and wellness essentials for everyday use. Aimed at students and young adults, our products prioritize functionality and trend-aware designs. We believe style should be accessible, offering versatile items that fit seamlessly into busy lives without stretching monthly budgets.",
+    "category": "lifestyle",
+    "market_segment": "budget"
+  },
+  {
+    "brand_id": "BR030",
+    "name": "Harvest Table",
+    "description": "Harvest Table creates ready-to-eat meal kits using locally sourced ingredients. Perfect for busy families seeking healthy options, our recipes balance nutrition and flavor. We offer consistent quality at reasonable prices, making wholesome dining accessible for households that want better food without the premium gourmet cost.",
+    "category": "food",
+    "market_segment": "mid_range"
+  }
+]

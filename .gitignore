@@ -221,3 +221,23 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# macOS
+.DS_Store
+
+# Environment configuration
+.env.*
+!.env.example
+
+# Synthetic generation checkpoints
+data/campaign_batches/
+data/replies_checkpoint.json
+
+# Temporary generation samples
+data/campaigns_v3_sample.json
+
+# Temporary files
+*.tmp
+
+# Evaluation prediction caches
+evals/*/*/predictions.json

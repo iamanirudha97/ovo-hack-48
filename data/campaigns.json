@@ -1,0 +1,2455 @@
+[
+  {
+    "campaign_id": "CMP001",
+    "brand_id": "BR001",
+    "campaign_name": "AuraVibe Holiday Reset",
+    "objective": "conversions",
+    "product_name": "Mindful Morning Ritual Kit",
+    "product_description": "A curated box featuring a ceramic meditation bowl, organic herbal blend, and silk eye mask designed to streamline morning routines for busy professionals seeking balance.",
+    "product_price": "216.94",
+    "platform": "tiktok",
+    "deliverable": "video",
+    "budget_per_creator": "2750",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2026-12-29",
+    "end_date": "2027-01-07",
+    "target_age_groups": [
+      "36-45",
+      "18-24"
+    ],
+    "target_interests": [
+      "lifestyle",
+      "finance",
+      "technology"
+    ],
+    "target_behaviors": [
+      "trend_following",
+      "self_care"
+    ],
+    "target_time_windows": [
+      "night",
+      "afternoon"
+    ],
+    "target_geographies": [
+      "USA"
+    ],
+    "preferred_content_styles": [
+      "unboxing"
+    ],
+    "creative_brief": "Create an unboxing video showcasing the premium packaging and tactile materials. Highlight the transition from chaotic mornings to calm starts, targeting viewers browsing during afternoon or night windows who follow lifestyle and finance trends.",
+    "call_to_action": "Shop the Holiday Reset Kit today.",
+    "offer_message": "Dear Partner, We represent AuraVibe Collective and are inviting you to collaborate on our upcoming Holiday Reset campaign. We are requesting one TikTok video deliverable focused on an unboxing experience that highlights our Mindful Morning Ritual Kit. The creative concept should emphasize aesthetic harmony and self-care benefits for modern professionals. We are offering a flat fee compensation of $2,750 USD for this partnership. The campaign runs from 2026-12-29 to 2027-01-07. Please let us know if you are available to discuss this opportunity further."
+  },
+  {
+    "campaign_id": "CMP002",
+    "brand_id": "BR001",
+    "campaign_name": "New Year Intention Setting",
+    "objective": "brand_awareness",
+    "product_name": "Serenity Space Diffuser Set",
+    "product_description": "An ultrasonic aromatherapy diffuser paired with essential oils, crafted to enhance focus and relaxation in home offices or living spaces for mindful individuals.",
+    "product_price": "170.63",
+    "platform": "tiktok",
+    "deliverable": "video",
+    "budget_per_creator": "12000",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-05",
+    "end_date": "2027-01-13",
+    "target_age_groups": [
+      "46-55",
+      "36-45"
+    ],
+    "target_interests": [
+      "lifestyle",
+      "technology",
+      "skincare"
+    ],
+    "target_behaviors": [
+      "online_shopping",
+      "trend_following"
+    ],
+    "target_time_windows": [
+      "evening",
+      "overnight"
+    ],
+    "target_geographies": [
+      "USA",
+      "UK"
+    ],
+    "preferred_content_styles": [
+      "day_in_the_life",
+      "storytelling"
+    ],
+    "creative_brief": "Develop a day-in-the-life narrative showing how the diffuser integrates into work and wind-down routines. Use storytelling to connect with audiences interested in lifestyle and skincare during evening hours, leveraging trend-following behaviors.",
+    "call_to_action": "Elevate your space with AuraVibe.",
+    "offer_message": "Hi there! We have been admiring your content and would love to work with you on behalf of AuraVibe Collective. For this brand awareness initiative, we need a TikTok video that weaving our Serenity Space Diffuser Set into a storytelling or day-in-the-life format. We believe your audience would resonate with our focus on aesthetic harmony. The sponsorship compensation is $12,000 USD for the deliverable. Campaign dates are set from 2027-01-05 to 2027-01-13. We would be thrilled to hear your thoughts on this collaboration."
+  },
+  {
+    "campaign_id": "CMP003",
+    "brand_id": "BR002",
+    "campaign_name": "Lumina Radiance Launch",
+    "objective": "product_launch",
+    "product_name": "Revitalizing Night Serum",
+    "product_description": "A potent clinical serum formulated with botanical extracts to improve skin texture and brightness while you sleep, suitable for discerning clients seeking luxurious results.",
+    "product_price": "68.22",
+    "platform": "youtube",
+    "deliverable": "short",
+    "budget_per_creator": "1650",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-25",
+    "end_date": "2027-02-16",
+    "target_age_groups": [
+      "25-35",
+      "36-45"
+    ],
+    "target_interests": [
+      "skincare",
+      "lifestyle"
+    ],
+    "target_behaviors": [
+      "daily_wellness",
+      "premium_shopping",
+      "self_care"
+    ],
+    "target_time_windows": [
+      "early_morning",
+      "night"
+    ],
+    "target_geographies": [
+      "USA"
+    ],
+    "preferred_content_styles": [
+      "cinematic"
+    ],
+    "creative_brief": "Produce a cinematic YouTube Short highlighting the texture and application of the serum. Focus on visual luxury and self-care rituals suitable for early morning or night viewing, appealing to skincare and lifestyle interests.",
+    "call_to_action": "Discover visible radiance now.",
+    "offer_message": "Get ready to glow with Lumina Dermatology! We are launching our new Revitalizing Night Serum and want you to be part of the excitement. We are looking for a cinematic YouTube Short that captures the luxury and science behind the product. Your creative vision would be perfect for this product launch objective. We are prepared to offer $1,650 USD in sponsorship compensation for this project. The campaign window opens on 2027-01-25 and closes on 2027-02-16. Reach out if you are interested in creating something beautiful with us."
+  },
+  {
+    "campaign_id": "CMP004",
+    "brand_id": "BR002",
+    "campaign_name": "Lumina Daily Glow Review",
+    "objective": "engagement",
+    "product_name": "Hydrating Day Cream",
+    "product_description": "A lightweight moisturizer designed to protect and nourish skin throughout the day without heavy residue, blending cutting-edge science with botanical extracts.",
+    "product_price": "46.34",
+    "platform": "tiktok",
+    "deliverable": "video",
+    "budget_per_creator": "600",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2026-12-31",
+    "end_date": "2027-01-09",
+    "target_age_groups": [
+      "25-35"
+    ],
+    "target_interests": [
+      "skincare",
+      "food",
+      "lifestyle"
+    ],
+    "target_behaviors": [
+      "online_shopping",
+      "daily_wellness",
+      "premium_shopping"
+    ],
+    "target_time_windows": [
+      "late_morning",
+      "early_morning"
+    ],
+    "target_geographies": [
+      "USA"
+    ],
+    "preferred_content_styles": [
+      "product_review"
+    ],
+    "creative_brief": "Film an honest product review video demonstrating application and immediate finish. Engage viewers interested in skincare and food lifestyle content during late morning slots to drive engagement.",
+    "call_to_action": "Try the Hydrating Day Cream.",
+    "offer_message": "We are seeking creators for an upcoming engagement campaign with Lumina Dermatology. The requirement is one TikTok video deliverable in a product review style featuring our Hydrating Day Cream. We need clear communication of benefits for an audience interested in premium shopping and daily wellness. The budget for this deliverable is $600 USD. Campaign duration is from 2026-12-31 to 2027-01-09. Please respond if you wish to proceed with this offer."
+  },
+  {
+    "campaign_id": "CMP005",
+    "brand_id": "BR003",
+    "campaign_name": "Gilded Craftsmanship Series",
+    "objective": "engagement",
+    "product_name": "Artisanal Ceramic Vase",
+    "product_description": "A hand-thrown ceramic vase featuring rare glazes and organic shapes, intended as a statement piece for luxury interiors and elite clients transforming estates.",
+    "product_price": "871.75",
+    "platform": "tiktok",
+    "deliverable": "video",
+    "budget_per_creator": "900",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-02",
+    "end_date": "2027-01-31",
+    "target_age_groups": [
+      "36-45"
+    ],
+    "target_interests": [
+      "home_decor"
+    ],
+    "target_behaviors": [
+      "online_shopping",
+      "sustainable_living"
+    ],
+    "target_time_windows": [
+      "afternoon",
+      "night"
+    ],
+    "target_geographies": [
+      "USA"
+    ],
+    "preferred_content_styles": [
+      "educational"
+    ],
+    "creative_brief": "Create an educational video explaining the craftsmanship and material sourcing behind the vase. Appeal to home decor enthusiasts interested in sustainable living during afternoon or night browsing windows.",
+    "call_to_action": "Explore the collection.",
+    "offer_message": "Hello, We at Gilded Estate Interiors truly admire your eye for design and would love to build a relationship with you. We are proposing a TikTok video deliverable that educates viewers on the craftsmanship of our Artisanal Ceramic Vase. This engagement campaign aligns well with your focus on quality and aesthetics. Our offer for this partnership is $900 USD. The campaign is scheduled to run from 2027-01-02 to 2027-01-31. We hope to hear from you soon regarding this opportunity."
+  },
+  {
+    "campaign_id": "CMP006",
+    "brand_id": "BR003",
+    "campaign_name": "Estate Illumination Initiative",
+    "objective": "brand_awareness",
+    "product_name": "Artisan Smart Chandelier",
+    "product_description": "Handcrafted lighting fixture with integrated smart home compatibility, designed for luxury living spaces seeking both elegance and modern convenience at a retail price of $1417.40.",
+    "product_price": "1417.4",
+    "platform": "tiktok",
+    "deliverable": "video",
+    "budget_per_creator": "950",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-11",
+    "end_date": "2027-02-09",
+    "target_age_groups": [
+      "36-45"
+    ],
+    "target_interests": [
+      "home_decor",
+      "technology"
+    ],
+    "target_behaviors": [
+      "online_shopping"
+    ],
+    "target_time_windows": [
+      "evening"
+    ],
+    "target_geographies": [
+      "USA"
+    ],
+    "preferred_content_styles": [
+      "tutorial",
+      "educational"
+    ],
+    "creative_brief": "Create an educational TikTok video demonstrating how to integrate the chandelier into a smart home ecosystem, highlighting evening ambiance for homeowners aged 36-45 interested in decor and technology.",
+    "call_to_action": "Discover timeless elegance today.",
+    "offer_message": "Dear Partner, Gilded Estate Interiors is pleased to invite you to collaborate on our Estate Illumination Initiative. We are seeking a TikTok video deliverable that educates viewers on integrating artisanal lighting with smart home technology. The creative concept should focus on evening viewing windows, showcasing timeless elegance for discerning homeowners. Compensation for this project is set at $950 USD. The campaign runs from 2027-01-11 to 2027-02-09. Please respond to this message if you are interested in discussing this opportunity further."
+  },
+  {
+    "campaign_id": "CMP007",
+    "brand_id": "BR004",
+    "campaign_name": "Vestige Vision Launch",
+    "objective": "product_launch",
+    "product_name": "Premier Portfolio App Subscription",
+    "product_description": "A monthly subscription service offering personalized financial strategies and secure investment insights for sophisticated investors managing growing assets, available for $48.20.",
+    "product_price": "48.2",
+    "platform": "tiktok",
+    "deliverable": "video",
+    "budget_per_creator": "950",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-22",
+    "end_date": "2027-02-21",
+    "target_age_groups": [
+      "36-45"
+    ],
+    "target_interests": [
+      "finance",
+      "food",
+      "technology"
+    ],
+    "target_behaviors": [
+      "price_sensitive"
+    ],
+    "target_time_windows": [
+      "night"
+    ],
+    "target_geographies": [
+      "USA"
+    ],
+    "preferred_content_styles": [
+      "cinematic"
+    ],
+    "creative_brief": "Produce a cinematic TikTok video launching the app, targeting affluent individuals interested in finance and technology during night viewing windows.",
+    "call_to_action": "Secure your prosperity now.",
+    "offer_message": "Hi there, we have been following your work and think you would be perfect for Vestige Capital. We are launching our Premier Portfolio App Subscription and need a TikTok video to spread the word. The idea is to create a cinematic piece that resonates with investors who value secure guidance. We are offering $950 USD for this collaboration. Campaign dates are fixed from 2027-01-22 to 2027-02-21. Let us know if you would like to move forward with this partnership."
+  },
+  {
+    "campaign_id": "CMP008",
+    "brand_id": "BR004",
+    "campaign_name": "Wealth Vision Shorts",
+    "objective": "engagement",
+    "product_name": "Wealth Growth Tracker Tool",
+    "product_description": "An interactive digital tool designed to help entrepreneurs and travelers visualize asset maximization and long-term prosperity securely, priced at $40.99.",
+    "product_price": "40.99",
+    "platform": "youtube",
+    "deliverable": "short",
+    "budget_per_creator": "6750",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-11",
+    "end_date": "2027-02-04",
+    "target_age_groups": [
+      "36-45",
+      "25-35"
+    ],
+    "target_interests": [
+      "finance",
+      "travel"
+    ],
+    "target_behaviors": [
+      "online_shopping"
+    ],
+    "target_time_windows": [
+      "early_morning"
+    ],
+    "target_geographies": [
+      "USA"
+    ],
+    "preferred_content_styles": [
+      "entertainment"
+    ],
+    "creative_brief": "Develop an entertaining YouTube Short that engages viewers aged 25-45 interested in finance and travel, optimized for early morning viewing habits.",
+    "call_to_action": "Start tracking your growth.",
+    "offer_message": "Exciting opportunity alert! Vestige Capital wants to partner with you for our Wealth Growth Tracker Tool launch. We need a YouTube Short that entertains while informing viewers about maximizing assets. The style should be engaging and fit an entertainment focus. Your compensation will be $6750 USD for this deliverable. We are scheduled to run this from 2027-01-11 to 2027-02-04. Are you available to discuss the creative details soon?"
+  },
+  {
+    "campaign_id": "CMP009",
+    "brand_id": "BR005",
+    "campaign_name": "GlowDaily Night Ritual",
+    "objective": "brand_awareness",
+    "product_name": "Hydrating Night Serum",
+    "product_description": "A reliable moisturizer formulated for young adults to maintain healthy skin overnight without exceeding monthly budget constraints, retailing at $18.91.",
+    "product_price": "18.91",
+    "platform": "instagram",
+    "deliverable": "story",
+    "budget_per_creator": "10900",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-02-01",
+    "end_date": "2027-02-21",
+    "target_age_groups": [
+      "25-35"
+    ],
+    "target_interests": [
+      "skincare",
+      "technology"
+    ],
+    "target_behaviors": [
+      "self_care"
+    ],
+    "target_time_windows": [
+      "evening",
+      "night"
+    ],
+    "target_geographies": [
+      "USA"
+    ],
+    "preferred_content_styles": [
+      "cinematic"
+    ],
+    "creative_brief": "Design a cinematic Instagram Story sequence highlighting self-care routines during evening and night windows for audiences interested in skincare and technology.",
+    "call_to_action": "Glow every day.",
+    "offer_message": "Regarding sponsorship opportunity: GlowDaily Essentials is seeking partners for our Hydrating Night Serum. We require an Instagram Story deliverable focused on cinematic self-care visuals. The target audience includes young adults prioritizing skincare routines. The flat fee for this campaign is $10900 USD. Execution dates are strictly 2027-02-01 to 2027-02-21. Please reply indicating your availability for this campaign."
+  },
+  {
+    "campaign_id": "CMP010",
+    "brand_id": "BR005",
+    "campaign_name": "Tech-Shield Skin Care",
+    "objective": "engagement",
+    "product_name": "Daily Defense Moisturizer",
+    "product_description": "An affordable cleanser and moisturizer combo balancing quality ingredients with accessible pricing for everyday confidence and skin health, available for $17.03.",
+    "product_price": "17.03",
+    "platform": "tiktok",
+    "deliverable": "video",
+    "budget_per_creator": "4250",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-30",
+    "target_age_groups": [
+      "25-35"
+    ],
+    "target_interests": [
+      "skincare",
+      "technology",
+      "gaming"
+    ],
+    "target_behaviors": [
+      "premium_shopping",
+      "self_care"
+    ],
+    "target_time_windows": [
+      "evening",
+      "early_morning"
+    ],
+    "target_geographies": [
+      "USA"
+    ],
+    "preferred_content_styles": [
+      "product_review"
+    ],
+    "creative_brief": "Film a product review TikTok video demonstrating the moisturizer's benefits for gamers and tech users, scheduled for evening or early morning viewing.",
+    "call_to_action": "Protect your glow.",
+    "offer_message": "Hope you are having a great week. The team at GlowDaily Essentials would love to work with you on our Daily Defense Moisturizer. We are looking for a TikTok video review that feels authentic to your style. The concept involves showing how the product fits into a tech-heavy lifestyle. We have allocated $4250 USD for your compensation. The campaign window opens 2027-01-01 and closes 2027-01-30. We look forward to hearing your thoughts on this collaboration."
+  },
+  {
+    "campaign_id": "CMP011",
+    "brand_id": "BR006",
+    "campaign_name": "Aureate Gold Standard Launch",
+    "objective": "conversions",
+    "product_name": "Aureate Core Hub",
+    "product_description": "A bespoke smart home controller finished in 24k gold plating designed for affluent technophiles. It seamlessly automates lighting and security while serving as a centerpiece of opulence for connected living spaces.",
+    "product_price": "2079.71",
+    "platform": "youtube",
+    "deliverable": "dedicated_video",
+    "budget_per_creator": "700",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-29",
+    "end_date": "2027-02-28",
+    "target_age_groups": [
+      "18-24"
+    ],
+    "target_interests": [
+      "technology"
+    ],
+    "target_behaviors": [
+      "trend_following",
+      "online_shopping"
+    ],
+    "target_time_windows": [
+      "night",
+      "afternoon"
+    ],
+    "target_geographies": [
+      "USA"
+    ],
+    "preferred_content_styles": [
+      "day_in_the_life",
+      "comparison"
+    ],
+    "creative_brief": "Produce a dedicated YouTube video featuring a day in the life segment where the creator compares standard smart hubs against the Aureate Core Hub. Highlight the artisanal aesthetics during evening setup routines to appeal to trend-following tech enthusiasts viewing at night or in the afternoon.",
+    "call_to_action": "Upgrade your home today",
+    "offer_message": "Dear Partner, Aureate Systems is initiating a campaign for the Aureate Core Hub and we invite you to collaborate. We require a dedicated YouTube video showcasing a day in the life comparison concept. The sponsorship compensation is $700 USD for the campaign period starting 2027-01-29 and ending 2027-02-28. Please let us know if you are interested in discussing this opportunity further."
+  },
+  {
+    "campaign_id": "CMP012",
+    "brand_id": "BR006",
+    "campaign_name": "Rare Earth Lighting Series",
+    "objective": "product_launch",
+    "product_name": "Aureate Lumina Strips",
+    "product_description": "Smart lighting strips utilizing rare earth materials to produce unique color hues. These strips offer seamless automation and artisanal aesthetics for luxury interiors seeking exclusivity.",
+    "product_price": "2286.38",
+    "platform": "tiktok",
+    "deliverable": "video",
+    "budget_per_creator": "450",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-08",
+    "end_date": "2027-02-07",
+    "target_age_groups": [
+      "46-55",
+      "36-45"
+    ],
+    "target_interests": [
+      "technology",
+      "lifestyle",
+      "luxury_fashion"
+    ],
+    "target_behaviors": [
+      "online_shopping"
+    ],
+    "target_time_windows": [
+      "night"
+    ],
+    "target_geographies": [
+      "USA"
+    ],
+    "preferred_content_styles": [
+      "tutorial"
+    ],
+    "creative_brief": "Create a TikTok video tutorial demonstrating the installation and aesthetic benefits of the lighting strips. Focus on the luxury fashion and technology intersection during night viewing windows to engage online shoppers aged 36 to 55.",
+    "call_to_action": "Illuminate your space",
+    "offer_message": "Hi there, we would love to work with you on promoting the Aureate Lumina Strips for Aureate Systems. The idea is to create a TikTok video tutorial that shows off the unique lighting hues. We are offering $450 USD for this project which runs from 2027-01-08 to 2027-02-07. We hope to hear from you soon about this potential collaboration."
+  },
+  {
+    "campaign_id": "CMP013",
+    "brand_id": "BR007",
+    "campaign_name": "VaultFlow Precision Budget",
+    "objective": "conversions",
+    "product_name": "VaultFlow Premium Dashboard",
+    "product_description": "An intuitive budgeting tool subscription designed for everyday professionals. It provides transparent fees and reliable support to help middle-income users manage wealth confidently without high minimum balances.",
+    "product_price": "25.88",
+    "platform": "instagram",
+    "deliverable": "reel",
+    "budget_per_creator": "14500",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2026-12-31",
+    "end_date": "2027-01-07",
+    "target_age_groups": [
+      "46-55"
+    ],
+    "target_interests": [
+      "finance",
+      "lifestyle",
+      "skincare"
+    ],
+    "target_behaviors": [
+      "early_risers",
+      "online_shopping"
+    ],
+    "target_time_windows": [
+      "late_morning"
+    ],
+    "target_geographies": [
+      "Canada"
+    ],
+    "preferred_content_styles": [
+      "comparison"
+    ],
+    "creative_brief": "Develop an Instagram reel comparing manual budgeting methods against the VaultFlow Premium Dashboard. Target early risers and online shoppers in Canada during late morning windows by highlighting efficiency and transparency for the 46-55 age demographic.",
+    "call_to_action": "Start your free trial",
+    "offer_message": "This is going to be huge! VaultFlow is launching the Premium Dashboard and we want you on board for an Instagram reel. Think comparison content that shows how much easier life gets with our tools. The sponsorship compensation is $14500 USD for the campaign duration between 2026-12-31 and 2027-01-07. Reach out if you want to jump on this!"
+  },
+  {
+    "campaign_id": "CMP014",
+    "brand_id": "BR007",
+    "campaign_name": "Travel Smart Savings",
+    "objective": "brand_awareness",
+    "product_name": "VaultFlow Travel Fund",
+    "product_description": "A specialized investment account feature within the VaultFlow platform aimed at helping users save for travel goals. It offers transparent fees and reliable customer support for practical financial growth.",
+    "product_price": "27.11",
+    "platform": "youtube",
+    "deliverable": "integration",
+    "budget_per_creator": "450",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2026-12-26",
+    "end_date": "2027-01-02",
+    "target_age_groups": [
+      "18-24",
+      "25-35"
+    ],
+    "target_interests": [
+      "finance",
+      "travel",
+      "lifestyle"
+    ],
+    "target_behaviors": [
+      "price_sensitive",
+      "online_shopping"
+    ],
+    "target_time_windows": [
+      "evening"
+    ],
+    "target_geographies": [
+      "USA",
+      "Other"
+    ],
+    "preferred_content_styles": [
+      "tutorial"
+    ],
+    "creative_brief": "Integrate VaultFlow Travel Fund into a YouTube video tutorial focused on travel budgeting. Address price-sensitive viewers aged 18-35 during evening viewing windows by demonstrating how to manage wealth confidently for upcoming trips.",
+    "call_to_action": "Open an account now",
+    "offer_message": "We are seeking a YouTube integration for the VaultFlow Travel Fund to drive brand awareness. The creative concept involves a tutorial on saving for travel using our platform. Compensation is fixed at $450 USD with campaign dates from 2026-12-26 to 2027-01-02. Please respond if you can meet these requirements."
+  },
+  {
+    "campaign_id": "CMP015",
+    "brand_id": "BR008",
+    "campaign_name": "Nexus Credit Journey",
+    "objective": "engagement",
+    "product_name": "Nexus Pay Rewards Card",
+    "product_description": "A flexible credit solutions card focused on building credit health for growing families. It offers competitive rates and cashback incentives tailored to responsible spenders seeking stability.",
+    "product_price": "28.79",
+    "platform": "instagram",
+    "deliverable": "story",
+    "budget_per_creator": "22800",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-02",
+    "end_date": "2027-02-01",
+    "target_age_groups": [
+      "18-24",
+      "36-45"
+    ],
+    "target_interests": [
+      "finance"
+    ],
+    "target_behaviors": [
+      "early_risers",
+      "price_sensitive"
+    ],
+    "target_time_windows": [
+      "late_morning"
+    ],
+    "target_geographies": [
+      "USA"
+    ],
+    "preferred_content_styles": [
+      "storytelling",
+      "comparison"
+    ],
+    "creative_brief": "Share an Instagram story using storytelling and comparison styles to discuss building credit stability with the Nexus Pay Rewards Card. Engage early risers and finance enthusiasts in the USA during late morning windows across the 18-24 and 36-45 age groups.",
+    "call_to_action": "Apply for your card",
+    "offer_message": "We admire your community and believe Nexus Pay would resonate well with them. We are proposing an Instagram story focused on storytelling about credit health for the Nexus Pay Rewards Card. The flat fee for this partnership is $22800 USD covering the period from 2027-01-02 to 2027-02-01. We would welcome the chance to discuss this with you."
+  },
+  {
+    "campaign_id": "CMP016",
+    "brand_id": "BR008",
+    "campaign_name": "Nexus Flex Financial Freedom",
+    "objective": "conversions",
+    "product_name": "Nexus Flex Credit Builder",
+    "product_description": "A subscription-based credit monitoring and building tool designed for young professionals. Helps users track spending habits and improve credit scores through responsible usage patterns.",
+    "product_price": "26.93",
+    "platform": "youtube",
+    "deliverable": "dedicated_video",
+    "budget_per_creator": "850",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-02",
+    "end_date": "2027-01-28",
+    "target_age_groups": [
+      "25-35"
+    ],
+    "target_interests": [
+      "finance",
+      "beauty",
+      "gaming"
+    ],
+    "target_behaviors": [
+      "early_risers",
+      "online_shopping"
+    ],
+    "target_time_windows": [
+      "late_morning",
+      "afternoon"
+    ],
+    "target_geographies": [
+      "UK"
+    ],
+    "preferred_content_styles": [
+      "product_review",
+      "day_in_the_life"
+    ],
+    "creative_brief": "Create a dedicated YouTube video integrating the Nexus Flex Credit Builder into a day-in-the-life vlog. Focus on how managing subscriptions and daily expenses fits into a broader financial stability plan for gamers and beauty enthusiasts. Highlight the ease of tracking costs during late morning planning sessions.",
+    "call_to_action": "Apply for your Nexus Flex Card today and start building your credit history.",
+    "offer_message": "Hello, I am reaching out on behalf of Nexus Pay regarding a potential collaboration. We are interested in securing a YouTube dedicated video featuring our Nexus Flex Credit Builder. The proposed sponsorship compensation is $850 USD. The campaign window runs from 2027-01-02 to 2027-01-28. We envision a product review style that fits naturally into your existing content flow. Please let me know if you are available to discuss this opportunity further."
+  },
+  {
+    "campaign_id": "CMP017",
+    "brand_id": "BR009",
+    "campaign_name": "Culinara Rare Harvest Experience",
+    "objective": "website_traffic",
+    "product_name": "Culinara Rare Harvest Box",
+    "product_description": "A curated selection of limited-edition global ingredients including truffles and saffron. Designed for home cooks seeking restaurant-quality flavors for special dinner parties.",
+    "product_price": "260.27",
+    "platform": "instagram",
+    "deliverable": "story",
+    "budget_per_creator": "800",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-27",
+    "end_date": "2027-02-04",
+    "target_age_groups": [
+      "18-24"
+    ],
+    "target_interests": [
+      "food",
+      "luxury_fashion"
+    ],
+    "target_behaviors": [
+      "price_sensitive",
+      "daily_wellness",
+      "sustainable_living"
+    ],
+    "target_time_windows": [
+      "late_morning",
+      "early_morning"
+    ],
+    "target_geographies": [
+      "USA",
+      "Canada"
+    ],
+    "preferred_content_styles": [
+      "storytelling"
+    ],
+    "creative_brief": "Develop an Instagram Story sequence documenting the unboxing and preparation of a meal using the Rare Harvest Box. Utilize storytelling elements to convey the exclusivity of the ingredients. Target early morning viewers interested in luxury fashion and sustainable living by highlighting ethical sourcing.",
+    "call_to_action": "Visit our site to reserve your limited-edition harvest box.",
+    "offer_message": "Hi there, I hope you are having a wonderful week. I represent Culinara Reserve and we would love to partner with you for an Instagram story campaign. We are offering a flat fee of $800 USD for this deliverable. The campaign dates are set from 2027-01-27 to 2027-02-04. We think your audience would appreciate the storytelling aspect of our rare ingredients. Would you be open to chatting about this?"
+  },
+  {
+    "campaign_id": "CMP018",
+    "brand_id": "BR009",
+    "campaign_name": "Culinara Artisan Comparison",
+    "objective": "engagement",
+    "product_name": "Culinara Artisan Cure Collection",
+    "product_description": "Premium cured meats and cheeses sourced from specific regions. Offers a distinct taste profile compared to standard grocery options for discerning palates.",
+    "product_price": "203.25",
+    "platform": "instagram",
+    "deliverable": "post",
+    "budget_per_creator": "4350",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-03",
+    "end_date": "2027-02-02",
+    "target_age_groups": [
+      "46-55",
+      "18-24"
+    ],
+    "target_interests": [
+      "food",
+      "skincare"
+    ],
+    "target_behaviors": [
+      "sustainable_living",
+      "price_sensitive",
+      "daily_wellness"
+    ],
+    "target_time_windows": [
+      "afternoon",
+      "early_morning"
+    ],
+    "target_geographies": [
+      "USA"
+    ],
+    "preferred_content_styles": [
+      "comparison"
+    ],
+    "creative_brief": "Produce a high-quality Instagram post comparing the Culinara Artisan Cure Collection against standard supermarket alternatives. Focus on texture, origin, and sustainability. Align posting times with afternoon browsing habits of food and skincare enthusiasts in the USA.",
+    "call_to_action": "Shop the Artisan Collection now for elevated home dining.",
+    "offer_message": "Greetings, I am writing to propose a sponsored partnership with Culinara Reserve. We require an Instagram post comparing our Artisan Cure Collection to conventional options. The budget allocated for this collaboration is $4350 USD. Execution must occur between 2027-01-03 and 2027-02-02. This is a commercially focused opportunity aimed at driving engagement. Please respond if you wish to proceed with negotiations."
+  },
+  {
+    "campaign_id": "CMP019",
+    "brand_id": "BR010",
+    "campaign_name": "PixelGear Elite Upgrade",
+    "objective": "brand_awareness",
+    "product_name": "PixelGear Elite Controller",
+    "product_description": "A durable gaming controller featuring ergonomic design and responsive buttons. Provides consistent performance for enthusiasts who want quality without premium pricing.",
+    "product_price": "68.43",
+    "platform": "tiktok",
+    "deliverable": "video",
+    "budget_per_creator": "11900",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2026-12-25",
+    "end_date": "2027-01-21",
+    "target_age_groups": [
+      "36-45",
+      "46-55"
+    ],
+    "target_interests": [
+      "gaming"
+    ],
+    "target_behaviors": [
+      "tech_enthusiasts",
+      "trend_following",
+      "online_shopping"
+    ],
+    "target_time_windows": [
+      "afternoon",
+      "evening"
+    ],
+    "target_geographies": [
+      "USA",
+      "UK"
+    ],
+    "preferred_content_styles": [
+      "unboxing",
+      "tutorial"
+    ],
+    "creative_brief": "Film a TikTok video unboxing and tutorial for the PixelGear Elite Controller. Show how the durable design benefits long gaming sessions. Target tech enthusiasts and trend followers in the USA and UK during evening hours with high-energy editing.",
+    "call_to_action": "Grab your PixelGear controller and level up your gameplay.",
+    "offer_message": "Hey team! Big fan of the channel and would love to work together on something exciting for PixelGear. We want you to showcase our Elite Controller in a TikTok video. The rate for this project is $11900 USD. We are looking to run this from 2026-12-25 to 2027-01-21. Let's create some awesome unboxing content together. Hit me back if you're interested!"
+  },
+  {
+    "campaign_id": "CMP020",
+    "brand_id": "BR010",
+    "campaign_name": "PixelGear Sound Launch",
+    "objective": "product_launch",
+    "product_name": "PixelGear Immersive Headset",
+    "product_description": "A mid-range gaming headset delivering clear surround sound. Built for comfort during extended use and compatible with major gaming platforms.",
+    "product_price": "56.57",
+    "platform": "youtube",
+    "deliverable": "short",
+    "budget_per_creator": "1650",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-07",
+    "end_date": "2027-01-28",
+    "target_age_groups": [
+      "18-24"
+    ],
+    "target_interests": [
+      "gaming",
+      "technology"
+    ],
+    "target_behaviors": [
+      "trend_following",
+      "tech_enthusiasts",
+      "online_shopping"
+    ],
+    "target_time_windows": [
+      "evening",
+      "overnight"
+    ],
+    "target_geographies": [
+      "USA",
+      "UK"
+    ],
+    "preferred_content_styles": [
+      "comparison",
+      "unboxing"
+    ],
+    "creative_brief": "Create a YouTube Short comparing the PixelGear Immersive Headset to competitors. Highlight sound quality and comfort features. Schedule uploads for evening or overnight windows to capture tech-savvy viewers in the USA and UK.",
+    "call_to_action": "Experience superior sound with PixelGear headsets.",
+    "offer_message": "Hope you are well. I am contacting you from PixelGear regarding an upcoming product launch. We would like to commission a YouTube short featuring our Immersive Headset. The compensation for this deliverable is $1650 USD. Campaign timelines are strict between 2027-01-07 and 2027-01-28. We value your perspective and hope to build a ongoing relationship. Are you free to discuss the details soon?"
+  },
+  {
+    "campaign_id": "CMP021",
+    "brand_id": "BR011",
+    "campaign_name": "VoltGear Value Play",
+    "objective": "conversions",
+    "product_name": "VoltGear SwiftClick Mouse",
+    "product_description": "A durable gaming mouse designed for casual players, offering reliable tracking and ergonomic comfort during extended sessions without a premium price tag.",
+    "product_price": "18.3",
+    "platform": "tiktok",
+    "deliverable": "video",
+    "budget_per_creator": "1250",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-02",
+    "end_date": "2027-01-13",
+    "target_age_groups": [
+      "18-24",
+      "25-35"
+    ],
+    "target_interests": [
+      "gaming",
+      "wellness"
+    ],
+    "target_behaviors": [
+      "tech_enthusiasts",
+      "trend_following",
+      "online_shopping"
+    ],
+    "target_time_windows": [
+      "night"
+    ],
+    "target_geographies": [
+      "Other",
+      "USA"
+    ],
+    "preferred_content_styles": [
+      "comparison"
+    ],
+    "creative_brief": "Create a TikTok video comparing the VoltGear SwiftClick Mouse against a leading expensive brand. Highlight similar performance metrics and durability while emphasizing the value proposition for budget-conscious gamers who play late at night.",
+    "call_to_action": "Upgrade your setup today.",
+    "offer_message": "Hello, I represent VoltGear and we would like to propose a sponsorship. We are launching the VoltGear SwiftClick Mouse and need a TikTok video. The creative concept involves a performance comparison against higher-priced competitors. The flat fee compensation is $1,250 USD. The campaign runs from 2027-01-02 to 2027-01-13. Please respond if you are available to discuss this opportunity."
+  },
+  {
+    "campaign_id": "CMP022",
+    "brand_id": "BR011",
+    "campaign_name": "VoltGear Daily Grind",
+    "objective": "website_traffic",
+    "product_name": "VoltGear MechLite Keyboard",
+    "product_description": "An affordable mechanical-feel keyboard providing tactile feedback for gamers and typists who want quality performance without exceeding their budget.",
+    "product_price": "31.47",
+    "platform": "tiktok",
+    "deliverable": "video",
+    "budget_per_creator": "15000",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-24",
+    "end_date": "2027-02-22",
+    "target_age_groups": [
+      "18-24",
+      "25-35"
+    ],
+    "target_interests": [
+      "gaming"
+    ],
+    "target_behaviors": [
+      "online_shopping"
+    ],
+    "target_time_windows": [
+      "afternoon",
+      "evening"
+    ],
+    "target_geographies": [
+      "USA"
+    ],
+    "preferred_content_styles": [
+      "entertainment",
+      "day_in_the_life"
+    ],
+    "creative_brief": "Produce a TikTok video styled as a day in the life, featuring the VoltGear MechLite Keyboard as part of an essential afternoon or evening gaming and work setup. Focus on entertainment value and seamless integration into daily routines.",
+    "call_to_action": "Check out the gear.",
+    "offer_message": "Hey there! We love your content and think you'd be perfect for VoltGear. We're promoting the VoltGear MechLite Keyboard and want a TikTok video showing a day in the life with the product. We can offer $15,000 USD for this partnership. Dates are set from 2027-01-24 to 2027-02-22. Let us know if you'd like to chat more!"
+  },
+  {
+    "campaign_id": "CMP023",
+    "brand_id": "BR012",
+    "campaign_name": "AuraSkin Glow Up",
+    "objective": "conversions",
+    "product_name": "AuraSkin Glow Balance Serum",
+    "product_description": "A mid-range serum formulated to hydrate and refresh skin for busy professionals, fitting easily into nightly routines without complex steps or luxury costs.",
+    "product_price": "19.19",
+    "platform": "tiktok",
+    "deliverable": "video",
+    "budget_per_creator": "850",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2026-12-26",
+    "end_date": "2027-01-19",
+    "target_age_groups": [
+      "25-35"
+    ],
+    "target_interests": [
+      "skincare",
+      "gaming",
+      "home_decor"
+    ],
+    "target_behaviors": [
+      "premium_shopping"
+    ],
+    "target_time_windows": [
+      "night",
+      "late_morning"
+    ],
+    "target_geographies": [
+      "USA"
+    ],
+    "preferred_content_styles": [
+      "comparison",
+      "product_review"
+    ],
+    "creative_brief": "Develop a TikTok video reviewing the AuraSkin Glow Balance Serum. Use a comparison style to show texture and absorption against other products, targeting viewers interested in skincare and home comfort during late morning or night windows.",
+    "call_to_action": "Grab yours today.",
+    "offer_message": "Ready to shine? AuraSkin is looking for creators to showcase the AuraSkin Glow Balance Serum. We envision a TikTok video reviewing the texture and benefits. Compensation is set at $850 USD. Campaign dates run from 2026-12-26 to 2027-01-19. Excited to potentially work together?"
+  },
+  {
+    "campaign_id": "CMP024",
+    "brand_id": "BR012",
+    "campaign_name": "AuraSkin Travel Ready",
+    "objective": "website_traffic",
+    "product_name": "AuraSkin Daily Hydrate Cream",
+    "product_description": "A practical moisturizer designed for daily wellness, ensuring skin stays healthy during travel or busy schedules without requiring expensive luxury ingredients.",
+    "product_price": "16.68",
+    "platform": "instagram",
+    "deliverable": "story",
+    "budget_per_creator": "1500",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-21",
+    "end_date": "2027-02-01",
+    "target_age_groups": [
+      "46-55",
+      "36-45"
+    ],
+    "target_interests": [
+      "skincare",
+      "travel"
+    ],
+    "target_behaviors": [
+      "daily_wellness"
+    ],
+    "target_time_windows": [
+      "evening",
+      "overnight"
+    ],
+    "target_geographies": [
+      "USA",
+      "UK"
+    ],
+    "preferred_content_styles": [
+      "storytelling",
+      "entertainment"
+    ],
+    "creative_brief": "Create an Instagram story sequence using storytelling techniques. Show the product being packed for travel and applied during an evening routine, appealing to an audience interested in skincare and wellness.",
+    "call_to_action": "Swipe up to learn more.",
+    "offer_message": "Sponsorship Opportunity: AuraSkin. Deliverable: Instagram story featuring the AuraSkin Daily Hydrate Cream. Concept: Storytelling around travel wellness routines. Compensation: $1,500 USD. Duration: 2027-01-21 to 2027-02-01. Please confirm interest."
+  },
+  {
+    "campaign_id": "CMP025",
+    "brand_id": "BR013",
+    "campaign_name": "Ethereal Radiance Ritual",
+    "objective": "conversions",
+    "product_name": "Ethereal Vantage Radiance Elixir",
+    "product_description": "A premium anti-aging treatment featuring rare botanical extracts, designed to deliver a transformative self-care experience with opulent packaging for discerning clients.",
+    "product_price": "183.32",
+    "platform": "youtube",
+    "deliverable": "short",
+    "budget_per_creator": "3900",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-25",
+    "end_date": "2027-02-11",
+    "target_age_groups": [
+      "25-35"
+    ],
+    "target_interests": [
+      "skincare"
+    ],
+    "target_behaviors": [
+      "self_care",
+      "daily_wellness"
+    ],
+    "target_time_windows": [
+      "night",
+      "early_morning"
+    ],
+    "target_geographies": [
+      "UK"
+    ],
+    "preferred_content_styles": [
+      "entertainment",
+      "product_review"
+    ],
+    "creative_brief": "Film a YouTube short that entertains while reviewing the Ethereal Vantage Radiance Elixir. Focus on the luxurious application ritual and visible radiance, targeting viewers interested in high-end self-care during early morning or night.",
+    "call_to_action": "Experience luxury.",
+    "offer_message": "We have been admiring your aesthetic and believe it aligns with Ethereal Vantage. We invite you to partner on a YouTube short for our Radiance Elixir. The concept focuses on a luxurious self-care ritual. We are offering $3,900 USD. The campaign window is 2027-01-25 to 2027-02-11. We would love to discuss this further."
+  },
+  {
+    "campaign_id": "CMP026",
+    "brand_id": "BR013",
+    "campaign_name": "Ethereal Nights Radiance Launch",
+    "objective": "conversions",
+    "product_name": "Luminous Night Renewal Cream",
+    "product_description": "A premium anti-aging night cream formulated with rare botanical extracts to enhance skin radiance. Designed for discerning clients seeking a luxurious self-care ritual, this opulent treatment delivers deep hydration and a transformative sensory experience.",
+    "product_price": "145.5",
+    "platform": "instagram",
+    "deliverable": "reel",
+    "budget_per_creator": "5000",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-16",
+    "end_date": "2027-01-25",
+    "target_age_groups": [
+      "18-24",
+      "25-35"
+    ],
+    "target_interests": [
+      "skincare",
+      "lifestyle",
+      "home_decor"
+    ],
+    "target_behaviors": [
+      "self_care"
+    ],
+    "target_time_windows": [
+      "evening",
+      "early_morning"
+    ],
+    "target_geographies": [
+      "USA"
+    ],
+    "preferred_content_styles": [
+      "unboxing"
+    ],
+    "creative_brief": "Produce an Instagram Reel featuring an unboxing experience that highlights the opulent packaging and texture of the cream. The content should evoke a sense of evening relaxation or early morning renewal, appealing to viewers interested in skincare and lifestyle aesthetics. Focus on the ritualistic application process to align with self-care behaviors during peak viewing windows.",
+    "call_to_action": "Shop the collection now for unparalleled radiance.",
+    "offer_message": "Dear Partner, On behalf of Ethereal Vantage, I am reaching out to propose a collaboration for our upcoming luxury skincare launch. We are seeking an Instagram Reel that captures the unboxing experience of our Luminous Night Renewal Cream. The campaign runs from 2027-01-16 to 2027-01-25, and we are offering a flat fee of $5000 USD for this deliverable. We believe your aesthetic aligns perfectly with our brand's positioning. Please let us know if you are available to discuss this opportunity further."
+  },
+  {
+    "campaign_id": "CMP027",
+    "brand_id": "BR014",
+    "campaign_name": "PulseFit Home Starter Challenge",
+    "objective": "conversions",
+    "product_name": "Total Body Resistance Band Set",
+    "product_description": "An affordable and durable resistance band kit designed for beginners starting their fitness journey at home. This essential equipment provides effective workout options without the need for expensive gym memberships or high-end gear investments.",
+    "product_price": "11.1",
+    "platform": "tiktok",
+    "deliverable": "video",
+    "budget_per_creator": "7450",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2026-12-23",
+    "end_date": "2027-01-15",
+    "target_age_groups": [
+      "46-55",
+      "36-45"
+    ],
+    "target_interests": [
+      "fitness",
+      "food",
+      "wellness"
+    ],
+    "target_behaviors": [
+      "morning_workouts",
+      "early_risers"
+    ],
+    "target_time_windows": [
+      "afternoon"
+    ],
+    "target_geographies": [
+      "Canada"
+    ],
+    "preferred_content_styles": [
+      "entertainment",
+      "educational"
+    ],
+    "creative_brief": "Create a TikTok Video that blends entertainment with educational value, demonstrating simple exercises using the resistance bands. The content should be engaging for an audience interested in fitness and wellness, suitable for afternoon viewing. Highlight the durability and ease of use to encourage conversions among beginners.",
+    "call_to_action": "Start your fitness journey today.",
+    "offer_message": "Hi there! We've been following your content and love how you make wellness accessible. PulseFit would like to invite you to partner with us for our Home Starter Challenge. We are looking for a TikTok Video showcasing our Total Body Resistance Band Set between 2026-12-23 and 2027-01-15. The sponsorship compensation is $7450 USD. We think your audience would really benefit from this affordable gear. Would you be open to chatting about this?"
+  },
+  {
+    "campaign_id": "CMP028",
+    "brand_id": "BR014",
+    "campaign_name": "PulseFit Essential Movement Series",
+    "objective": "conversions",
+    "product_name": "Essential Grip Yoga Mat",
+    "product_description": "A budget-friendly yoga mat providing reliable grip and comfort for home workouts. Ideal for fitness enthusiasts who prioritize functionality and affordability while maintaining a consistent self-care and exercise routine.",
+    "product_price": "13.27",
+    "platform": "instagram",
+    "deliverable": "reel",
+    "budget_per_creator": "300",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-20",
+    "end_date": "2027-02-08",
+    "target_age_groups": [
+      "25-35",
+      "18-24"
+    ],
+    "target_interests": [
+      "fitness"
+    ],
+    "target_behaviors": [
+      "self_care",
+      "early_risers"
+    ],
+    "target_time_windows": [
+      "evening",
+      "early_morning"
+    ],
+    "target_geographies": [
+      "USA"
+    ],
+    "preferred_content_styles": [
+      "tutorial"
+    ],
+    "creative_brief": "Develop an Instagram Reel tutorial demonstrating basic stretches or yoga poses using the mat. The video should cater to early risers or evening workout sessions, focusing on clear instructional value. Align the visual style with fitness interests to drive conversions among users seeking practical home equipment.",
+    "call_to_action": "Upgrade your home workout setup.",
+    "offer_message": "Subject: Sponsorship Inquiry for PulseFit Campaign. We are looking to secure an Instagram Reel for our Essential Grip Yoga Mat launch. The campaign period is scheduled from 2027-01-20 to 2027-02-08. Our budget for this deliverable is $300 USD flat fee. We require a tutorial-style video that highlights product functionality. Please confirm your availability and rates if interested in proceeding with this commercial opportunity."
+  },
+  {
+    "campaign_id": "CMP029",
+    "brand_id": "BR015",
+    "campaign_name": "BloomCare Gentle Comparison Project",
+    "objective": "engagement",
+    "product_name": "Calming Daily Moisturizer",
+    "product_description": "A mid-range moisturizer using naturally derived ingredients to provide consistent hydration for sensitive skin. This reliable solution offers trustworthy results for everyday users who prioritize safety and effectiveness in their daily wellness routine.",
+    "product_price": "21.65",
+    "platform": "youtube",
+    "deliverable": "dedicated_video",
+    "budget_per_creator": "4150",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-09",
+    "end_date": "2027-01-19",
+    "target_age_groups": [
+      "25-35"
+    ],
+    "target_interests": [
+      "skincare",
+      "gaming",
+      "food"
+    ],
+    "target_behaviors": [
+      "daily_wellness",
+      "self_care",
+      "online_shopping"
+    ],
+    "target_time_windows": [
+      "evening"
+    ],
+    "target_geographies": [
+      "USA",
+      "Canada"
+    ],
+    "preferred_content_styles": [
+      "comparison"
+    ],
+    "creative_brief": "Produce a YouTube Dedicated Video comparing the Calming Daily Moisturizer against harsher alternatives, emphasizing safety and hydration. The content should be scheduled for evening viewing, appealing to audiences interested in skincare and wellness. Use a comparison style to educate viewers on the benefits of naturally derived ingredients.",
+    "call_to_action": "Switch to gentle skincare today.",
+    "offer_message": "Hey! Big news from BloomCare! We are thrilled to invite you to collaborate on our Gentle Comparison Project. We need a YouTube Dedicated Video to run from 2027-01-09 to 2027-01-19. The creative concept involves comparing our Calming Daily Moisturizer with other options to highlight safety. We are offering $4150 USD for this partnership. Let us know if you're excited to join us on this!"
+  },
+  {
+    "campaign_id": "CMP030",
+    "brand_id": "BR015",
+    "campaign_name": "BloomCare Daily Defense Initiative",
+    "objective": "conversions",
+    "product_name": "Hydration Boost Serum",
+    "product_description": "A trustworthy serum designed to deliver consistent hydration and protection for sensitive skin types. Formulated with naturally derived ingredients, it supports daily wellness routines for users who value effectiveness over extravagant claims.",
+    "product_price": "25.32",
+    "platform": "instagram",
+    "deliverable": "story",
+    "budget_per_creator": "2700",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-31",
+    "end_date": "2027-02-16",
+    "target_age_groups": [
+      "18-24"
+    ],
+    "target_interests": [
+      "skincare",
+      "home_decor"
+    ],
+    "target_behaviors": [
+      "daily_wellness",
+      "online_shopping"
+    ],
+    "target_time_windows": [
+      "afternoon"
+    ],
+    "target_geographies": [
+      "USA"
+    ],
+    "preferred_content_styles": [
+      "educational"
+    ],
+    "creative_brief": "Create an Instagram Story series providing educational snippets on skin protection and hydration. The content should fit afternoon viewing windows and appeal to interests in skincare and home decor aesthetics. Focus on educating the audience about the benefits of consistent daily care to drive conversions.",
+    "call_to_action": "Protect your skin barrier now.",
+    "offer_message": "Hope you're having a wonderful week. We are reaching out from BloomCare because we value your connection with your community. We would love to partner with you for an Instagram Story campaign featuring our Hydration Boost Serum. The campaign dates are 2027-01-31 to 2027-02-16, with a compensation of $2700 USD. We envision an educational concept that fits your style. Please feel free to respond if you would like to discuss this further."
+  },
+  {
+    "campaign_id": "CMP031",
+    "brand_id": "BR016",
+    "campaign_name": "RoamEasy Smart Stay Initiative",
+    "objective": "engagement",
+    "product_name": "RoamEasy Tech-Ready Stay Credit",
+    "product_description": "A specialized booking credit bundle designed for digital nomads, ensuring access to accommodations with high-speed connectivity and ergonomic workspaces while maintaining budget-friendly rates.",
+    "product_price": "79.52",
+    "platform": "youtube",
+    "deliverable": "integration",
+    "budget_per_creator": "3800",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-16",
+    "end_date": "2027-01-30",
+    "target_age_groups": [
+      "25-35"
+    ],
+    "target_interests": [
+      "travel",
+      "skincare",
+      "technology"
+    ],
+    "target_behaviors": [
+      "premium_shopping",
+      "sustainable_living"
+    ],
+    "target_time_windows": [
+      "evening",
+      "night"
+    ],
+    "target_geographies": [
+      "USA"
+    ],
+    "preferred_content_styles": [
+      "day_in_the_life",
+      "entertainment"
+    ],
+    "creative_brief": "Produce a YouTube integration within a day-in-the-life vlog. Demonstrate booking the Tech-Ready Stay Credit via the app during an evening planning session. Highlight how the cost savings allow for investment in skincare and tech gadgets, appealing to viewers interested in sustainable living and premium shopping habits.",
+    "call_to_action": "Download RoamEasy and use code SMARTSTAY for exclusive access.",
+    "offer_message": "Dear Creator, We are reaching out on behalf of RoamEasy regarding a potential partnership. We are looking for a YouTube integration to promote our new Tech-Ready Stay Credit. The concept involves showcasing how our platform supports digital nomads in finding affordable, tech-friendly accommodations. The proposed compensation for this deliverable is $3800 USD. The campaign runs from 2027-01-16 to 2027-01-30. Please let us know if you are interested in discussing this opportunity further."
+  },
+  {
+    "campaign_id": "CMP032",
+    "brand_id": "BR016",
+    "campaign_name": "Green Paths Global",
+    "objective": "engagement",
+    "product_name": "RoamEasy Eco-Traveler Package",
+    "product_description": "A curated selection of sustainably certified hostels and shared spaces that prioritize environmental responsibility without sacrificing comfort or safety for frequent travelers.",
+    "product_price": "105.74",
+    "platform": "instagram",
+    "deliverable": "reel",
+    "budget_per_creator": "13400",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-25",
+    "end_date": "2027-02-02",
+    "target_age_groups": [
+      "25-35"
+    ],
+    "target_interests": [
+      "travel"
+    ],
+    "target_behaviors": [
+      "sustainable_living",
+      "frequent_travelers"
+    ],
+    "target_time_windows": [
+      "early_morning"
+    ],
+    "target_geographies": [
+      "UK",
+      "USA"
+    ],
+    "preferred_content_styles": [
+      "storytelling",
+      "product_review"
+    ],
+    "creative_brief": "Create an Instagram Reel using storytelling techniques to review the Eco-Traveler Package. Focus on early morning travel routines and sustainable choices made possible by the platform. Target frequent travelers in the UK and USA who value eco-conscious living.",
+    "call_to_action": "Book your sustainable stay today via the link in bio.",
+    "offer_message": "Hi there! We've been following your journey and love your approach to travel. RoamEasy would like to collaborate with you on an Instagram Reel featuring our Eco-Traveler Package. We envision a storytelling piece highlighting sustainable stays for frequent flyers. We are offering $13400 USD for this partnership. The campaign timeline is set from 2027-01-25 to 2027-02-02. Would you be open to chatting about this?"
+  },
+  {
+    "campaign_id": "CMP033",
+    "brand_id": "BR017",
+    "campaign_name": "Aura Living Spaces Launch",
+    "objective": "product_launch",
+    "product_name": "AuraLiving Artisan Ceramic Collection",
+    "product_description": "Handcrafted ceramic home accessories made from sustainable materials, designed to bring sophistication and a sense of calm to modern living environments.",
+    "product_price": "147.15",
+    "platform": "instagram",
+    "deliverable": "post",
+    "budget_per_creator": "21750",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-23",
+    "end_date": "2027-02-09",
+    "target_age_groups": [
+      "36-45"
+    ],
+    "target_interests": [
+      "lifestyle"
+    ],
+    "target_behaviors": [
+      "trend_following",
+      "online_shopping",
+      "self_care"
+    ],
+    "target_time_windows": [
+      "late_morning"
+    ],
+    "target_geographies": [
+      "USA"
+    ],
+    "preferred_content_styles": [
+      "storytelling"
+    ],
+    "creative_brief": "Develop an Instagram Post using storytelling to introduce the Artisan Ceramic Collection. Capture late morning light to emphasize texture and craftsmanship. Appeal to an audience interested in lifestyle refinement and self-care routines within the home.",
+    "call_to_action": "Explore the collection at AuraLiving.",
+    "offer_message": "Greetings! We are thrilled to introduce you to AuraLiving and our upcoming product launch. We would love for you to create an Instagram Post showcasing our Artisan Ceramic Collection through a storytelling lens. The sponsorship fee for this deliverable is $21750 USD. Campaign dates are scheduled from 2027-01-23 to 2027-02-09. We hope to hear your thoughts on this exciting opportunity!"
+  },
+  {
+    "campaign_id": "CMP034",
+    "brand_id": "BR017",
+    "campaign_name": "Aura Quality Comparison",
+    "objective": "website_traffic",
+    "product_name": "AuraLiving Sustainable Throw Set",
+    "product_description": "Premium home textiles crafted from eco-friendly fibers, offering superior comfort and durability compared to standard mass-market alternatives.",
+    "product_price": "282.35",
+    "platform": "instagram",
+    "deliverable": "post",
+    "budget_per_creator": "1800",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-26",
+    "end_date": "2027-02-21",
+    "target_age_groups": [
+      "18-24",
+      "25-35"
+    ],
+    "target_interests": [
+      "lifestyle",
+      "home_decor",
+      "beauty"
+    ],
+    "target_behaviors": [
+      "self_care",
+      "trend_following",
+      "online_shopping"
+    ],
+    "target_time_windows": [
+      "late_morning"
+    ],
+    "target_geographies": [
+      "Australia"
+    ],
+    "preferred_content_styles": [
+      "comparison"
+    ],
+    "creative_brief": "Design an Instagram Post comparing the AuraLiving Sustainable Throw Set against generic home decor items. Highlight the difference in quality and aesthetic appeal during late morning viewing windows. Target users in Australia interested in home decor and online shopping trends.",
+    "call_to_action": "Shop the difference at AuraLiving.",
+    "offer_message": "Partnership Inquiry: AuraLiving is seeking creators for a comparison campaign. We require an Instagram Post demonstrating the quality difference between our Sustainable Throw Set and standard market options. Compensation is fixed at $1800 USD. The campaign period runs from 2027-01-26 to 2027-02-21. Please respond if you are available to meet these requirements."
+  },
+  {
+    "campaign_id": "CMP035",
+    "brand_id": "BR018",
+    "campaign_name": "Vesta Value Luxury",
+    "objective": "brand_awareness",
+    "product_name": "Vesta Signature Wool Blazer",
+    "product_description": "A trend-forward blazer constructed from high-quality wool blends, offering a luxury aesthetic suitable for professional and leisure wear at a mid-range price point.",
+    "product_price": "147.36",
+    "platform": "instagram",
+    "deliverable": "story",
+    "budget_per_creator": "2150",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-21",
+    "end_date": "2027-02-08",
+    "target_age_groups": [
+      "25-35"
+    ],
+    "target_interests": [
+      "luxury_fashion"
+    ],
+    "target_behaviors": [
+      "premium_shopping",
+      "frequent_travelers",
+      "trend_following"
+    ],
+    "target_time_windows": [
+      "evening",
+      "night"
+    ],
+    "target_geographies": [
+      "USA",
+      "UK"
+    ],
+    "preferred_content_styles": [
+      "comparison"
+    ],
+    "creative_brief": "Execute an Instagram Story comparison showing the Vesta Signature Wool Blazer alongside higher-priced luxury equivalents. Focus on evening wear scenarios to engage professionals interested in premium shopping and fashion trends in the USA and UK.",
+    "call_to_action": "Swipe up to shop the look.",
+    "offer_message": "Hope you're having a great week. We represent Vesta Apparel and admire your style influence. We are interested in collaborating on an Instagram Story comparing our Signature Wool Blazer to traditional luxury brands. We can offer $2150 USD for this deliverable. The campaign is active from 2027-01-21 to 2027-02-08. Let us know if you would like to discuss this further."
+  },
+  {
+    "campaign_id": "CMP036",
+    "brand_id": "BR018",
+    "campaign_name": "Vesta Executive Edge",
+    "objective": "engagement",
+    "product_name": "Vesta Executive Travel Blazer",
+    "product_description": "A wrinkle-resistant blazer designed for modern professionals who transition seamlessly from office meetings to evening events. Crafted with breathable fabrics, it offers a tailored fit that maintains structure during travel while providing all-day comfort for style-conscious individuals.",
+    "product_price": "168.74",
+    "platform": "youtube",
+    "deliverable": "dedicated_video",
+    "budget_per_creator": "12700",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-03",
+    "end_date": "2027-01-24",
+    "target_age_groups": [
+      "25-35"
+    ],
+    "target_interests": [
+      "luxury_fashion",
+      "travel",
+      "home_decor"
+    ],
+    "target_behaviors": [
+      "premium_shopping",
+      "trend_following"
+    ],
+    "target_time_windows": [
+      "night"
+    ],
+    "target_geographies": [
+      "USA",
+      "Canada"
+    ],
+    "preferred_content_styles": [
+      "product_review",
+      "educational"
+    ],
+    "creative_brief": "Produce a dedicated YouTube video reviewing the blazer's fabric quality and versatility. Film during evening hours to match audience viewing windows, demonstrating how to style the piece for both work and leisure travel. Incorporate educational segments on garment care and styling tips for the 25-35 demographic interested in luxury fashion and home aesthetics.",
+    "call_to_action": "Shop the Executive Collection",
+    "offer_message": "Dear Partner,\n\nWe are pleased to invite you to collaborate with Vesta Apparel on our upcoming Executive Edge campaign. We are seeking a dedicated YouTube video to showcase the Vesta Executive Travel Blazer, focusing on product review and educational styling content.\n\nThe sponsorship compensation for this deliverable is $12,700 USD. The campaign runs from 2027-01-03 to 2027-01-24. We believe your audience aligns well with our target demographic of style-conscious professionals.\n\nPlease let us know if you are available to discuss this opportunity further.\n\nBest regards,\nVesta Apparel Team"
+  },
+  {
+    "campaign_id": "CMP037",
+    "brand_id": "BR019",
+    "campaign_name": "GildedThread Everyday Luxury",
+    "objective": "engagement",
+    "product_name": "GildedThread Artisan Leather Tote",
+    "product_description": "A durable ready-to-wear accessory blending contemporary design with timeless elegance. This tote provides ample space for daily essentials while maintaining a polished look, perfect for aspirational shoppers seeking quality materials within a reasonable budget.",
+    "product_price": "112.17",
+    "platform": "youtube",
+    "deliverable": "dedicated_video",
+    "budget_per_creator": "450",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-07",
+    "end_date": "2027-01-20",
+    "target_age_groups": [
+      "36-45"
+    ],
+    "target_interests": [
+      "luxury_fashion",
+      "finance",
+      "home_decor"
+    ],
+    "target_behaviors": [
+      "trend_following",
+      "frequent_travelers"
+    ],
+    "target_time_windows": [
+      "night",
+      "evening"
+    ],
+    "target_geographies": [
+      "Canada"
+    ],
+    "preferred_content_styles": [
+      "unboxing",
+      "tutorial"
+    ],
+    "creative_brief": "Create a dedicated YouTube video featuring an unboxing experience and a tutorial on styling the tote for frequent travel. The content should highlight durability and aesthetic appeal, targeting viewers in Canada interested in finance and home decor who watch content during evening and night windows.",
+    "call_to_action": "Discover Your Style",
+    "offer_message": "Hi there,\n\nHope you're having a great week. We're reaching out from GildedThread because we think your channel would be a wonderful fit for our Everyday Luxury campaign. We'd love to see you create a dedicated YouTube video featuring an unboxing and tutorial for our Artisan Leather Tote.\n\nWe are offering $450 USD for this partnership. The campaign dates are set from 2027-01-07 to 2027-01-20. We really admire your approach to content and think your audience would appreciate the blend of elegance and practicality.\n\nWould you be open to chatting about this?\n\nWarmly,\nThe GildedThread Team"
+  },
+  {
+    "campaign_id": "CMP038",
+    "brand_id": "BR019",
+    "campaign_name": "GildedThread Timeless Compare",
+    "objective": "brand_awareness",
+    "product_name": "GildedThread Classic Pendant Necklace",
+    "product_description": "A premium accessory designed to offer high-end aesthetics without the exclusive markup. This necklace features durable materials and a classic design, ensuring customers feel luxurious while managing their monthly clothing budget effectively.",
+    "product_price": "121.69",
+    "platform": "tiktok",
+    "deliverable": "video",
+    "budget_per_creator": "4850",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-18",
+    "end_date": "2027-02-04",
+    "target_age_groups": [
+      "56+",
+      "25-35"
+    ],
+    "target_interests": [
+      "luxury_fashion",
+      "finance",
+      "home_decor"
+    ],
+    "target_behaviors": [
+      "frequent_travelers",
+      "premium_shopping"
+    ],
+    "target_time_windows": [
+      "night"
+    ],
+    "target_geographies": [
+      "USA"
+    ],
+    "preferred_content_styles": [
+      "comparison",
+      "unboxing"
+    ],
+    "creative_brief": "Develop a TikTok video comparing the necklace to higher-priced luxury alternatives, followed by an engaging unboxing sequence. Use quick cuts and dynamic visuals to capture the attention of users in the USA interested in luxury fashion and finance, optimizing for night viewing windows.",
+    "call_to_action": "Elevate Your Look",
+    "offer_message": "Hey!\n\nWe have a really exciting vision for our next campaign and would love your creative input. GildedThread is launching the Timeless Compare campaign, and we want you to create a TikTok video that includes a comparison and unboxing of our Classic Pendant Necklace.\n\nThe budget for this project is $4,850 USD. We are looking to run this from 2027-01-18 to 2027-02-04. Your energy and style seem like a perfect match for what we want to achieve here.\n\nLet us know if you're interested in hopping on a call to discuss!\n\nCheers,\nGildedThread Marketing"
+  },
+  {
+    "campaign_id": "CMP039",
+    "brand_id": "BR020",
+    "campaign_name": "ZenPath Morning Flow",
+    "objective": "product_launch",
+    "product_name": "ZenPath Essential Yoga Mat",
+    "product_description": "An accessible yoga mat designed for beginners and cost-aware consumers. It provides the necessary support for mental and physical health routines, democratizing self-care tools without requiring significant financial investment.",
+    "product_price": "13.3",
+    "platform": "tiktok",
+    "deliverable": "video",
+    "budget_per_creator": "550",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2026-12-30",
+    "end_date": "2027-01-19",
+    "target_age_groups": [
+      "46-55",
+      "36-45"
+    ],
+    "target_interests": [
+      "wellness",
+      "fitness",
+      "luxury_fashion"
+    ],
+    "target_behaviors": [
+      "early_risers",
+      "daily_wellness"
+    ],
+    "target_time_windows": [
+      "evening"
+    ],
+    "target_geographies": [
+      "Canada",
+      "UK"
+    ],
+    "preferred_content_styles": [
+      "cinematic",
+      "entertainment"
+    ],
+    "creative_brief": "Produce a TikTok video with cinematic visuals and entertainment value showcasing a morning wellness routine. Target early risers and daily wellness enthusiasts in Canada and the UK, ensuring the content resonates during evening viewing windows with a focus on fitness and wellness interests.",
+    "call_to_action": "Start Your Journey",
+    "offer_message": "Subject: Campaign Opportunity - ZenPath\n\nWe are seeking a creator to produce a TikTok video for the ZenPath Morning Flow launch. The deliverable requires a cinematic and entertaining approach featuring our Essential Yoga Mat.\n\nCompensation is fixed at $550 USD. Campaign duration is from 2026-12-30 to 2027-01-19. We require strict adherence to the deliverable specifications and timeline.\n\nPlease respond directly to this message if you can meet these requirements.\n\nRegards,\nZenPath Partnerships"
+  },
+  {
+    "campaign_id": "CMP040",
+    "brand_id": "BR020",
+    "campaign_name": "ZenPath Mindful Moments",
+    "objective": "website_traffic",
+    "product_name": "ZenPath Meditation Cushion",
+    "product_description": "A wallet-friendly meditation cushion focused on supporting beginners in their self-care routines. It ensures mental and physical health tools are available to all, offering comfort and stability for daily wellness practices.",
+    "product_price": "24.44",
+    "platform": "instagram",
+    "deliverable": "reel",
+    "budget_per_creator": "7350",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-09",
+    "end_date": "2027-01-16",
+    "target_age_groups": [
+      "36-45",
+      "18-24"
+    ],
+    "target_interests": [
+      "wellness",
+      "finance"
+    ],
+    "target_behaviors": [
+      "daily_wellness",
+      "self_care"
+    ],
+    "target_time_windows": [
+      "early_morning",
+      "night"
+    ],
+    "target_geographies": [
+      "UK",
+      "USA"
+    ],
+    "preferred_content_styles": [
+      "cinematic"
+    ],
+    "creative_brief": "Film an Instagram Reel with cinematic styling that captures calm early morning or night routines. The content should appeal to audiences interested in wellness and finance across the UK and USA, highlighting the product's role in a consistent self-care regimen.",
+    "call_to_action": "Visit Our Site",
+    "offer_message": "Hello,\n\nWe've been following your journey for some time and truly value the community you've built. ZenPath would be honored to partner with you on our Mindful Moments campaign, featuring a cinematic Instagram Reel of our Meditation Cushion.\n\nWe are prepared to offer $7,350 USD for this collaboration. The campaign window runs from 2027-01-09 to 2027-01-16. We are interested in building a long-term relationship and believe this is a great start.\n\nWe look forward to hearing your thoughts.\n\nBest,\nThe ZenPath Team"
+  },
+  {
+    "campaign_id": "CMP041",
+    "brand_id": "BR021",
+    "campaign_name": "Radiant Winter Glow",
+    "objective": "brand_awareness",
+    "product_name": "Lumina Botanical Serum",
+    "product_description": "A premium plant-based serum targeting dullness, designed for skincare enthusiasts seeking a natural radiance boost during colder months.",
+    "product_price": "73.17",
+    "platform": "instagram",
+    "deliverable": "post",
+    "budget_per_creator": "450",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-19",
+    "end_date": "2027-01-28",
+    "target_age_groups": [
+      "25-35",
+      "36-45"
+    ],
+    "target_interests": [
+      "beauty",
+      "travel"
+    ],
+    "target_behaviors": [
+      "trend_following",
+      "self_care",
+      "online_shopping"
+    ],
+    "target_time_windows": [
+      "evening",
+      "overnight"
+    ],
+    "target_geographies": [
+      "Canada"
+    ],
+    "preferred_content_styles": [
+      "educational",
+      "day_in_the_life"
+    ],
+    "creative_brief": "Create an educational Instagram post showing the serum integrated into an evening self-care routine. Highlight key natural ingredients and the sensory experience, appealing to beauty and travel lovers who prioritize skincare while unwinding at night.",
+    "call_to_action": "Discover your glow at Aura Botanics.",
+    "offer_message": "Dear Partner, On behalf of Aura Botanics, I am reaching out regarding a sponsorship opportunity. We would like to commission one Instagram post featuring our Lumina Botanical Serum. The concept involves an educational day-in-the-life snippet focusing on evening self-care. The campaign runs from 2027-01-19 to 2027-01-28. Compensation is a flat fee of $450 USD. Please let us know if you are interested in discussing this further."
+  },
+  {
+    "campaign_id": "CMP042",
+    "brand_id": "BR021",
+    "campaign_name": "New Year New Glow Launch",
+    "objective": "product_launch",
+    "product_name": "Festive Radiance Kit",
+    "product_description": "A limited edition skincare set designed to rejuvenate skin during the holiday season, perfect for young adults focusing on beauty trends.",
+    "product_price": "73.52",
+    "platform": "tiktok",
+    "deliverable": "video",
+    "budget_per_creator": "3000",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2026-12-24",
+    "end_date": "2027-01-01",
+    "target_age_groups": [
+      "18-24"
+    ],
+    "target_interests": [
+      "beauty"
+    ],
+    "target_behaviors": [
+      "trend_following"
+    ],
+    "target_time_windows": [
+      "afternoon",
+      "overnight"
+    ],
+    "target_geographies": [
+      "Canada",
+      "USA"
+    ],
+    "preferred_content_styles": [
+      "product_review",
+      "tutorial"
+    ],
+    "creative_brief": "Produce a TikTok video tutorial reviewing the Festive Radiance Kit. Demonstrate application techniques and share honest first impressions to engage trend-following viewers during afternoon and overnight viewing windows.",
+    "call_to_action": "Shop the launch before it sells out.",
+    "offer_message": "Hi there! We love your vibe and think you'd be perfect for our upcoming product launch. Aura Botanics is introducing the Festive Radiance Kit, and we want you to create a TikTok video reviewing it. We're looking for a tutorial style that fits your feed. The campaign dates are 2026-12-24 to 2027-01-01. We offer $3000 USD for this deliverable. If this sounds good, hit reply and we can chat details!"
+  },
+  {
+    "campaign_id": "CMP043",
+    "brand_id": "BR022",
+    "campaign_name": "Elevate Your Space",
+    "objective": "product_launch",
+    "product_name": "Artisan Sculptural Lamp",
+    "product_description": "A handcrafted lighting piece combining timeless design with modern functionality, intended to elevate urban living spaces.",
+    "product_price": "200.16",
+    "platform": "instagram",
+    "deliverable": "post",
+    "budget_per_creator": "4950",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-21",
+    "end_date": "2027-02-02",
+    "target_age_groups": [
+      "36-45",
+      "18-24"
+    ],
+    "target_interests": [
+      "lifestyle",
+      "beauty",
+      "luxury_fashion"
+    ],
+    "target_behaviors": [
+      "trend_following"
+    ],
+    "target_time_windows": [
+      "late_morning"
+    ],
+    "target_geographies": [
+      "USA",
+      "Canada"
+    ],
+    "preferred_content_styles": [
+      "entertainment",
+      "cinematic"
+    ],
+    "creative_brief": "Develop a cinematic Instagram post showcasing the Artisan Sculptural Lamp within a stylish home setting. Use entertainment-focused storytelling to highlight how the piece reflects personal style, targeting lifestyle and luxury fashion interests.",
+    "call_to_action": "Transform your home today.",
+    "offer_message": "Hello! Imagine capturing the perfect light for your feed with our latest piece. Ethos Home is launching the Artisan Sculptural Lamp, and we envision a cinematic Instagram post to bring it to life. This project runs from 2027-01-21 to 2027-02-02. We are prepared to offer $4950 USD for your creativity. We'd be thrilled to hear your thoughts on this concept."
+  },
+  {
+    "campaign_id": "CMP044",
+    "brand_id": "BR022",
+    "campaign_name": "Home Tech Integration",
+    "objective": "website_traffic",
+    "product_name": "Smart Ambient Light Panel",
+    "product_description": "A sophisticated lighting solution controlled via app, designed for tech-savvy shoppers looking to upgrade their home environment.",
+    "product_price": "148.13",
+    "platform": "youtube",
+    "deliverable": "dedicated_video",
+    "budget_per_creator": "11700",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-28",
+    "end_date": "2027-02-10",
+    "target_age_groups": [
+      "18-24",
+      "25-35"
+    ],
+    "target_interests": [
+      "lifestyle"
+    ],
+    "target_behaviors": [
+      "online_shopping"
+    ],
+    "target_time_windows": [
+      "overnight",
+      "evening"
+    ],
+    "target_geographies": [
+      "USA",
+      "Other"
+    ],
+    "preferred_content_styles": [
+      "cinematic"
+    ],
+    "creative_brief": "Produce a dedicated YouTube video demonstrating the Smart Ambient Light Panel features. Focus on cinematic visuals that drive viewers to visit the website for purchase, aligning with online shopping behaviors during evening hours.",
+    "call_to_action": "Visit our website to upgrade your setup.",
+    "offer_message": "Subject: Collaboration Inquiry. Ethos Home is seeking partners for our new Smart Ambient Light Panel. We require one dedicated YouTube video focused on cinematic demonstration to drive website traffic. Campaign duration is 2027-01-28 to 2027-02-10. The budget allocated is $11700 USD flat fee. Please respond if you are available to meet these requirements."
+  },
+  {
+    "campaign_id": "CMP045",
+    "brand_id": "BR023",
+    "campaign_name": "Morning Vitality Ritual",
+    "objective": "brand_awareness",
+    "product_name": "Daily Adaptogen Elixir",
+    "product_description": "A luxury supplementation blend supporting daily wellness routines, crafted for affluent clients prioritizing longevity and self-care.",
+    "product_price": "205.11",
+    "platform": "instagram",
+    "deliverable": "story",
+    "budget_per_creator": "1950",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-20",
+    "target_age_groups": [
+      "18-24",
+      "25-35"
+    ],
+    "target_interests": [
+      "wellness"
+    ],
+    "target_behaviors": [
+      "daily_wellness",
+      "early_risers",
+      "self_care"
+    ],
+    "target_time_windows": [
+      "late_morning"
+    ],
+    "target_geographies": [
+      "USA"
+    ],
+    "preferred_content_styles": [
+      "storytelling"
+    ],
+    "creative_brief": "Share a storytelling Instagram Story sequence documenting a morning routine with the Daily Adaptogen Elixir. Connect with early risers and wellness enthusiasts by emphasizing the holistic benefits and ritualistic aspect of consumption.",
+    "call_to_action": "Start your morning with intention.",
+    "offer_message": "Hi there, We admire how you share your wellness journey and would love to collaborate. Vitalis Elite is promoting our Daily Adaptogen Elixir through Instagram Stories. We think your storytelling style would resonate with our audience of early risers. The campaign spans 2027-01-01 to 2027-01-20. Compensation is set at $1950 USD. Let us know if you'd like to explore this partnership."
+  },
+  {
+    "campaign_id": "CMP046",
+    "brand_id": "BR023",
+    "campaign_name": "Vitality Morning Ritual",
+    "objective": "engagement",
+    "product_name": "Vitalis Elite Adaptogen Elixir",
+    "product_description": "A premium liquid supplement designed to support daily vitality and stress management for busy professionals seeking bespoke nutrition.",
+    "product_price": "272.87",
+    "platform": "instagram",
+    "deliverable": "story",
+    "budget_per_creator": "4450",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-19",
+    "target_age_groups": [
+      "25-35"
+    ],
+    "target_interests": [
+      "wellness"
+    ],
+    "target_behaviors": [
+      "daily_wellness",
+      "self_care"
+    ],
+    "target_time_windows": [
+      "late_morning",
+      "early_morning"
+    ],
+    "target_geographies": [
+      "USA"
+    ],
+    "preferred_content_styles": [
+      "tutorial",
+      "entertainment"
+    ],
+    "creative_brief": "Create an Instagram Story tutorial showing a luxurious morning routine where you mix the elixir into water. Highlight the packaging and describe the feeling of readiness it provides, targeting viewers engaging during late morning self-care windows.",
+    "call_to_action": "Tap to explore vitality",
+    "offer_message": "Hello, I represent Vitalis Elite. We are launching our Adaptogen Elixir and would like to partner with you for an Instagram Story. The concept involves a morning routine tutorial showing how you incorporate our elixir for vitality. We are offering a flat fee of $4,450 USD for this collaboration. The campaign runs from 2027-01-01 to 2027-01-19. Please let us know if you are interested in discussing this further."
+  },
+  {
+    "campaign_id": "CMP047",
+    "brand_id": "BR024",
+    "campaign_name": "Smart Save Daily",
+    "objective": "website_traffic",
+    "product_name": "FundFlow Smart Saver",
+    "product_description": "An automated savings feature within the app that rounds up transactions to build emergency funds effortlessly without high capital requirements.",
+    "product_price": "17.4",
+    "platform": "instagram",
+    "deliverable": "story",
+    "budget_per_creator": "4450",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-20",
+    "end_date": "2027-01-31",
+    "target_age_groups": [
+      "18-24"
+    ],
+    "target_interests": [
+      "finance"
+    ],
+    "target_behaviors": [
+      "price_sensitive"
+    ],
+    "target_time_windows": [
+      "early_morning",
+      "late_morning"
+    ],
+    "target_geographies": [
+      "USA"
+    ],
+    "preferred_content_styles": [
+      "day_in_the_life"
+    ],
+    "creative_brief": "Develop an Instagram Story day-in-the-life segment showing a coffee purchase rounding up in the app. Check the balance later in the morning to demonstrate ease of use for price-sensitive users.",
+    "call_to_action": "Swipe up to start saving",
+    "offer_message": "Hi there! The team at FundFlow loves your content. We're promoting our Smart Saver Tool and think a day-in-the-life Instagram Story would resonate with your audience. We'd love to sponsor this post with $4,450 USD. Campaign dates are 2027-01-20 through 2027-01-31. Are you open to chatting about this opportunity?"
+  },
+  {
+    "campaign_id": "CMP048",
+    "brand_id": "BR024",
+    "campaign_name": "Investment Start Story",
+    "objective": "product_launch",
+    "product_name": "FundFlow Starter Portfolio",
+    "product_description": "A curated investment bundle allowing users to begin building wealth with minimal capital and transparent fees for everyday consumers.",
+    "product_price": "25.23",
+    "platform": "youtube",
+    "deliverable": "short",
+    "budget_per_creator": "10900",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-12",
+    "end_date": "2027-02-02",
+    "target_age_groups": [
+      "36-45"
+    ],
+    "target_interests": [
+      "finance"
+    ],
+    "target_behaviors": [
+      "early_risers",
+      "online_shopping",
+      "price_sensitive"
+    ],
+    "target_time_windows": [
+      "afternoon",
+      "overnight"
+    ],
+    "target_geographies": [
+      "UK"
+    ],
+    "preferred_content_styles": [
+      "storytelling"
+    ],
+    "creative_brief": "Produce a YouTube Short using storytelling to explain overcoming the fear of investing. Show the app interface clearly during afternoon or overnight viewing windows relevant to UK audiences.",
+    "call_to_action": "Learn more about investing",
+    "offer_message": "Hi, I'm reaching out from FundFlow regarding our Investment Starter Kit launch. We need a YouTube Short focused on storytelling around financial stability. The budget for this deliverable is $10,900 USD. Campaign dates are fixed from 2027-01-12 to 2027-02-02. Please advise if you can accommodate this timeline."
+  },
+  {
+    "campaign_id": "CMP049",
+    "brand_id": "BR025",
+    "campaign_name": "Pack Light Sleep Tight",
+    "objective": "product_launch",
+    "product_name": "Nomad Nest Sleep Kit",
+    "product_description": "A lightweight bedding set designed for hostels and budget accommodations, ensuring hygiene and comfort on the road for backpackers.",
+    "product_price": "98.9",
+    "platform": "tiktok",
+    "deliverable": "video",
+    "budget_per_creator": "650",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-07",
+    "end_date": "2027-01-29",
+    "target_age_groups": [
+      "18-24"
+    ],
+    "target_interests": [
+      "travel",
+      "lifestyle",
+      "fitness"
+    ],
+    "target_behaviors": [
+      "sustainable_living",
+      "frequent_travelers"
+    ],
+    "target_time_windows": [
+      "evening",
+      "late_morning"
+    ],
+    "target_geographies": [
+      "Australia",
+      "USA"
+    ],
+    "preferred_content_styles": [
+      "storytelling"
+    ],
+    "creative_brief": "Film a TikTok Video storytelling piece contrasting a rough hostel night with using the sleep kit. Show the packing process to emphasize portability for frequent travelers watching in the evening.",
+    "call_to_action": "Shop the sleep pack",
+    "offer_message": "Hey! Big fan of your travel vibes. Nomad Nest is dropping our Compact Sleep Pack and we want you to show off how it saves your journeys. We're paying $650 USD for a TikTok Video. We're looking to run this between 2027-01-07 and 2027-01-29. Think you'd be down to create something cool with us?"
+  },
+  {
+    "campaign_id": "CMP050",
+    "brand_id": "BR025",
+    "campaign_name": "Eco Stay Transformation",
+    "objective": "conversions",
+    "product_name": "Nomad Nest Eco-Voucher",
+    "product_description": "A digital voucher redeemable at sustainable partner lodgings, offering discounted rates for eco-conscious travelers seeking comfort.",
+    "product_price": "97.56",
+    "platform": "instagram",
+    "deliverable": "reel",
+    "budget_per_creator": "1450",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-02-01",
+    "end_date": "2027-02-14",
+    "target_age_groups": [
+      "18-24"
+    ],
+    "target_interests": [
+      "travel",
+      "home_decor"
+    ],
+    "target_behaviors": [
+      "sustainable_living",
+      "premium_shopping"
+    ],
+    "target_time_windows": [
+      "night",
+      "evening"
+    ],
+    "target_geographies": [
+      "USA",
+      "Canada"
+    ],
+    "preferred_content_styles": [
+      "entertainment"
+    ],
+    "creative_brief": "Design an Instagram Reel entertainment piece showing a budget room transformation using voucher perks. Target night and evening viewers in USA and Canada interested home decor and travel.",
+    "call_to_action": "Book your stay now",
+    "offer_message": "Hello, hope you're having a great week. At Nomad Nest, we value long-term partnerships and would like to invite you to promote our Eco-Stay Voucher via an Instagram Reel. We can offer $1,450 USD for this project. The campaign period is 2027-02-01 to 2027-02-14. We'd love to hear your thoughts on working together."
+  },
+  {
+    "campaign_id": "CMP051",
+    "brand_id": "BR026",
+    "campaign_name": "Obsidian Elite Night Drive",
+    "objective": "conversions",
+    "product_name": "Obsidian Onyx Pro Controller",
+    "product_description": "A hand-finished gaming controller crafted from aerospace-grade aluminum and genuine leather. Designed for elite collectors seeking tactile perfection, it offers precision performance at a retail price of $392.48.",
+    "product_price": "392.48",
+    "platform": "instagram",
+    "deliverable": "post",
+    "budget_per_creator": "250",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-15",
+    "end_date": "2027-01-25",
+    "target_age_groups": [
+      "36-45"
+    ],
+    "target_interests": [
+      "gaming",
+      "luxury_fashion",
+      "food"
+    ],
+    "target_behaviors": [
+      "online_shopping"
+    ],
+    "target_time_windows": [
+      "night",
+      "evening"
+    ],
+    "target_geographies": [
+      "Canada"
+    ],
+    "preferred_content_styles": [
+      "storytelling",
+      "unboxing"
+    ],
+    "creative_brief": "Create an Instagram Post featuring an unboxing experience set during evening or night hours. Highlight the leather texture and aluminum weight while discussing late-night gaming sessions. Appeal to collectors interested in luxury fashion and gaming who shop online in Canada.",
+    "call_to_action": "Secure your exclusive piece today.",
+    "offer_message": "Dear Partner, Obsidian Vault is pleased to extend a sponsorship opportunity for the Obsidian Onyx Pro Controller. We require one Instagram Post showcasing an unboxing and storytelling concept focused on craftsmanship. The campaign runs from 2027-01-15 to 2027-01-25. Compensation is a flat fee of $250 USD. Please let us know if you are available to discuss this further."
+  },
+  {
+    "campaign_id": "CMP052",
+    "brand_id": "BR026",
+    "campaign_name": "Vault Edition Tech Review",
+    "objective": "brand_awareness",
+    "product_name": "Obsidian Vault Console Edition",
+    "product_description": "A bespoke gaming console encased in genuine leather and metal, built for professional streamers and collectors. This luxury hardware retails for $564.04 and delivers unmatched aesthetic appeal.",
+    "product_price": "564.04",
+    "platform": "youtube",
+    "deliverable": "dedicated_video",
+    "budget_per_creator": "2700",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-07",
+    "end_date": "2027-02-05",
+    "target_age_groups": [
+      "36-45"
+    ],
+    "target_interests": [
+      "gaming",
+      "technology"
+    ],
+    "target_behaviors": [
+      "trend_following"
+    ],
+    "target_time_windows": [
+      "overnight"
+    ],
+    "target_geographies": [
+      "USA"
+    ],
+    "preferred_content_styles": [
+      "storytelling",
+      "comparison"
+    ],
+    "creative_brief": "Produce a YouTube Dedicated Video comparing standard consoles to the Obsidian Vault Edition. Use a storytelling approach to explain the build quality and exclusivity. Target technology enthusiasts and gamers in the USA who follow trends and watch content overnight.",
+    "call_to_action": "Discover the difference.",
+    "offer_message": "Hi there, Your focus on technology and gaming makes you a great fit for Obsidian Vault. We are looking for a YouTube Dedicated Video to compare our Console Edition against standard hardware using a storytelling angle. The campaign period is 2027-01-07 to 2027-02-05. We offer $2700 USD for this deliverable. Feel free to reply if you would like to move forward."
+  },
+  {
+    "campaign_id": "CMP053",
+    "brand_id": "BR027",
+    "campaign_name": "Lumina Evening Glow",
+    "objective": "product_launch",
+    "product_name": "Lumina Aura Sustainable Lamp",
+    "product_description": "A contemporary lighting solution made from sustainable materials for modern interiors. It combines elegance with functional durability, retailing at $156.66 for design-conscious homeowners.",
+    "product_price": "156.66",
+    "platform": "tiktok",
+    "deliverable": "video",
+    "budget_per_creator": "7100",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-17",
+    "end_date": "2027-02-02",
+    "target_age_groups": [
+      "36-45"
+    ],
+    "target_interests": [
+      "home_decor",
+      "food"
+    ],
+    "target_behaviors": [
+      "home_improvement",
+      "online_shopping",
+      "sustainable_living"
+    ],
+    "target_time_windows": [
+      "night"
+    ],
+    "target_geographies": [
+      "UK"
+    ],
+    "preferred_content_styles": [
+      "day_in_the_life",
+      "cinematic"
+    ],
+    "creative_brief": "Film a TikTok Video using a cinematic day-in-the-life style. Show the lamp illuminating a kitchen or living space during night-time routines involving food or relaxation. Target UK viewers interested in home decor and sustainable living.",
+    "call_to_action": "Light up your home sustainably.",
+    "offer_message": "Hey! We love your cinematic style and think it matches Lumina Living perfectly. We want to sponsor a TikTok Video showing the Aura Sustainable Lamp in your evening routine. Campaign dates are 2027-01-17 to 2027-02-02. The budget for this project is $7100 USD. Let us know if you are interested in collaborating!"
+  },
+  {
+    "campaign_id": "CMP054",
+    "brand_id": "BR027",
+    "campaign_name": "Modern Interior Mastery",
+    "objective": "conversions",
+    "product_name": "Lumina Eco-Modern Side Table",
+    "product_description": "A premium side table constructed from sustainable materials, designed to complement modern beauty and home decor aesthetics. Available for $247.61, it ensures durability and elegance.",
+    "product_price": "247.61",
+    "platform": "instagram",
+    "deliverable": "post",
+    "budget_per_creator": "29850",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-06",
+    "end_date": "2027-02-01",
+    "target_age_groups": [
+      "46-55",
+      "25-35"
+    ],
+    "target_interests": [
+      "home_decor",
+      "beauty"
+    ],
+    "target_behaviors": [
+      "online_shopping",
+      "sustainable_living"
+    ],
+    "target_time_windows": [
+      "evening"
+    ],
+    "target_geographies": [
+      "Other"
+    ],
+    "preferred_content_styles": [
+      "educational",
+      "tutorial"
+    ],
+    "creative_brief": "Develop an Instagram Post serving as an educational tutorial on styling sustainable furniture. Demonstrate how the table fits into various interior designs during evening hours. Target audiences interested in beauty, home decor, and online shopping.",
+    "call_to_action": "Upgrade your interior now.",
+    "offer_message": "Regarding Partnership Opportunity: Lumina Living proposes a sponsored Instagram Post for the Eco-Modern Side Table. The content should be an educational tutorial on styling sustainable furniture. Campaign duration is 2027-01-06 to 2027-02-01. Compensation is set at $29850 USD flat fee. Please respond to confirm your interest and availability."
+  },
+  {
+    "campaign_id": "CMP055",
+    "brand_id": "BR028",
+    "campaign_name": "Stratos Voyager Launch",
+    "objective": "product_launch",
+    "product_name": "Stratos Horizon Leather Carry-On",
+    "product_description": "Premium luggage designed for frequent flyers, combining durable construction with stylish elegance. This carry-on ensures seamless travel transitions and retails for $869.67.",
+    "product_price": "869.67",
+    "platform": "instagram",
+    "deliverable": "post",
+    "budget_per_creator": "450",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-19",
+    "end_date": "2027-01-27",
+    "target_age_groups": [
+      "56+"
+    ],
+    "target_interests": [
+      "travel",
+      "home_decor",
+      "luxury_fashion"
+    ],
+    "target_behaviors": [
+      "premium_shopping",
+      "sustainable_living"
+    ],
+    "target_time_windows": [
+      "late_morning"
+    ],
+    "target_geographies": [
+      "USA"
+    ],
+    "preferred_content_styles": [
+      "day_in_the_life"
+    ],
+    "creative_brief": "Create an Instagram Post depicting a day-in-the-life packing routine for a luxury trip. Highlight the luggage's durability and style for professionals who value comfort. Target USA-based travelers interested in luxury fashion and premium shopping during late morning hours.",
+    "call_to_action": "Travel with reliable elegance.",
+    "offer_message": "Hope you are well. Stratos Journeys admires your travel content and would like to invite you to showcase the Horizon Leather Carry-On. We need one Instagram Post featuring a packing routine and day-in-the-life concept. The campaign runs from 2027-01-19 to 2027-01-27. We are offering $450 USD for this partnership. We look forward to hearing from you."
+  },
+  {
+    "campaign_id": "CMP056",
+    "brand_id": "BR028",
+    "campaign_name": "Stratos Apex Launch",
+    "objective": "product_launch",
+    "product_name": "Stratos Apex Carry-On",
+    "product_description": "A premium hard-shell carry-on designed for frequent flyers who demand durability and style. Features seamless wheels and organized compartments for professionals traveling across Australia.",
+    "product_price": "941.59",
+    "platform": "youtube",
+    "deliverable": "integration",
+    "budget_per_creator": "1350",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-31",
+    "end_date": "2027-02-12",
+    "target_age_groups": [
+      "25-35",
+      "18-24"
+    ],
+    "target_interests": [
+      "travel"
+    ],
+    "target_behaviors": [
+      "frequent_travelers"
+    ],
+    "target_time_windows": [
+      "evening"
+    ],
+    "target_geographies": [
+      "Australia"
+    ],
+    "preferred_content_styles": [
+      "educational",
+      "comparison"
+    ],
+    "creative_brief": "Create a YouTube integration segment comparing the Stratos Apex against standard luggage. Highlight durability tests and packing efficiency during evening viewing hours, appealing to travelers aged 25-35.",
+    "call_to_action": "Shop the collection at Stratos Journeys.",
+    "offer_message": "Dear Creator, Stratos Journeys is launching our new Apex Carry-On and we believe your channel aligns perfectly with our audience of discerning explorers. We are requesting a YouTube integration deliverable to showcase the product's durability and style. The creative concept involves a comparison with standard luggage to highlight value for frequent flyers. We are offering a flat fee compensation of $1350 USD for this partnership. The campaign runs from 2027-01-31 to 2027-02-12. Please let us know if you are available to discuss this opportunity further."
+  },
+  {
+    "campaign_id": "CMP057",
+    "brand_id": "BR029",
+    "campaign_name": "Daily Pulse Glow Up",
+    "objective": "website_traffic",
+    "product_name": "Pulse Glow LED Desk Lamp",
+    "product_description": "An affordable, trend-aware LED lamp designed for students and young adults. Provides adjustable lighting for study or relaxation without stretching monthly budgets.",
+    "product_price": "12.48",
+    "platform": "tiktok",
+    "deliverable": "video",
+    "budget_per_creator": "1000",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-03",
+    "end_date": "2027-01-15",
+    "target_age_groups": [
+      "18-24",
+      "36-45"
+    ],
+    "target_interests": [
+      "lifestyle",
+      "travel",
+      "technology"
+    ],
+    "target_behaviors": [
+      "self_care",
+      "trend_following"
+    ],
+    "target_time_windows": [
+      "night"
+    ],
+    "target_geographies": [
+      "USA"
+    ],
+    "preferred_content_styles": [
+      "cinematic",
+      "entertainment"
+    ],
+    "creative_brief": "Produce a cinematic TikTok video showcasing the lamp in a cozy night-time setup. Focus on lifestyle aesthetics and functionality for users interested in tech and self-care.",
+    "call_to_action": "Link in bio to grab yours.",
+    "offer_message": "Hey there! We love your content and think you'd be a great fit for Daily Pulse. We're launching the Pulse Glow LED Desk Lamp and want you to create a TikTok video. The idea is to film a cinematic night-time setup showing how it fits into a busy student life. We can offer $1000 USD for this project. Campaign dates are set from 2027-01-03 to 2027-01-15. Would you be open to chatting about this?"
+  },
+  {
+    "campaign_id": "CMP058",
+    "brand_id": "BR029",
+    "campaign_name": "Pulse Tech Unveil",
+    "objective": "engagement",
+    "product_name": "Pulse Smart Skin Analyzer",
+    "product_description": "A budget-friendly handheld device that analyzes skin health using basic technology. Helps users track skincare routines effectively without premium costs.",
+    "product_price": "17.86",
+    "platform": "instagram",
+    "deliverable": "reel",
+    "budget_per_creator": "5400",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2026-12-29",
+    "end_date": "2027-01-19",
+    "target_age_groups": [
+      "18-24",
+      "46-55"
+    ],
+    "target_interests": [
+      "lifestyle",
+      "technology",
+      "skincare"
+    ],
+    "target_behaviors": [
+      "self_care"
+    ],
+    "target_time_windows": [
+      "afternoon",
+      "late_morning"
+    ],
+    "target_geographies": [
+      "Canada"
+    ],
+    "preferred_content_styles": [
+      "unboxing"
+    ],
+    "creative_brief": "Film an Instagram Reel unboxing the device, highlighting the packaging and first impressions. Target afternoon viewers in Canada interested in skincare and technology.",
+    "call_to_action": "Try it now at Daily Pulse.",
+    "offer_message": "We are thrilled to propose a collaboration with you for Daily Pulse! Our new Smart Skin Analyzer is launching soon, and we want you to create an Instagram Reel unboxing experience. The concept focuses on the excitement of opening the package and first-use impressions. Compensation for this deliverable is $5400 USD. The campaign window is 2026-12-29 to 2027-01-19. We invite you to respond if this sounds like a good fit for your channel."
+  },
+  {
+    "campaign_id": "CMP059",
+    "brand_id": "BR030",
+    "campaign_name": "Harvest Family Feast",
+    "objective": "conversions",
+    "product_name": "Harvest Table Family Feast Kit",
+    "product_description": "A ready-to-eat meal kit using locally sourced ingredients. Provides balanced nutrition and flavor for households seeking healthy options at reasonable prices.",
+    "product_price": "18.53",
+    "platform": "tiktok",
+    "deliverable": "video",
+    "budget_per_creator": "500",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2027-01-04",
+    "end_date": "2027-01-16",
+    "target_age_groups": [
+      "56+"
+    ],
+    "target_interests": [
+      "food"
+    ],
+    "target_behaviors": [
+      "sustainable_living"
+    ],
+    "target_time_windows": [
+      "afternoon"
+    ],
+    "target_geographies": [
+      "USA",
+      "UK"
+    ],
+    "preferred_content_styles": [
+      "comparison",
+      "tutorial"
+    ],
+    "creative_brief": "Develop a TikTok video tutorial comparing prep time against cooking from scratch. Emphasize sustainable living and convenience for an older demographic viewing in the afternoon.",
+    "call_to_action": "Order your kit today.",
+    "offer_message": "Looking for partners to showcase Harvest Table meal kits. We need a TikTok video that compares our Family Feast Kit to traditional cooking methods. The focus should be on time saved and ingredient quality. We are paying $500 USD flat fee for this work. Start date is 2027-01-04 and ends 2027-01-16. Please reply if you are interested in moving forward."
+  },
+  {
+    "campaign_id": "CMP060",
+    "brand_id": "BR030",
+    "campaign_name": "Harvest Wellness Week",
+    "objective": "website_traffic",
+    "product_name": "Harvest Table Wellness Week Plan",
+    "product_description": "A seven-day meal plan focused on wholesome dining and nutrition. Designed for busy individuals who want better food without premium gourmet costs.",
+    "product_price": "22.43",
+    "platform": "instagram",
+    "deliverable": "story",
+    "budget_per_creator": "17200",
+    "currency": "USD",
+    "compensation_model": "flat_fee",
+    "start_date": "2026-12-28",
+    "end_date": "2027-01-12",
+    "target_age_groups": [
+      "25-35",
+      "18-24"
+    ],
+    "target_interests": [
+      "food",
+      "skincare"
+    ],
+    "target_behaviors": [
+      "sustainable_living"
+    ],
+    "target_time_windows": [
+      "evening"
+    ],
+    "target_geographies": [
+      "USA"
+    ],
+    "preferred_content_styles": [
+      "tutorial",
+      "day_in_the_life"
+    ],
+    "creative_brief": "Share an Instagram Story sequence documenting a day in the life using the meal plan. Include tutorial elements on heating and serving during evening hours.",
+    "call_to_action": "Swipe up to start your week.",
+    "offer_message": "We have been following your journey and admire how you integrate wellness into your daily routine. Harvest Table would like to partner with you on our Wellness Week Plan via an Instagram Story. The concept involves a day in the life tutorial showing how our kits fit into your evening. We are prepared to offer $17200 USD for this collaboration. The campaign runs from 2026-12-28 to 2027-01-12. We would love to discuss this opportunity with you at your convenience."
+  }
+]

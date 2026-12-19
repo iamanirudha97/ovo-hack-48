@@ -1,0 +1,170 @@
+[
+  {
+    "reply_id": "REP001",
+    "campaign_id": "CMP001",
+    "message": "This looks perfect. I'm happy to move forward with the $2,750. Please send over the next steps when you can.",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": "2750",
+      "currency": "USD",
+      "reasoning": "The creator explicitly agrees to the proposed offer by stating they are 'happy to move forward with the $2,750' and requests next steps, indicating acceptance without negotiation or additional questions."
+    },
+    "intent_match": true,
+    "rate_match": false,
+    "currency_match": false,
+    "exact_match": false,
+    "latency_seconds": 3.88
+  },
+  {
+    "reply_id": "REP005",
+    "campaign_id": "CMP002",
+    "message": "Hey! Thanks for reaching out. I'd love to work together on this. The $12,000 works for me, so count me in!",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": "12000",
+      "currency": "USD",
+      "reasoning": "The creator explicitly agrees to the collaboration with phrases like 'count me in' and confirms the compensation amount of $12,000 is acceptable."
+    },
+    "intent_match": true,
+    "rate_match": false,
+    "currency_match": false,
+    "exact_match": false,
+    "latency_seconds": 18.161
+  },
+  {
+    "reply_id": "REP009",
+    "campaign_id": "CMP003",
+    "message": "Hey! Thanks for reaching out. I'm down for the Lumina launch\u2014the $1,650 rate works for me. Send over the next steps when you can!",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": "1650",
+      "currency": "USD",
+      "reasoning": "The creator explicitly states they are 'down' for the launch and confirms the '$1,650 rate works for me', indicating agreement to the terms."
+    },
+    "intent_match": true,
+    "rate_match": false,
+    "currency_match": false,
+    "exact_match": false,
+    "latency_seconds": 31.83
+  },
+  {
+    "reply_id": "REP017",
+    "campaign_id": "CMP005",
+    "message": "Hi there! I'd love to work with Gilded Estate on this. The $900 offer is fine with me. What do you need from me to kick things off?",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": "900",
+      "currency": "USD",
+      "reasoning": "The creator explicitly agrees to the collaboration stating 'I'd love to work' and confirms the '$900 offer is fine with me', which constitutes acceptance. The rate and currency are derived from the explicit mention of '$900'."
+    },
+    "intent_match": true,
+    "rate_match": false,
+    "currency_match": false,
+    "exact_match": false,
+    "latency_seconds": 31.65
+  },
+  {
+    "reply_id": "REP025",
+    "campaign_id": "CMP007",
+    "message": "Thank you for reaching out regarding the Vestige Capital campaign. I am pleased to accept the offer of $950 USD for the TikTok video. Please send over the contract details so we can proceed within the specified dates.",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": "950",
+      "currency": "USD",
+      "reasoning": "The creator explicitly states 'I am pleased to accept the offer' and confirms the compensation amount of $950 USD."
+    },
+    "intent_match": true,
+    "rate_match": false,
+    "currency_match": false,
+    "exact_match": false,
+    "latency_seconds": 10.79
+  },
+  {
+    "reply_id": "REP033",
+    "campaign_id": "CMP009",
+    "message": "Hey! Thanks for sending this over. The campaign sounds right up my alley. I'm happy to move forward with the $10,900 rate. Just let me know what the next steps are!",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": "10900",
+      "currency": "USD",
+      "reasoning": "The creator explicitly states they are happy to move forward with the $10,900 rate, indicating acceptance of the offer."
+    },
+    "intent_match": true,
+    "rate_match": false,
+    "currency_match": false,
+    "exact_match": false,
+    "latency_seconds": 15.287
+  },
+  {
+    "reply_id": "REP041",
+    "campaign_id": "CMP011",
+    "message": "Hi team, thank you for the invitation. I am interested in collaborating on the Aureate Core Hub campaign and the $700 compensation works for me. Please let me know the next steps.",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": "700",
+      "currency": "USD",
+      "reasoning": "The creator explicitly states that the $700 compensation works for them and confirms interest in collaborating on the campaign."
+    },
+    "intent_match": true,
+    "rate_match": false,
+    "currency_match": false,
+    "exact_match": false,
+    "latency_seconds": 19.202
+  },
+  {
+    "reply_id": "REP061",
+    "campaign_id": "CMP016",
+    "message": "Hello, thank you for reaching out. I would be happy to move forward with this collaboration at the proposed compensation of $850. Please send over the agreement when ready.",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": "850",
+      "currency": "USD",
+      "reasoning": "The creator explicitly states they are happy to move forward with the collaboration at the proposed compensation of $850."
+    },
+    "intent_match": true,
+    "rate_match": false,
+    "currency_match": false,
+    "exact_match": false,
+    "latency_seconds": 12.67
+  }
+]

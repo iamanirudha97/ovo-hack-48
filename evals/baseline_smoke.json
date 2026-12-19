@@ -1,0 +1,168 @@
+{
+  "prompt_version": "v1",
+  "total_samples": 8,
+  "execution_seconds": 76.4,
+  "failures": [],
+  "results": [
+    {
+      "reply_id": "REP009",
+      "message": "Hey! Thanks for reaching out. I'm down for the Lumina launch\u2014the $1,650 rate works for me. Send over the next steps when you can!",
+      "expected": {
+        "intent": "accept",
+        "proposed_rate": null,
+        "currency": null
+      },
+      "predicted": {
+        "intent": "accept",
+        "proposed_rate": "1650",
+        "currency": "USD",
+        "reasoning": "The creator explicitly states they are 'down' for the launch and confirms the '$1,650 rate works for me', indicating agreement to the terms."
+      },
+      "intent_match": true,
+      "rate_match": false,
+      "currency_match": false,
+      "exact_match": false,
+      "latency_seconds": 31.83
+    },
+    {
+      "reply_id": "REP010",
+      "message": "Wow, thank you so much for thinking of me! Lumina looks amazing, but I'm actually locked into a partnership with another skincare brand right now. I'd love to connect down the line though!",
+      "expected": {
+        "intent": "reject",
+        "proposed_rate": null,
+        "currency": null
+      },
+      "predicted": {
+        "intent": "reject",
+        "proposed_rate": null,
+        "currency": null,
+        "reasoning": "The creator declines the current opportunity due to an existing exclusivity partnership with another skincare brand, though expresses interest in future collaboration."
+      },
+      "intent_match": true,
+      "rate_match": true,
+      "currency_match": true,
+      "exact_match": true,
+      "latency_seconds": 21.71
+    },
+    {
+      "reply_id": "REP011",
+      "message": "Thanks for the offer. I'd be interested at $1,850 USD for this project. Does that work for your budget?",
+      "expected": {
+        "intent": "counteroffer",
+        "proposed_rate": "1850",
+        "currency": "USD"
+      },
+      "predicted": {
+        "intent": "counteroffer",
+        "proposed_rate": "1850",
+        "currency": "USD",
+        "reasoning": "The creator expresses interest conditional on a specific compensation amount of $1,850 USD, proposing a rate rather than accepting the original offer terms."
+      },
+      "intent_match": true,
+      "rate_match": true,
+      "currency_match": true,
+      "exact_match": true,
+      "latency_seconds": 38.2
+    },
+    {
+      "reply_id": "REP012",
+      "message": "Hey, this looks great! Quick question though\u2014what's your payment schedule like? Just trying to plan things out on my end.",
+      "expected": {
+        "intent": "question",
+        "proposed_rate": null,
+        "currency": null
+      },
+      "predicted": {
+        "intent": "question",
+        "proposed_rate": null,
+        "currency": null,
+        "reasoning": "The creator expresses interest but explicitly asks about the payment schedule before committing, which classifies as a request for additional information."
+      },
+      "intent_match": true,
+      "rate_match": true,
+      "currency_match": true,
+      "exact_match": true,
+      "latency_seconds": 20.89
+    },
+    {
+      "reply_id": "REP017",
+      "message": "Hi there! I'd love to work with Gilded Estate on this. The $900 offer is fine with me. What do you need from me to kick things off?",
+      "expected": {
+        "intent": "accept",
+        "proposed_rate": null,
+        "currency": null
+      },
+      "predicted": {
+        "intent": "accept",
+        "proposed_rate": "900",
+        "currency": "USD",
+        "reasoning": "The creator explicitly agrees to the collaboration stating 'I'd love to work' and confirms the '$900 offer is fine with me', which constitutes acceptance. The rate and currency are derived from the explicit mention of '$900'."
+      },
+      "intent_match": true,
+      "rate_match": false,
+      "currency_match": false,
+      "exact_match": false,
+      "latency_seconds": 31.65
+    },
+    {
+      "reply_id": "REP018",
+      "message": "Thanks for the offer. I'm currently working with a competitor in the home decor niche, so I can't participate. Best of luck.",
+      "expected": {
+        "intent": "reject",
+        "proposed_rate": null,
+        "currency": null
+      },
+      "predicted": {
+        "intent": "reject",
+        "proposed_rate": null,
+        "currency": null,
+        "reasoning": "The creator declines the opportunity stating they are working with a competitor in the home decor niche and cannot participate."
+      },
+      "intent_match": true,
+      "rate_match": true,
+      "currency_match": true,
+      "exact_match": true,
+      "latency_seconds": 16.05
+    },
+    {
+      "reply_id": "REP019",
+      "message": "Thank you for this opportunity. I would be happy to collaborate, provided we could extend the campaign end date to mid-February. Please let me know if that is possible.",
+      "expected": {
+        "intent": "counteroffer",
+        "proposed_rate": null,
+        "currency": null
+      },
+      "predicted": {
+        "intent": "counteroffer",
+        "proposed_rate": null,
+        "currency": null,
+        "reasoning": "The creator expresses willingness to collaborate but conditions acceptance on extending the campaign end date to mid-February, which constitutes a proposal for different terms."
+      },
+      "intent_match": true,
+      "rate_match": true,
+      "currency_match": true,
+      "exact_match": true,
+      "latency_seconds": 33.8
+    },
+    {
+      "reply_id": "REP020",
+      "message": "This sounds so cool! I'm definitely interested. Could you let me know if there are any exclusivity requirements I should be aware of?",
+      "expected": {
+        "intent": "question",
+        "proposed_rate": null,
+        "currency": null
+      },
+      "predicted": {
+        "intent": "question",
+        "proposed_rate": null,
+        "currency": null,
+        "reasoning": "The creator expresses interest but explicitly requests additional information regarding exclusivity requirements before confirming participation."
+      },
+      "intent_match": true,
+      "rate_match": true,
+      "currency_match": true,
+      "exact_match": true,
+      "latency_seconds": 18.49
+    }
+  ]
+}
