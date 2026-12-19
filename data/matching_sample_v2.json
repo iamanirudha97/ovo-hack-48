@@ -1,0 +1,156 @@
+{
+  "campaign_id": "CMP003",
+  "recommendations": [
+    {
+      "creator_name": "Ashley Waller",
+      "platform": "youtube",
+      "eligibility": {
+        "creator_id": "CR119",
+        "account_id": "ACC240",
+        "campaign_id": "CMP003",
+        "exclusion_reasons": [],
+        "negotiation_required": false,
+        "available_at_start": true,
+        "eligible": true
+      },
+      "scores": {
+        "audience": 16.2758,
+        "content": 22.0,
+        "performance": 15.6804,
+        "commercial": 10.0,
+        "growth": 8.236,
+        "total_score": 72.19
+      },
+      "strengths": [
+        "Cinematic style aligns directly with brief requirements",
+        "Audience demonstrates strong premium shopping behaviors",
+        "Stated growth interest supports skincare integration"
+      ],
+      "limitations": [
+        "Skincare is a secondary niche rather than primary focus"
+      ],
+      "explanation": "Ashley's cinematic style aligns directly with the brief's visual luxury requirements. Her audience demonstrates strong premium shopping behaviors and target age alignment. While skincare is a secondary niche, her stated growth interest supports credible integration. A night routine sequence highlighting serum texture would leverage her visual strengths effectively."
+    },
+    {
+      "creator_name": "Shane Henderson",
+      "platform": "youtube",
+      "eligibility": {
+        "creator_id": "CR049",
+        "account_id": "ACC100",
+        "campaign_id": "CMP003",
+        "exclusion_reasons": [],
+        "negotiation_required": false,
+        "available_at_start": true,
+        "eligible": true
+      },
+      "scores": {
+        "audience": 16.6613,
+        "content": 22.0,
+        "performance": 15.4021,
+        "commercial": 10.0,
+        "growth": 3.326,
+        "total_score": 67.39
+      },
+      "strengths": [
+        "Wellness focus supports self-care ritual messaging",
+        "Cinematic capabilities match preferred content style",
+        "Engagement percentiles indicate active viewership"
+      ],
+      "limitations": [
+        "Growth interests prioritize fitness over skincare"
+      ],
+      "explanation": "Shane's wellness focus supports the self-care ritual messaging inherent in the campaign. His cinematic capabilities match the preferred content style, and engagement percentiles indicate active viewership. However, growth interests prioritize fitness over skincare. Integrating the serum into a morning wellness routine could bridge this specific niche gap authentically."
+    },
+    {
+      "creator_name": "Tyler Brooks",
+      "platform": "youtube",
+      "eligibility": {
+        "creator_id": "CR001",
+        "account_id": "ACC001",
+        "campaign_id": "CMP003",
+        "exclusion_reasons": [],
+        "negotiation_required": false,
+        "available_at_start": true,
+        "eligible": true
+      },
+      "scores": {
+        "audience": 19.7717,
+        "content": 12.0,
+        "performance": 12.5464,
+        "commercial": 10.0,
+        "growth": 8.7265,
+        "total_score": 63.04
+      },
+      "strengths": [
+        "High audience interest in skincare category",
+        "Strong view percentiles support reach objectives",
+        "Growth interests include skincare expansion"
+      ],
+      "limitations": [
+        "Educational styles differ from requested cinematic approach",
+        "Low engagement percentile compared to view performance"
+      ],
+      "explanation": "Tyler shows high audience interest in skincare and strong view percentiles, supporting reach objectives. His growth interests include skincare expansion, making this collaboration credible. However, educational styles differ from the requested cinematic approach. Adapting his day-in-the-life format to emphasize visual texture could satisfy both creative and audience expectations."
+    },
+    {
+      "creator_name": "Ethan Adams",
+      "platform": "youtube",
+      "eligibility": {
+        "creator_id": "CR024",
+        "account_id": "ACC049",
+        "campaign_id": "CMP003",
+        "exclusion_reasons": [],
+        "negotiation_required": false,
+        "available_at_start": true,
+        "eligible": true
+      },
+      "scores": {
+        "audience": 17.9165,
+        "content": 25.0,
+        "performance": 4.3299,
+        "commercial": 10.0,
+        "growth": 2.6064,
+        "total_score": 59.85
+      },
+      "strengths": [
+        "Specializes in cinematic skincare content",
+        "Audience interest scores are very high for category"
+      ],
+      "limitations": [
+        "Negative follower growth presents performance risks",
+        "Low view percentiles limit potential reach"
+      ],
+      "explanation": "Ethan specializes in cinematic skincare content, offering strong creative compatibility with the brief. Audience interest scores are very high for this category. Yet, negative follower growth and low view percentiles present performance risks. Focusing on high-quality application visuals could maximize engagement within his current viewership base."
+    },
+    {
+      "creator_name": "Angelica Tucker",
+      "platform": "youtube",
+      "eligibility": {
+        "creator_id": "CR046",
+        "account_id": "ACC092",
+        "campaign_id": "CMP003",
+        "exclusion_reasons": [],
+        "negotiation_required": false,
+        "available_at_start": true,
+        "eligible": true
+      },
+      "scores": {
+        "audience": 19.1964,
+        "content": 15.0,
+        "performance": 12.2268,
+        "commercial": 10.0,
+        "growth": 2.7867,
+        "total_score": 59.21
+      },
+      "strengths": [
+        "Very high skincare interest score ensures relevance",
+        "View percentiles indicate solid reach within niche"
+      ],
+      "limitations": [
+        "Educational style requires adaptation for cinematic brief",
+        "No stated growth interests for category expansion"
+      ],
+      "explanation": "Angelica holds a very high skincare interest score, ensuring strong audience relevance for the product launch. Her view percentiles indicate solid reach within the niche. However, her educational style requires adaptation to meet cinematic brief requirements. A detailed breakdown of ingredients within a visually rich setting could balance information with luxury."
+    }
+  ]
+}

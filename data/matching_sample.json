@@ -1,0 +1,162 @@
+{
+  "campaign_id": "CMP003",
+  "brand": "Lumina Dermatology",
+  "campaign": "Lumina Radiance Launch",
+  "recommendations": [
+    {
+      "creator_name": "Ashley Waller",
+      "platform": "youtube",
+      "eligibility": {
+        "creator_id": "CR119",
+        "account_id": "ACC240",
+        "campaign_id": "CMP003",
+        "exclusion_reasons": [],
+        "negotiation_required": false,
+        "available_at_start": true,
+        "eligible": true
+      },
+      "scores": {
+        "audience": 16.2758,
+        "content": 22.0,
+        "performance": 15.6804,
+        "commercial": 10.0,
+        "growth": 8.236,
+        "total_score": 72.19
+      },
+      "strengths": [
+        "Cinematic content style directly aligns with campaign's visual luxury requirements",
+        "Audience demonstrates strong skincare interest (0.412) with premium shopping behaviors",
+        "Stated growth interests in skincare and wellness support authentic category expansion"
+      ],
+      "limitations": [
+        "Currently focused on makeup with skincare as secondary niche",
+        "Night viewing window shows lower 36-45 age distribution (3.97%)"
+      ],
+      "explanation": "Ashley's cinematic production style matches the campaign's visual luxury requirements. Her audience demonstrates skincare interest with premium shopping behaviors aligned to product positioning. A nighttime self-care ritual sequence showcasing serum texture would integrate naturally into her existing beauty content format while supporting her skincare specialization goals."
+    },
+    {
+      "creator_name": "Shane Henderson",
+      "platform": "youtube",
+      "eligibility": {
+        "creator_id": "CR049",
+        "account_id": "ACC100",
+        "campaign_id": "CMP003",
+        "exclusion_reasons": [],
+        "negotiation_required": false,
+        "available_at_start": true,
+        "eligible": true
+      },
+      "scores": {
+        "audience": 16.6613,
+        "content": 22.0,
+        "performance": 15.4021,
+        "commercial": 10.0,
+        "growth": 3.326,
+        "total_score": 67.39
+      },
+      "strengths": [
+        "Cinematic day-in-the-life format enables natural evening routine integration",
+        "Strong skincare audience interest (0.442) with premium shopping and self-care behaviors",
+        "High engagement percentile (77.32) indicates active, responsive audience"
+      ],
+      "limitations": [
+        "Growth interests focused on fitness rather than skincare expansion",
+        "Lower night viewing activity (10.82%) compared to early morning"
+      ],
+      "explanation": "Shane's cinematic wellness narratives provide natural integration points for evening self-care rituals. His audience shows strong skincare interest matching the target demographic. A transition from day activities to nighttime serum application could showcase the product within his existing day-in-the-life structure while maintaining authentic wellness storytelling."
+    },
+    {
+      "creator_name": "Tyler Brooks",
+      "platform": "youtube",
+      "eligibility": {
+        "creator_id": "CR001",
+        "account_id": "ACC001",
+        "campaign_id": "CMP003",
+        "exclusion_reasons": [],
+        "negotiation_required": false,
+        "available_at_start": true,
+        "eligible": true
+      },
+      "scores": {
+        "audience": 19.7717,
+        "content": 12.0,
+        "performance": 12.5464,
+        "commercial": 10.0,
+        "growth": 8.7265,
+        "total_score": 63.04
+      },
+      "strengths": [
+        "Highest skincare audience interest score (0.5755) among fitness creators",
+        "Planned expansion into skincare coverage creates authentic growth alignment",
+        "Highest combined target age and time percentage (36.94%) for campaign windows"
+      ],
+      "limitations": [
+        "Educational and day-in-the-life styles do not match cinematic requirement",
+        "Low engagement percentile (4.12) despite high view performance"
+      ],
+      "explanation": "Tyler's audience demonstrates exceptional skincare interest with strong premium shopping behaviors. His stated plans to expand skincare coverage support credible category growth. Early morning viewing patterns align well with campaign time windows, though adapting his educational style to cinematic luxury presentation would require significant creative adjustment for this deliverable."
+    },
+    {
+      "creator_name": "Ethan Adams",
+      "platform": "youtube",
+      "eligibility": {
+        "creator_id": "CR024",
+        "account_id": "ACC049",
+        "campaign_id": "CMP003",
+        "exclusion_reasons": [],
+        "negotiation_required": false,
+        "available_at_start": true,
+        "eligible": true
+      },
+      "scores": {
+        "audience": 17.9165,
+        "content": 25.0,
+        "performance": 4.3299,
+        "commercial": 10.0,
+        "growth": 2.6064,
+        "total_score": 59.85
+      },
+      "strengths": [
+        "Perfect cinematic content alignment (25/25 content score) with skincare primary niche",
+        "Highest skincare audience interest (0.8688) ensures topic relevance",
+        "Visually-driven production approach matches luxury aesthetic requirements"
+      ],
+      "limitations": [
+        "Very low average views (1,728) and declining follower growth (-8.45%)",
+        "No stated growth interests and not open to new categories"
+      ],
+      "explanation": "Ethan offers the most authentic skincare positioning with perfect cinematic style alignment. His visually-driven approach matches the luxury aesthetic precisely. A texture-focused application sequence would leverage his existing visual storytelling strengths. However, performance metrics present reach limitations despite strong creative compatibility with the campaign requirements."
+    },
+    {
+      "creator_name": "Angelica Tucker",
+      "platform": "youtube",
+      "eligibility": {
+        "creator_id": "CR046",
+        "account_id": "ACC092",
+        "campaign_id": "CMP003",
+        "exclusion_reasons": [],
+        "negotiation_required": false,
+        "available_at_start": true,
+        "eligible": true
+      },
+      "scores": {
+        "audience": 19.1964,
+        "content": 15.0,
+        "performance": 12.2268,
+        "commercial": 10.0,
+        "growth": 2.7867,
+        "total_score": 59.21
+      },
+      "strengths": [
+        "Highest skincare audience interest score (0.9289) with strong lifestyle engagement",
+        "Educational approach provides credibility for product claims and ingredients",
+        "Solid view performance (71.13 percentile) with stable follower growth"
+      ],
+      "limitations": [
+        "Educational content style conflicts with cinematic visual luxury requirement",
+        "No growth interests stated and not open to new categories"
+      ],
+      "explanation": "Angelica's audience demonstrates exceptional skincare interest with strong lifestyle alignment. Her educational approach provides credibility for product messaging. Night viewing patterns match campaign time windows effectively. However, adapting her informative presentation style to cinematic luxury visuals may compromise her established educational format and audience expectations."
+    }
+  ]
+}

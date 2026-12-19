@@ -1,0 +1,161 @@
+{
+  "campaign_id": "CMP028",
+  "recommendations": [
+    {
+      "creator_name": "Rebecca Henderson",
+      "platform": "instagram",
+      "eligibility": {
+        "creator_id": "CR032",
+        "account_id": "ACC066",
+        "campaign_id": "CMP028",
+        "exclusion_reasons": [],
+        "negotiation_required": false,
+        "available_at_start": true,
+        "eligible": true
+      },
+      "scores": {
+        "audience": 23.0801,
+        "content": 12.0,
+        "performance": 13.16,
+        "commercial": 10.0,
+        "growth": 9.1183,
+        "total_score": 67.36
+      },
+      "strengths": [
+        "High fitness interest score (0.7061) aligns with campaign targeting",
+        "Audience behaviors match early risers and self-care preferences",
+        "High engagement percentile indicates active, responsive community"
+      ],
+      "limitations": [
+        "Average views per post fall within the bottom 10% of platform accounts, which may limit exposure for this conversion campaign.",
+        "View performance in bottom platform percentile limits exposure potential",
+        "Small follower base restricts overall campaign reach"
+      ],
+      "explanation": "Rebecca's wellness storytelling naturally accommodates fitness product integration within morning routine content. Her audience demonstrates early riser and self-care behaviors matching campaign targets. The tutorial format could work within her product review style, though view performance limitations require realistic reach expectations. A dawn stretch demonstration leveraging her engaged community could support conversion objectives."
+    },
+    {
+      "creator_name": "Sherry Decker",
+      "platform": "instagram",
+      "eligibility": {
+        "creator_id": "CR044",
+        "account_id": "ACC088",
+        "campaign_id": "CMP028",
+        "exclusion_reasons": [],
+        "negotiation_required": false,
+        "available_at_start": true,
+        "eligible": true
+      },
+      "scores": {
+        "audience": 16.8668,
+        "content": 22.0,
+        "performance": 9.68,
+        "commercial": 10.0,
+        "growth": 3.3845,
+        "total_score": 61.93
+      },
+      "strengths": [
+        "Tutorial content style directly matches campaign deliverable requirements",
+        "Cinematic production quality enhances product presentation",
+        "Target age and time window alignment supports campaign timing"
+      ],
+      "limitations": [
+        "Fitness interest is moderate rather than primary audience focus",
+        "Growth interest centers on travel rather than fitness expansion"
+      ],
+      "explanation": "Sherry's tutorial expertise aligns directly with the campaign's instructional deliverable requirements. Her lifestyle audience includes fitness-adjacent viewers interested in self-care practices. Cinematic production quality could enhance product presentation within vlog-style content. A morning wellness routine featuring the mat integrates naturally without requiring fitness specialization, supporting authentic brand integration within existing content patterns."
+    },
+    {
+      "creator_name": "Danny Morgan",
+      "platform": "instagram",
+      "eligibility": {
+        "creator_id": "CR053",
+        "account_id": "ACC108",
+        "campaign_id": "CMP028",
+        "exclusion_reasons": [],
+        "negotiation_required": true,
+        "available_at_start": true,
+        "eligible": true
+      },
+      "scores": {
+        "audience": 22.3579,
+        "content": 12.0,
+        "performance": 7.12,
+        "commercial": 7.5,
+        "growth": 9.0163,
+        "total_score": 57.99
+      },
+      "strengths": [
+        "High fitness interest score supports relevant audience targeting",
+        "Strong USA geography concentration matches campaign requirements",
+        "Comparison approach could demonstrate product value effectively"
+      ],
+      "limitations": [
+        "Comparison content style differs from tutorial deliverable requirement",
+        "Negative follower growth indicates potential audience retention concerns"
+      ],
+      "explanation": "Danny's wellness comparison approach could demonstrate the mat's value proposition alongside health practices. His audience shows fitness interest and early riser behaviors. However, comparison content differs from the tutorial deliverable requirement, requiring style adaptation. Integration within wellness strategy content could maintain authenticity while showcasing product functionality for home workout setups."
+    },
+    {
+      "creator_name": "Shane Henderson",
+      "platform": "instagram",
+      "eligibility": {
+        "creator_id": "CR049",
+        "account_id": "ACC099",
+        "campaign_id": "CMP028",
+        "exclusion_reasons": [],
+        "negotiation_required": false,
+        "available_at_start": true,
+        "eligible": true
+      },
+      "scores": {
+        "audience": 16.8101,
+        "content": 12.0,
+        "performance": 9.9,
+        "commercial": 10.0,
+        "growth": 8.1658,
+        "total_score": 56.88
+      },
+      "strengths": [
+        "Day-in-the-life format naturally features wellness products",
+        "Morning workout behaviors align with early morning campaign window",
+        "Unboxing style suits product introduction within narratives"
+      ],
+      "limitations": [
+        "Fitness interest score is secondary to wellness positioning",
+        "Availability begins near campaign start date, limiting preparation time"
+      ],
+      "explanation": "Shane's day-in-the-life format naturally features wellness products within morning routines. His audience demonstrates strong early morning activity patterns and morning workout behaviors. Unboxing segments suit product introduction, though fitness interest remains secondary to wellness positioning. A sunrise workout sequence within lifestyle narratives could integrate the mat authentically while reaching active viewers."
+    },
+    {
+      "creator_name": "Margaret Hawkins DDS",
+      "platform": "instagram",
+      "eligibility": {
+        "creator_id": "CR022",
+        "account_id": "ACC046",
+        "campaign_id": "CMP028",
+        "exclusion_reasons": [],
+        "negotiation_required": true,
+        "available_at_start": true,
+        "eligible": true
+      },
+      "scores": {
+        "audience": 21.1105,
+        "content": 15.0,
+        "performance": 9.4,
+        "commercial": 6.875,
+        "growth": 2.2251,
+        "total_score": 54.61
+      },
+      "strengths": [
+        "Fitness as primary niche ensures relevant audience alignment",
+        "Educational content style supports tutorial deliverable naturally",
+        "High follower growth percentile indicates expanding reach potential"
+      ],
+      "limitations": [
+        "Low engagement percentile may affect conversion effectiveness",
+        "Negotiation requirement adds complexity to campaign timeline"
+      ],
+      "explanation": "Margaret's fitness-focused educational content directly supports tutorial-style deliverables with clear instructional value. Her audience demonstrates fitness interest alignment and self-care behaviors. The educational approach matches campaign requirements for demonstrating product functionality. Workout mechanics explanations could naturally incorporate the mat while maintaining credibility within her established fitness content framework."
+    }
+  ]
+}

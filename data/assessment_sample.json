@@ -1,0 +1,69 @@
+{
+  "assessments": [
+    {
+      "creator_id": "CR119",
+      "strengths": [
+        "Cinematic content style directly matches the campaign's preferred visual approach",
+        "Audience behaviors include premium_shopping and self_care, aligning with target customer profile",
+        "Growth interests in skincare support authentic expansion beyond current beauty focus"
+      ],
+      "limitations": [
+        "Skincare interest score of 0.412 is moderate compared to specialized skincare creators",
+        "Primary niche remains beauty rather than dedicated skincare"
+      ],
+      "explanation": "Ashley Waller's cinematic production style aligns naturally with the luxury visual requirements. Her stated interest in developing skincare-focused series creates authentic integration opportunities. A night-time application ritual showing serum texture in close-up could bridge her entertainment approach with the self-care messaging while supporting her growth objectives."
+    },
+    {
+      "creator_id": "CR049",
+      "strengths": [
+        "Cinematic day-in-the-life format suits the self-care ritual narrative",
+        "Wellness niche provides natural context for nightly skincare routines",
+        "Strong engagement percentile of 77.32 indicates active, responsive audience"
+      ],
+      "limitations": [
+        "Growth interests focus on fitness rather than skincare expansion",
+        "Combined target age and time percentage of 22.28 is lowest among shortlisted creators"
+      ],
+      "explanation": "Shane Henderson's wellness journey framing could position the serum within broader nightly self-care practices. The cinematic unboxing style could showcase product luxury effectively. However, limited commitment to skincare growth may constrain long-term partnership potential beyond this single campaign deliverable."
+    },
+    {
+      "creator_id": "CR001",
+      "strengths": [
+        "Highest combined target age and time percentage at 36.94 maximizes reach within campaign windows",
+        "Skincare interest score of 0.5755 exceeds other non-specialist creators",
+        "Growth interests explicitly include skincare and lifestyle expansion"
+      ],
+      "limitations": [
+        "Content styles listed as educational and day_in_the_life, not cinematic as preferred",
+        "Engagement percentile of 4.12 is notably low despite high view counts"
+      ],
+      "explanation": "Tyler Brooks offers exceptional audience alignment with target demographics and viewing windows. His planned skincare coverage expansion creates credible integration opportunities. Adapting his educational approach to showcase serum benefits through before-and-after texture demonstrations could satisfy both his style and the campaign's visual luxury requirements."
+    },
+    {
+      "creator_id": "CR024",
+      "strengths": [
+        "Primary skincare niche ensures highest content relevance and audience expectations",
+        "Cinematic style with entertainment elements matches the creative brief precisely",
+        "Skincare interest score of 0.8688 indicates highly targeted audience"
+      ],
+      "limitations": [
+        "Negative follower growth of -8.45 percent suggests potential audience retention challenges",
+        "Average views per post of 1728 limits campaign reach significantly"
+      ],
+      "explanation": "Ethan Adams represents the strongest creative fit with dedicated skincare focus and cinematic production values. His visually driven approach naturally accommodates luxury product presentation. However, the small scale and declining growth trajectory present execution risks for a product launch objective requiring broad awareness."
+    },
+    {
+      "creator_id": "CR046",
+      "strengths": [
+        "Highest skincare interest score of 0.9289 indicates deeply engaged skincare audience",
+        "Educational approach could effectively communicate product science and benefits",
+        "Stable follower growth of 9.57 percent shows healthy channel trajectory"
+      ],
+      "limitations": [
+        "Educational content style does not match the preferred cinematic approach",
+        "Not open to new categories limits flexibility for lifestyle integration"
+      ],
+      "explanation": "Angelica Tucker's specialized skincare expertise provides strong credibility for product claims. Her informative breakdown style could highlight the serum's botanical extracts and clinical formulation effectively. Adapting her educational format to include cinematic product shots while maintaining informational depth could bridge the style gap without compromising authenticity."
+    }
+  ]
+}
