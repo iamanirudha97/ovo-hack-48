@@ -13,6 +13,8 @@ from ovo_hack_48.negotiation.models import (
     Conversation,
 )
 
+from ovo_hack_48.config import get_settings
+
 
 logger = logging.getLogger(__name__)
 
@@ -121,6 +123,7 @@ def interpret_brand_message(
         response = generate_response(
             instructions=instructions,
             message=serialized,
+            model=get_settings().brand_interpretation_model,
         )
 
         try:

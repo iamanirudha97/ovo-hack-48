@@ -37,7 +37,28 @@ def resolve_brand_offer(
         if len(conversation.messages) < 2:
             return None
 
-        previous = conversation.messages[-2]
+        # Skip brand deferrals while preserving the
+        # outstanding creator proposal.
+
+        index = len(conversation.messages) - 2
+
+        while index >= 0:
+
+            candidate = conversation.messages[index]
+
+            if (
+                candidate.role == "brand"
+                and candidate.brand_intent == BrandIntent.DEFER
+            ):
+                index -= 1
+                continue
+
+            break
+
+        if index < 0:
+            return None
+
+        previous = conversation.messages[index]
 
         if (
             previous.role != "creator"

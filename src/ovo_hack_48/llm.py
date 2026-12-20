@@ -1,6 +1,6 @@
 import logging
-import time
 import re
+import time
 
 from adaption import (
     Adaption,
@@ -40,14 +40,29 @@ def normalize_llm_response(text: str) -> str:
     return text
 
 
-def generate_response(instructions: str, message: str, *, max_output_tokens: int | None = None) -> str:
-    """Generate a text response using the configured LLM."""
+def generate_response(
+    instructions: str,
+    message: str,
+    *,
+    model: str | None = None,
+    max_output_tokens: int | None = None,
+) -> str:
+    """Generate a response using the selected or default model."""
+
+    selected_model = (
+        settings.adaption_model
+        if model is None
+        else model.strip()
+    )
+
+    if not selected_model.strip():
+        raise ValueError("Model name cannot be empty")
 
     start_time = time.perf_counter()
 
     logger.info(
         "Starting LLM inference | model=%s",
-        settings.adaption_model,
+        selected_model,
     )
 
     try:
@@ -63,7 +78,7 @@ def generate_response(instructions: str, message: str, *, max_output_tokens: int
             options["max_output_tokens"] = max_output_tokens
 
         response = client.responses.create(
-            model=settings.adaption_model,
+            model=selected_model,
             instructions=instructions,
             input=message,
             **options,
@@ -96,6 +111,7 @@ def generate_response(instructions: str, message: str, *, max_output_tokens: int
         elapsed_time = time.perf_counter() - start_time
 
         logger.info(
-            "LLM request completed | duration=%.2fs",
+            "LLM request completed | model=%s | duration=%.2fs",
+            selected_model,
             elapsed_time,
         )

@@ -24,6 +24,8 @@ from ovo_hack_48.negotiation.models import (
     NegotiationAction,
 )
 
+from ovo_hack_48.config import get_settings
+
 from ovo_hack_48.negotiation.brand_interpreter import (
     interpret_brand_message,
 )
@@ -138,6 +140,68 @@ def append_message(
         currency=conversation.currency,
     )
 
+
+def extract_monetary_candidates(
+    message: str,
+) -> list[Decimal]:
+    """Extract numeric candidates after excluding calendar dates."""
+
+    month_pattern = (
+        r"(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|"
+        r"Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|"
+        r"Aug(?:ust)?|Sep(?:t(?:ember)?)?|"
+        r"Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)"
+    )
+
+    day_pattern = (
+        r"(?:0?[1-9]|[12]\d|3[01])(?:st|nd|rd|th)?"
+    )
+
+    date_patterns = [
+        r"\b\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\d|3[01])\b",
+        (
+            rf"\b{month_pattern}\.?\s+{day_pattern}"
+            r"(?:,?\s+\d{4})?\b"
+        ),
+        (
+            rf"\b{day_pattern}\s+{month_pattern}\.?"
+            r"(?:,?\s+\d{4})?\b"
+        ),
+    ]
+
+    def remove_date(match: re.Match) -> str:
+        before = match.string[:match.start()]
+        after = match.string[match.end():]
+
+        if re.search(r"(?:\$|USD)\s*$", before, re.IGNORECASE):
+            return match.group()
+
+        if re.match(r"\s*USD\b", after, re.IGNORECASE):
+            return match.group()
+
+        return " "
+
+    cleaned = message
+
+    for pattern in date_patterns:
+        cleaned = re.sub(
+            pattern,
+            remove_date,
+            cleaned,
+            flags=re.IGNORECASE,
+        )
+
+    numbers = re.findall(
+        r"(?<![\w.])\d+(?:,\d{3})*(?:\.\d+)?(?!\w)",
+        cleaned,
+    )
+
+    return [
+        Decimal(number.replace(",", ""))
+        for number in numbers
+    ]
+
+
 def validate_acceptance_amounts(
     message: str,
     agreed_rate: Decimal,
@@ -145,15 +209,8 @@ def validate_acceptance_amounts(
 ) -> None:
     """Validate acceptance amounts and explicit discounts."""
 
-    numbers = re.findall(
-        r"(?<![\w.])\d+(?:,\d{3})*(?:\.\d+)?(?!\w)",
-        message,
-    )
-
-    amounts = {
-        Decimal(number.replace(",", ""))
-        for number in numbers
-    }
+    numbers = extract_monetary_candidates(message)
+    amounts = set(numbers)
 
     if not amounts or amounts == {agreed_rate}:
         return
@@ -186,6 +243,66 @@ def validate_acceptance_amounts(
     raise ValueError(
         "Acceptance message contains conflicting amounts"
     )
+
+
+def validate_counteroffer_amounts(
+    message: str,
+    proposed_rate: Decimal,
+    brand_offer: Decimal | None,
+) -> None:
+    """Validate counteroffers while allowing explicit brand offer references."""
+
+    amounts = extract_monetary_candidates(message)
+
+    if set(amounts) == {proposed_rate}:
+        return
+
+    if brand_offer is not None and len(amounts) == 2:
+
+        reference_pattern = (
+            r"^\s*(?:thanks|thank you)\s+for\s+"
+            r"(?:offering|"
+            r"increasing (?:your |the )?offer to|"
+            r"raising (?:your |the )?offer to|"
+            r"bumping (?:your |the )?offer to|"
+            r"moving up to|"
+            r"(?:your |the )?offer of)"
+            r"\s+(?:USD\s*|\$\s*)"
+            r"(\d+(?:,\d{3})*(?:\.\d{1,2})?)"
+            r"(?![\w%]|[.,]\d)"
+            r"(?:\s+USD)?"
+            r"\s*[.,!—–-]"
+        )
+
+        reference = re.match(
+            reference_pattern,
+            message,
+            re.IGNORECASE,
+        )
+
+        if reference:
+
+            referenced_rate = Decimal(
+                reference.group(1).replace(",", "")
+            )
+
+            remaining_message = message[reference.end():]
+
+            remaining_amounts = extract_monetary_candidates(
+                remaining_message
+            )
+
+            if (
+                referenced_rate == brand_offer
+                and proposed_rate > brand_offer
+                and remaining_amounts == [proposed_rate]
+            ):
+                return
+
+    raise ValueError(
+        "Counteroffer message contains missing or conflicting amounts"
+    )
+
 
 
 def generate_creator_response(
@@ -297,6 +414,7 @@ def generate_creator_response(
         response = generate_response(
             instructions=instructions,
             message=serialized,
+            model=get_settings().creator_negotiation_model,
         )
 
         try:
@@ -332,23 +450,13 @@ def generate_creator_response(
 
             # Verify monetary amounts in outgoing messages.
 
-            numbers = re.findall(
-                r"(?<![\w.])\d+(?:,\d{3})*(?:\.\d+)?(?!\w)",
-                decision.message,
-            )
-
-            amounts = {
-                Decimal(number.replace(",", ""))
-                for number in numbers
-            }
-
             if decision.action == NegotiationAction.COUNTEROFFER:
 
-                if amounts != {decision.proposed_rate}:
-                    raise ValueError(
-                        "Counteroffer message contains "
-                        "missing or conflicting amounts"
-                    )
+                validate_counteroffer_amounts(
+                    message=decision.message,
+                    proposed_rate=decision.proposed_rate,
+                    brand_offer=latest.proposed_rate,
+                )
 
             if decision.action == NegotiationAction.ACCEPT:
 
@@ -377,6 +485,11 @@ def generate_creator_response(
                     "Potential confidential information disclosure"
                 )
 
+            amounts = set(
+                extract_monetary_candidates(
+                    decision.message
+                )
+            )
             if (
                 card.minimum_rate in amounts
                 and card.minimum_rate != decision.proposed_rate
