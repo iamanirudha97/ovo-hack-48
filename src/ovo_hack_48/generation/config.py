@@ -391,17 +391,17 @@ VIEW_NOISE_STD = 0.25
 # Maximum sponsorship budget per creator in USD.
 # Synthetic assumptions for testing different budget scenarios.
 
-CAMPAIGN_BUDGET_RANGES = {
-    "small": (250, 1000),
-    "medium": (1000, 5000),
-    "large": (5000, 15000),
-    "enterprise": (15000, 30000),
+CAMPAIGN_BUDGET_PERCENTILES = {
+    "small": (10, 25),
+    "medium": (25, 50),
+    "large": (50, 75),
+    "enterprise": (75, 95),
 }
 
 CAMPAIGN_BUDGET_WEIGHTS = {
-    "small": 0.30,
+    "small": 0.35,
     "medium": 0.40,
-    "large": 0.25,
+    "large": 0.20,
     "enterprise": 0.05,
 }
 

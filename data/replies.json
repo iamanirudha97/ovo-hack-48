@@ -2,7 +2,7 @@
   {
     "reply_id": "REP001",
     "campaign_id": "CMP001",
-    "message": "This looks perfect. I'm happy to move forward with the $2,750. Please send over the next steps when you can.",
+    "message": "This sounds great. I'm available for those dates. Let me know what the next steps are.",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -10,7 +10,7 @@
   {
     "reply_id": "REP002",
     "campaign_id": "CMP001",
-    "message": "Thank you for reaching out regarding the Holiday Reset campaign. Unfortunately, I'm currently partnered with another brand in the wellness space that conflicts with this initiative, so I'll have to pass this time. Best of luck with the launch.",
+    "message": "Thank you for considering me for this campaign. Unfortunately, I am currently committed to a partnership with a similar brand in this space, so I won't be able to move forward at this time.",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -18,15 +18,15 @@
   {
     "reply_id": "REP003",
     "campaign_id": "CMP001",
-    "message": "The campaign concept really resonates with me. I'd love to make this work—would you be open to a rate of $3,100 USD for this deliverable?",
+    "message": "I really like the concept behind ZenFlow. Would you be open to discussing a rate of $275 USD for this deliverable?",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "3100",
+    "expected_proposed_rate": "275",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP004",
     "campaign_id": "CMP001",
-    "message": "Hey! This looks like a fun campaign. Before we move forward, could you let me know how the content approval process usually works on your end? Just want to make sure our workflows align.",
+    "message": "Hey! This looks cool. Just curious though, how does the content approval process usually work on your end?",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -34,7 +34,7 @@
   {
     "reply_id": "REP005",
     "campaign_id": "CMP002",
-    "message": "Hey! Thanks for reaching out. I'd love to work together on this. The $12,000 works for me, so count me in!",
+    "message": "Hey! Thanks for reaching out. I'm definitely down for this collab. Count me in.",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -42,7 +42,7 @@
   {
     "reply_id": "REP006",
     "campaign_id": "CMP002",
-    "message": "Thank you so much for considering me for this initiative. While I admire the brand, the compensation offered doesn't quite align with my current rates for this level of deliverable, so I'll have to decline. I appreciate the opportunity though.",
+    "message": "Thank you so much for thinking of me. While I love the product, the compensation doesn't quite align with my current rates, so I'll have to pass this time.",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -50,15 +50,15 @@
   {
     "reply_id": "REP007",
     "campaign_id": "CMP002",
-    "message": "I'm interested in collaborating, but my fee for this scope is $16,700 USD. Let me know if that works.",
+    "message": "I'm interested in working together, but I would need $975 USD to make this work. Let me know if that's possible.",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "16700",
+    "expected_proposed_rate": "975",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP008",
     "campaign_id": "CMP002",
-    "message": "Thank you for sharing these details. The campaign sounds wonderful, though I was wondering if there is any flexibility regarding the budget? I'd love to explore this further if possible.",
+    "message": "Thank you for sharing these details. I was wondering if there is any flexibility within the budget for this campaign?",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -66,7 +66,7 @@
   {
     "reply_id": "REP009",
     "campaign_id": "CMP003",
-    "message": "Hey! Thanks for reaching out. I'm down for the Lumina launch—the $1,650 rate works for me. Send over the next steps when you can!",
+    "message": "Hey team, this looks great! I'm happy to move forward with the $275 fee. Just send over the next steps.",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -74,7 +74,7 @@
   {
     "reply_id": "REP010",
     "campaign_id": "CMP003",
-    "message": "Wow, thank you so much for thinking of me! Lumina looks amazing, but I'm actually locked into a partnership with another skincare brand right now. I'd love to connect down the line though!",
+    "message": "This looks amazing! I'm actually partnered with another dermatology brand right now though, so I'll have to pass. Best of luck!",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -82,15 +82,15 @@
   {
     "reply_id": "REP011",
     "campaign_id": "CMP003",
-    "message": "Thanks for the offer. I'd be interested at $1,850 USD for this project. Does that work for your budget?",
+    "message": "Thanks for the offer. Could you do $325 for this deliverable?",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "1850",
+    "expected_proposed_rate": "325",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP012",
     "campaign_id": "CMP003",
-    "message": "Hey, this looks great! Quick question though—what's your payment schedule like? Just trying to plan things out on my end.",
+    "message": "Hey! Interested in this. When is payout usually processed?",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -98,7 +98,7 @@
   {
     "reply_id": "REP013",
     "campaign_id": "CMP004",
-    "message": "Hey there, thanks for reaching out about the Lumina campaign. The details look solid on my end, especially regarding the compensation. I'm ready to move forward whenever you are. Just let me know the next steps.",
+    "message": "The timing works on my end. $475 is fine for the integration, so feel free to send the agreement.",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -106,7 +106,7 @@
   {
     "reply_id": "REP014",
     "campaign_id": "CMP004",
-    "message": "Hi team! I absolutely love the Hydrating Day Cream and think my audience would too. Unfortunately, I'm unable to move forward at the current budget level. I really appreciate you thinking of me though and hope we can cross paths on a future project that aligns better!",
+    "message": "I'd love to work together! The rate is a bit below my standard for this type of content though, so I can't commit. Thanks for thinking of me!",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -114,15 +114,15 @@
   {
     "reply_id": "REP015",
     "campaign_id": "CMP004",
-    "message": "Thanks for sending this over. The campaign looks great, though I usually work at a slightly different rate for this type of deliverable. Would you be open to adjusting the fee to $725? If that works, I'd be happy to lock in the dates.",
+    "message": "I think we could make something great here. Would it be possible to adjust the fee to $575?",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "725",
+    "expected_proposed_rate": "575",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP016",
     "campaign_id": "CMP004",
-    "message": "Hello, thank you for the invitation to collaborate with Lumina Dermatology. Before confirming my participation, could you please clarify the level of creative freedom allowed? I want to ensure the review style aligns with both your brand guidelines and my authentic voice.",
+    "message": "Thank you for reaching out. I would like to inquire about the guidelines regarding creative freedom for the tutorial content.",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -130,7 +130,7 @@
   {
     "reply_id": "REP017",
     "campaign_id": "CMP005",
-    "message": "Hi there! I'd love to work with Gilded Estate on this. The $900 offer is fine with me. What do you need from me to kick things off?",
+    "message": "Hey team, thanks for reaching out! Really dig the Gilded Estate vibe. I'm totally in for the Heritage Velvet Armchair story. Just let me know what you need from me to get started.",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -138,7 +138,7 @@
   {
     "reply_id": "REP018",
     "campaign_id": "CMP005",
-    "message": "Thanks for the offer. I'm currently working with a competitor in the home decor niche, so I can't participate. Best of luck.",
+    "message": "Thanks for the offer. I'm currently partnered with a competing interior brand, so I'll have to pass on this one. Best of luck with the campaign.",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -146,7 +146,7 @@
   {
     "reply_id": "REP019",
     "campaign_id": "CMP005",
-    "message": "Thank you for this opportunity. I would be happy to collaborate, provided we could extend the campaign end date to mid-February. Please let me know if that is possible.",
+    "message": "Thank you so much for thinking of me for this campaign. I would love to collaborate, but I need to request an extension on the campaign end date. Would it be possible to push the deadline to mid-February? If that works, I'd be happy to proceed.",
     "expected_intent": "counteroffer",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -154,7 +154,7 @@
   {
     "reply_id": "REP020",
     "campaign_id": "CMP005",
-    "message": "This sounds so cool! I'm definitely interested. Could you let me know if there are any exclusivity requirements I should be aware of?",
+    "message": "This sounds amazing! I'm really excited about the cinematic style you're going for. Before we move forward, could you clarify if there are any exclusivity requirements attached to this campaign? Can't wait to hear back!",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -162,7 +162,7 @@
   {
     "reply_id": "REP021",
     "campaign_id": "CMP006",
-    "message": "This sounds amazing! I'm definitely in for the Estate Illumination Initiative. The concept fits my channel perfectly. Let me know what you need from me to get started.",
+    "message": "This looks perfect! I'd love to hop on board for the Sovereign Velvet Armchair post. Count me in.",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -170,7 +170,7 @@
   {
     "reply_id": "REP022",
     "campaign_id": "CMP006",
-    "message": "Hi there, thanks for reaching out about the Gilded Estate project. It looks like a beautiful campaign, but I don't think I'm the right fit for this particular budget range. I'll keep an eye out for future opportunities though.",
+    "message": "Thank you for reaching out. While I admire the brand, I don't think this opportunity is quite the right fit for my current rates. I'll have to sit this one out, but I appreciate you thinking of me.",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -178,7 +178,7 @@
   {
     "reply_id": "REP023",
     "campaign_id": "CMP006",
-    "message": "Hey! Love the concept here. The only thing is those dates are a bit tight for me. Could we push the posting window to start Feb 1st instead? If that works on your end, I'm down to collab.",
+    "message": "Hey, thanks for sending this over. The concept sounds cool, but I need to shift the publishing window. I can't make the Jan 11-21 dates work. If we can move that to late January, I'm down.",
     "expected_intent": "counteroffer",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -186,7 +186,7 @@
   {
     "reply_id": "REP024",
     "campaign_id": "CMP006",
-    "message": "Thank you so much for considering me for this initiative. I had a quick question regarding the workflow—how does the content approval process usually work? I'd just like to know how many rounds of revisions are included before posting.",
+    "message": "Thank you for this opportunity. I am interested in learning more about the workflow. Could you please share how the content approval process works for this campaign? I want to ensure I can meet your expectations.",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -194,7 +194,7 @@
   {
     "reply_id": "REP025",
     "campaign_id": "CMP007",
-    "message": "Thank you for reaching out regarding the Vestige Capital campaign. I am pleased to accept the offer of $950 USD for the TikTok video. Please send over the contract details so we can proceed within the specified dates.",
+    "message": "Hello, thank you for reaching out regarding the Portfolio Pro Subscription campaign. I am interested in moving forward and the compensation of $125 USD is acceptable. Please send over the next steps so we can finalize the details.",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -202,7 +202,7 @@
   {
     "reply_id": "REP026",
     "campaign_id": "CMP007",
-    "message": "Hey, thanks for hitting me up! I actually just signed an exclusivity deal with a competing finance app, so I can't take this on. Really appreciate you thinking of me though!",
+    "message": "Hey, thanks for hitting me up! I'm actually partnered with a competitor in the finance space right now, so I'll have to pass on this one. Best of luck with the campaign!",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -210,15 +210,15 @@
   {
     "reply_id": "REP027",
     "campaign_id": "CMP007",
-    "message": "Hi! Thanks for the offer. I'm definitely interested in creating something cinematic for you, but I'd need $1275 to make this work. Let me know if that fits your budget.",
+    "message": "Hey, thanks for thinking of me for this. I'd love to collaborate, but I'd need $175 USD for this deliverable. Let me know if that works for your budget!",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "1275",
+    "expected_proposed_rate": "175",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP028",
     "campaign_id": "CMP007",
-    "message": "Thanks for sending this over. I'm reviewing the details and was hoping you could clarify something regarding exclusivity? Just want to be sure where I stand before confirming anything.",
+    "message": "Hi there, thanks for sending this over. I was wondering if there might be any exclusivity requirements tied to this campaign? Just trying to get a better sense of the scope before we dive in.",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -226,7 +226,7 @@
   {
     "reply_id": "REP029",
     "campaign_id": "CMP008",
-    "message": "This sounds amazing! I'm totally down for the Wealth Growth Tracker collab. The rate works perfectly for me. When do you want to hop on a call to brainstorm?",
+    "message": "Hey! Hope you're having a great week too. This sounds awesome—I'd love to collaborate on the Wealth Strategy Session. The $300 budget works perfectly for me. Let me know what you need to get started!",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -234,7 +234,7 @@
   {
     "reply_id": "REP030",
     "campaign_id": "CMP008",
-    "message": "Thank you so much for considering me for this project. Unfortunately, the proposed compensation is a bit lower than what I require for YouTube Shorts at the moment, so I will have to decline. Best of luck with the launch.",
+    "message": "Thank you so much for the invitation. Unfortunately, the proposed budget doesn't quite align with my current rates for YouTube integrations, so I won't be able to proceed. I appreciate you considering me though.",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -242,15 +242,15 @@
   {
     "reply_id": "REP031",
     "campaign_id": "CMP008",
-    "message": "Hey there, thanks for the invite. I'd love to help with the launch, but I'm looking at $7900 for this deliverable. Let me know if we can make that work!",
+    "message": "Hey, thanks for reaching out! I'm definitely interested in the Wealth Strategy Session, but my rate for this kind of integration is $350 USD. Let me know if you can make that work.",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "7900",
+    "expected_proposed_rate": "350",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP032",
     "campaign_id": "CMP008",
-    "message": "Hey! This looks like a fun project. Quick question before we dive in though—how are you handling usage rights for the Short? Just wanna know if you're planning on whitelisting or running ads. Thanks!",
+    "message": "Hey! This looks cool. Just had a quick question about usage rights—would you need full ownership or just licensing for the campaign period? Thanks!",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -258,7 +258,7 @@
   {
     "reply_id": "REP033",
     "campaign_id": "CMP009",
-    "message": "Hey! Thanks for sending this over. The campaign sounds right up my alley. I'm happy to move forward with the $10,900 rate. Just let me know what the next steps are!",
+    "message": "Hey! Thanks for reaching out. I'd love to work with GlowDaily on this. The $275 works for me. Let me know what the next steps are!",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -266,7 +266,7 @@
   {
     "reply_id": "REP034",
     "campaign_id": "CMP009",
-    "message": "Thank you for considering me for this opportunity. Unfortunately, I won't be able to participate at this time.",
+    "message": "Thanks for thinking of me, but I'm going to pass on this one.",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -274,15 +274,15 @@
   {
     "reply_id": "REP035",
     "campaign_id": "CMP009",
-    "message": "Thanks for the offer. I'm interested, but my rate for this deliverable is $14,600 USD. Let me know if that works for you.",
+    "message": "I'm interested in collaborating, but my rate for this type of content is $375 USD.",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "14600",
+    "expected_proposed_rate": "375",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP036",
     "campaign_id": "CMP009",
-    "message": "This looks interesting. Could you clarify if there are any exclusivity clauses attached to this campaign?",
+    "message": "This sounds interesting. Could you clarify if there are any exclusivity requirements attached to this campaign?",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -290,7 +290,7 @@
   {
     "reply_id": "REP037",
     "campaign_id": "CMP010",
-    "message": "Thank you for sharing these details. I am pleased to confirm my availability for the campaign within the specified dates and accept the proposed compensation. Please send over the agreement when ready.",
+    "message": "Thank you for the invitation. I would be delighted to move forward with this opportunity under the terms provided.",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -298,7 +298,7 @@
   {
     "reply_id": "REP038",
     "campaign_id": "CMP010",
-    "message": "Hey! Thanks for thinking of me. I'm actually fully booked during that window, so I'll have to pass this time. Hope it goes well!",
+    "message": "Hey, thanks for reaching out! Unfortunately, I'm fully booked during that campaign window so I'll have to sit this one out.",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -306,15 +306,15 @@
   {
     "reply_id": "REP039",
     "campaign_id": "CMP010",
-    "message": "Thank you for the opportunity. I'd love to collaborate, but would it be possible to adjust the compensation to $5,550 USD? Please let me know if this is feasible.",
+    "message": "I really appreciate the offer and love the brand. However, would you be open to adjusting the compensation to $375 USD?",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "5550",
+    "expected_proposed_rate": "375",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP040",
     "campaign_id": "CMP010",
-    "message": "Hey! This sounds cool. Quick question though—are there any exclusivity rules I need to know about before we proceed?",
+    "message": "Hey! This looks cool. Quick question though—are there any exclusivity clauses I should know about before we proceed?",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -322,7 +322,7 @@
   {
     "reply_id": "REP041",
     "campaign_id": "CMP011",
-    "message": "Hi team, thank you for the invitation. I am interested in collaborating on the Aureate Core Hub campaign and the $700 compensation works for me. Please let me know the next steps.",
+    "message": "Thank you for reaching out regarding the Smart Hub. I am happy to accept this offer and move forward with the Instagram Reel. Please let me know the next steps.",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -330,7 +330,7 @@
   {
     "reply_id": "REP042",
     "campaign_id": "CMP011",
-    "message": "Thank you for thinking of me for this opportunity. Unfortunately, I won't be able to accept the offer at this compensation level. I wish you the best with the campaign.",
+    "message": "Hello, thank you for considering me for this campaign. Unfortunately, I won't be able to participate at the proposed compensation level. I appreciate the offer and wish you the best with the launch.",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -338,7 +338,7 @@
   {
     "reply_id": "REP043",
     "campaign_id": "CMP011",
-    "message": "I'm interested in this collaboration, provided I retain full creative control over the video content. If that condition is acceptable, I'd be happy to move forward.",
+    "message": "Thanks for the offer. I'm interested provided I have full creative control over the final edit. Let me know if that works.",
     "expected_intent": "counteroffer",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -346,7 +346,7 @@
   {
     "reply_id": "REP044",
     "campaign_id": "CMP011",
-    "message": "Hello, thank you for reaching out. Could you please provide details on how the product will be shipped? I need to confirm logistics before proceeding.",
+    "message": "Thank you for the invitation. Could you please provide details regarding the shipping method for the product sample? I want to ensure timely delivery for the campaign window.",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -354,7 +354,7 @@
   {
     "reply_id": "REP045",
     "campaign_id": "CMP012",
-    "message": "Hey! This sounds super cool. I'm definitely down for the Lumina Strips tutorial. The $450 works for me, so just let me know what's next!",
+    "message": "Hey! This looks great. I'm down for this collab. Just let me know what you need from me to get started.",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -362,7 +362,7 @@
   {
     "reply_id": "REP046",
     "campaign_id": "CMP012",
-    "message": "Thanks so much for the offer! I actually have an existing partnership with a competitor in the lighting niche, so I'll have to pass this time. Best of luck!",
+    "message": "Hi there, thanks for reaching out. I actually have an existing partnership with a competitor in this space right now, so I can't take this on. Best of luck with the campaign!",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -370,15 +370,15 @@
   {
     "reply_id": "REP047",
     "campaign_id": "CMP012",
-    "message": "I really like the idea for the TikTok tutorial. My standard rate for this kind of deliverable is $575 USD though. Is there any flexibility to meet that number?",
+    "message": "Thanks for sending this over! I'm really interested in the Climate Control Panel, but my rate for this kind of storytelling video is usually $600 USD. Let me know if that might work for you.",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "575",
+    "expected_proposed_rate": "600",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP048",
     "campaign_id": "CMP012",
-    "message": "Hey, thanks for hitting me up! Just wondering about the payment schedule—do you guys pay upfront or after the video goes live?",
+    "message": "Hey, thanks for the offer! Quick question though - how does payment usually work on your end? Just wondering about the timeline.",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -386,7 +386,7 @@
   {
     "reply_id": "REP049",
     "campaign_id": "CMP013",
-    "message": "This sounds awesome, definitely something my audience would love. I'm happy to move forward with the Premium Dashboard launch. Just let me know what you need from me to get the ball rolling!",
+    "message": "This looks like a great fit for my channel, so I'd be glad to make it work. Just send over the next steps when you're ready.",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -394,7 +394,7 @@
   {
     "reply_id": "REP050",
     "campaign_id": "CMP013",
-    "message": "Thank you for reaching out regarding the VaultFlow campaign. While I appreciate the opportunity, I don't think this is the right fit for my channel at this time. I wish you the best with the launch.",
+    "message": "Thank you for considering me for the VaultFlow campaign. Unfortunately, I won't be able to participate in this specific project given my current content schedule. I appreciate the opportunity and wish you the best with the launch.",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -402,15 +402,15 @@
   {
     "reply_id": "REP051",
     "campaign_id": "CMP013",
-    "message": "Hey, this looks super cool and I'd love to help launch the Premium Dashboard. That said, my rate for this kind of integration is usually around $16,300 USD. Let me know if that works for you and we can make it happen!",
+    "message": "Hey! Thanks for sending this over. I'm definitely interested in covering VaultFlow, but for a dedicated comparison video like this, my rate is usually around $1025 USD. If that works for you, let's make it happen.",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "16300",
+    "expected_proposed_rate": "1025",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP052",
     "campaign_id": "CMP013",
-    "message": "Thanks for sending this over! The Premium Dashboard launch sounds interesting. Before we move forward, I was wondering how much flexibility there is on the creative side? I like to keep my content authentic to my usual style.",
+    "message": "Thanks for the info. Before we dive in, I was wondering how much creative control I'd have over the script and comparison points? Just want to make sure it feels authentic to my channel.",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -418,7 +418,7 @@
   {
     "reply_id": "REP053",
     "campaign_id": "CMP014",
-    "message": "Yes! I'd love to partner on this. The travel fund concept is perfect for my channel. Send over the details!",
+    "message": "This sounds perfect! Count me in.",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -426,7 +426,7 @@
   {
     "reply_id": "REP054",
     "campaign_id": "CMP014",
-    "message": "Thank you for considering me for the VaultFlow Travel Fund campaign. Unfortunately, I won't be able to participate at this time. Best of luck with the initiative.",
+    "message": "Thank you for reaching out with this opportunity. At this time, I am unable to commit to this campaign. Best of luck with the initiative.",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -434,15 +434,15 @@
   {
     "reply_id": "REP055",
     "campaign_id": "CMP014",
-    "message": "I'm interested in the travel tutorial concept, though I was wondering if there might be some flexibility in the budget? I'd be comfortable moving forward at $625 USD. Let me know if that's possible.",
+    "message": "Thanks for thinking of me for this. I'm interested in the concept, though I was wondering if there's any flexibility to bring the fee up to $250 USD?",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "625",
+    "expected_proposed_rate": "250",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP056",
     "campaign_id": "CMP014",
-    "message": "This sounds like such a fun campaign! I'm definitely interested. Quick question though—how many rounds of revisions are included in the agreement? Just want to make sure we're aligned on the workflow!",
+    "message": "This looks awesome! I'd love to know more about the revision process though—how many rounds of edits are included in the campaign scope?",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -450,7 +450,7 @@
   {
     "reply_id": "REP057",
     "campaign_id": "CMP015",
-    "message": "This sounds amazing! I'd love to partner with Nexus Pay on this. The terms work perfectly for me. What are the next steps to get this rolling?",
+    "message": "Hey there! This sounds awesome and I'd love to partner up on this. The rate works perfectly for me. Just let me know what the next steps are!",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -458,7 +458,7 @@
   {
     "reply_id": "REP058",
     "campaign_id": "CMP015",
-    "message": "I really appreciate you reaching out and I'm a huge fan of what Nexus Pay is doing! However, the proposed rate doesn't quite align with my current pricing structure for this type of deliverable. Thanks so much for thinking of me though!",
+    "message": "Thanks so much for reaching out! I really admire Nexus Pay, but I'm going to have to pass on this specific offer as the compensation doesn't quite meet my current standards. Hope we can work together in the future!",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -466,15 +466,15 @@
   {
     "reply_id": "REP059",
     "campaign_id": "CMP015",
-    "message": "Thank you for the opportunity. While I am interested in collaborating, my rate for this scope of work is $25,300 USD. Please let me know if this aligns with your budget.",
+    "message": "Thank you for considering me for this campaign. I am interested in moving forward, though my rate for a dedicated YouTube video is $900 USD. Please let me know if this is acceptable.",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "25300",
+    "expected_proposed_rate": "900",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP060",
     "campaign_id": "CMP015",
-    "message": "Hey! This looks cool. Quick question though – does the fee include usage rights for ads or is it just organic story placement? Let me know!",
+    "message": "Hey! Thanks for the offer. Quick question before we dive in—what are the usage rights looking like for this video? Thanks!",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -482,7 +482,7 @@
   {
     "reply_id": "REP061",
     "campaign_id": "CMP016",
-    "message": "Hello, thank you for reaching out. I would be happy to move forward with this collaboration at the proposed compensation of $850. Please send over the agreement when ready.",
+    "message": "Thank you for the invitation. I am pleased to accept this opportunity for the Instagram story at the proposed compensation of $50 USD. Looking forward to the next steps.",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -490,7 +490,7 @@
   {
     "reply_id": "REP062",
     "campaign_id": "CMP016",
-    "message": "Hey, thanks for hitting me up! Honestly, credit builder stuff isn't really something I cover or use myself, so I don't think it's the right fit for my channel. Best of luck though!",
+    "message": "Hey, thanks for hitting me up! I don't think this product is quite right for my audience at the moment, so I'll have to pass. Appreciate you thinking of me though!",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -498,15 +498,15 @@
   {
     "reply_id": "REP063",
     "campaign_id": "CMP016",
-    "message": "I'm definitely interested in featuring Nexus Flex, but typically I look for around $1,075 USD for a dedicated video integration. Would there be any flexibility to meet there?",
+    "message": "Thanks for sending this over. I'd be keen to collaborate, though I usually aim for around $75 USD for stories like this. Would that work?",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "1075",
+    "expected_proposed_rate": "75",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP064",
     "campaign_id": "CMP016",
-    "message": "Thanks for the offer. Could you clarify the payment schedule? Is it net 30 or upon completion?",
+    "message": "Thanks for the details. Could you clarify the payment timeline for this campaign?",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -514,7 +514,7 @@
   {
     "reply_id": "REP065",
     "campaign_id": "CMP017",
-    "message": "Hi there, thanks for reaching out. The $800 fee works for me. Let me know what the next steps are.",
+    "message": "Thanks for reaching out! The $400 works for me and I'm happy to collaborate on the reel. Let me know the next steps.",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -522,7 +522,7 @@
   {
     "reply_id": "REP066",
     "campaign_id": "CMP017",
-    "message": "Hey! Appreciate you thinking of me. Honestly, rare ingredients aren't really my vibe so I'm going to pass on this one. Best of luck with the campaign!",
+    "message": "Hey! Thanks so much for thinking of me for the Luxury Ingredient Box. Honestly, it's not really aligned with what I usually cook or share, so I'm going to pass this time. Appreciate you reaching out though!",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -530,15 +530,15 @@
   {
     "reply_id": "REP067",
     "campaign_id": "CMP017",
-    "message": "Thank you so much for considering me for this campaign. I'd love to collaborate, but my rate for this deliverable is $975 USD. Let me know if that works for you.",
+    "message": "Hello, thank you for sending this over. I'm definitely interested in collaborating on the reel, but my rate for this type of content is $500 USD. Please let me know if that fits within your budget.",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "975",
+    "expected_proposed_rate": "500",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP068",
     "campaign_id": "CMP017",
-    "message": "Hello, thank you for sending this over. Before we proceed, could you clarify how many rounds of revisions are included in this agreement?",
+    "message": "Hi there, thanks for considering me for this campaign. I had a quick question regarding the creative process—how many rounds of revisions are included in the agreement? Looking forward to hearing from you.",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -546,7 +546,7 @@
   {
     "reply_id": "REP069",
     "campaign_id": "CMP018",
-    "message": "This sounds like a great fit for my channel. I'm available during those dates. Just send over the contract whenever you're ready.",
+    "message": "This sounds like a fun concept for the Spice Collection! I'm available during those dates in January. Just send over the details on how you'd like to proceed.",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -554,7 +554,7 @@
   {
     "reply_id": "REP070",
     "campaign_id": "CMP018",
-    "message": "Wow, this campaign looks amazing! I'd normally jump at this, but I'm actually fully booked during those dates. Hope we can work together another time!",
+    "message": "Wow, the Artisanal Spice Collection looks amazing! I'd love to create a cooking hack video, but I'm actually fully booked during those dates in January. So sad to miss out, but hope you find a great creator for this!",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -562,15 +562,15 @@
   {
     "reply_id": "REP071",
     "campaign_id": "CMP018",
-    "message": "I am so excited about this concept! To make this work, I'd need to adjust the fee to $6050 USD. Let me know if we can make that happen!",
+    "message": "This campaign looks so fun! I'm definitely down to showcase the spices with a hack video. For this scope, my fee would be $500 USD. Let me know if we can make that work!",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "6050",
+    "expected_proposed_rate": "500",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP072",
     "campaign_id": "CMP018",
-    "message": "Thanks for reaching out. Is there any flexibility on the budget for this project?",
+    "message": "Thanks for the offer! Quick question—is there any flexibility on the sponsorship compensation budget?",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -578,7 +578,7 @@
   {
     "reply_id": "REP073",
     "campaign_id": "CMP019",
-    "message": "Hey! Thanks for reaching out. We're down for this and the $11,900 rate works perfectly. Just let us know what you need from us to get started.",
+    "message": "Sounds good. I'm available for those dates and the $125 works for me. What are the next steps?",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -586,7 +586,7 @@
   {
     "reply_id": "REP074",
     "campaign_id": "CMP019",
-    "message": "Hey! Appreciate you thinking of us. We're actually locked into a partnership with another controller brand at the moment, so we'll have to pass on this one. Good luck with the launch though!",
+    "message": "Hey, thanks for reaching out! I'm actually partnered with another controller brand at the moment, so I'll have to pass on this one. Appreciate you thinking of me though.",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -594,15 +594,15 @@
   {
     "reply_id": "REP075",
     "campaign_id": "CMP019",
-    "message": "Hey team! Thanks for the offer, the Elite Controller looks awesome. We'd love to collaborate, but for a TikTok integration like this, our rate is usually around $15,900 USD. Let me know if that works for you and we can move forward!",
+    "message": "Hey, thanks for sending this over! I'd love to collaborate, but my rate for an Instagram story is usually $175 USD. Let me know if you can make that work.",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "15900",
+    "expected_proposed_rate": "175",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP076",
     "campaign_id": "CMP019",
-    "message": "Hey! This sounds like a fun campaign. Quick question before we commit though—how many rounds of revisions are included in the deal? Just want to make sure we're aligned on that.",
+    "message": "Hey! This looks cool. Quick question before I commit though—how many rounds of revisions are you guys looking for on the story?",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -610,7 +610,7 @@
   {
     "reply_id": "REP077",
     "campaign_id": "CMP020",
-    "message": "Hey there! Thanks for reaching out. We'd be happy to feature the Immersive Headset in a YouTube short. The timeline and compensation sound good to us. What are the next steps to get this booked?",
+    "message": "Hey, thanks for reaching out! I'm definitely interested in this one. Just let me know what the next steps are to get things rolling.",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -618,7 +618,7 @@
   {
     "reply_id": "REP078",
     "campaign_id": "CMP020",
-    "message": "Thank you for contacting us regarding this opportunity. Unfortunately, we are currently engaged in an exclusive partnership with another headset manufacturer, so we are unable to proceed with this campaign. We appreciate your understanding.",
+    "message": "Thank you for considering me for this campaign. Unfortunately, I currently have an active partnership with a competing audio brand, so I won't be able to proceed at this time.",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -626,15 +626,15 @@
   {
     "reply_id": "REP079",
     "campaign_id": "CMP020",
-    "message": "Thank you for the invitation to collaborate. We are interested in featuring the Immersive Headset, however, our standard rate for this deliverable is $2,300 USD. Please let us know if this adjustment is feasible within your budget.",
+    "message": "Thank you for sharing this opportunity. I am interested in collaborating, however my fee for a TikTok video of this nature is $325 USD. Please let me know if this aligns with your budget.",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "2300",
+    "expected_proposed_rate": "325",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP080",
     "campaign_id": "CMP020",
-    "message": "Thank you for reaching out with this opportunity. Could you please clarify if there are any exclusivity requirements associated with this campaign? We want to ensure we can fully comply with your guidelines.",
+    "message": "Thank you for reaching out. Could you please clarify if there are any exclusivity requirements associated with this campaign?",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -642,7 +642,7 @@
   {
     "reply_id": "REP081",
     "campaign_id": "CMP021",
-    "message": "Hey team! Love this concept. I'm totally in for the SwiftClick collab. $1,250 works perfectly. Send over the details!",
+    "message": "Hey team! This sounds awesome, I'd love to hop on board for the Winter Clash campaign. The $200 rate works perfectly for me. Just let me know what the next steps are!",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -650,7 +650,7 @@
   {
     "reply_id": "REP082",
     "campaign_id": "CMP021",
-    "message": "Hey, thanks for thinking of me! I actually just signed an exclusivity deal with another peripheral brand, so I have to pass on this one. Good luck with the launch though!",
+    "message": "Thanks for reaching out! Unfortunately, I'm currently partnered with another mouse brand for this quarter, so I can't take this on. Really appreciate the offer though!",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -658,15 +658,15 @@
   {
     "reply_id": "REP083",
     "campaign_id": "CMP021",
-    "message": "Thanks for the offer. Would you be able to move the fee to $1,450 USD? If so, I'm ready to go.",
+    "message": "Thanks for the invite. Would you be open to $250 USD for this Short? Let me know if that works.",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "1450",
+    "expected_proposed_rate": "250",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP084",
     "campaign_id": "CMP021",
-    "message": "Thank you for reaching out regarding the SwiftClick campaign. Before we proceed, could you please clarify your content approval process? I want to ensure we align on expectations.",
+    "message": "Thank you for considering me for the Winter Clash campaign. Could you please clarify your content approval process prior to publishing? I want to ensure we align on expectations.",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -674,7 +674,7 @@
   {
     "reply_id": "REP085",
     "campaign_id": "CMP022",
-    "message": "Hi there, thanks for the offer. I'm happy to move forward with the MechLite partnership at the $15,000 USD rate. Let's get started.",
+    "message": "Hi there, I'm interested in this collaboration. The $275 USD compensation works for me. Please send over the details.",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -682,7 +682,7 @@
   {
     "reply_id": "REP086",
     "campaign_id": "CMP022",
-    "message": "Hello, thank you so much for considering me for this campaign. Unfortunately, the proposed compensation doesn't quite meet my current rates for this type of deliverable, so I'll have to decline. I appreciate the opportunity.",
+    "message": "Thank you for thinking of me. Unfortunately, the proposed compensation doesn't meet my current rates for this type of deliverable, so I'll have to pass this time.",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -690,7 +690,7 @@
   {
     "reply_id": "REP087",
     "campaign_id": "CMP022",
-    "message": "This looks amazing! I'd love to collaborate on the MechLite launch. However, I need to shift the publishing window to early February due to my content calendar. If we can adjust the dates, I'm all in!",
+    "message": "This looks so fun! I'd love to collaborate, but I need to push the publishing date to early March due to my content calendar. Can we make that work?",
     "expected_intent": "counteroffer",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -698,7 +698,7 @@
   {
     "reply_id": "REP088",
     "campaign_id": "CMP022",
-    "message": "Thank you for sharing these details. Could you please specify how many rounds of revisions are included in this agreement? I want to ensure we have a clear workflow established.",
+    "message": "Hello, thank you for the opportunity. Could you please specify how many rounds of revisions are included in this agreement? I want to ensure I understand the scope fully.",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -706,7 +706,7 @@
   {
     "reply_id": "REP089",
     "campaign_id": "CMP023",
-    "message": "Thank you for sending over the details. I am happy to accept the offer as outlined. Please let me know how you would like to proceed with the contract.",
+    "message": "Hello, thank you for reaching out. I would be delighted to partner with AuraSkin for the Daily Glow campaign. The proposed terms are acceptable. Please let me know how you would like to proceed.",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -714,7 +714,7 @@
   {
     "reply_id": "REP090",
     "campaign_id": "CMP023",
-    "message": "Thank you so much for considering me for this campaign. Unfortunately, I won't be able to move forward at this time. I wish you the best with the launch.",
+    "message": "Hi there, thank you so much for considering me for this opportunity. Unfortunately, I won't be able to move forward with this campaign at this time. I wish you all the best with the launch.",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -722,15 +722,15 @@
   {
     "reply_id": "REP091",
     "campaign_id": "CMP023",
-    "message": "Hey! Thanks for reaching out. I'd love to collaborate on this, but my rate for this type of content is $1,050. Let me know if that works for you!",
+    "message": "Hey! Thanks for the offer. I'm keen on the Daily Glow campaign, but my rate for this type of content is $300 USD. Let me know if that works on your end!",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "1050",
+    "expected_proposed_rate": "300",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP092",
     "campaign_id": "CMP023",
-    "message": "Hey, thanks for the info! Quick question before we dive in—what are the usage rights looking like for this video? Just want to clarify where else it might be posted.",
+    "message": "Hey, this looks awesome! Quick question before we dive in though—what are the usage rights looking like for the video? Just wanna know where else it might be posted.",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -738,7 +738,7 @@
   {
     "reply_id": "REP093",
     "campaign_id": "CMP024",
-    "message": "This sounds awesome, count me in! The fee works great on my end. Just send over the next steps whenever you're ready.",
+    "message": "Hey! I'm definitely interested in the Balance Moisturizer review. Count me in. What are the next steps to get things rolling?",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -746,7 +746,7 @@
   {
     "reply_id": "REP094",
     "campaign_id": "CMP024",
-    "message": "Thank you for thinking of me for this opportunity. However, I currently have an exclusive partnership with a competitor in this category, so I must decline. Best of luck with the campaign.",
+    "message": "Thank you for sending this over. I appreciate the opportunity, but I am currently working with a competing brand in the skincare niche so I must decline. Best of luck with the Year-End Reset.",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -754,15 +754,15 @@
   {
     "reply_id": "REP095",
     "campaign_id": "CMP024",
-    "message": "Thanks for reaching out! I'd love to help showcase the cream, but I'd need $1,700 for this project. Let me know if we can make that work.",
+    "message": "Thanks for reaching out! I'd love to collaborate on this, but I'd need $275 USD for the video. Let me know if you can make that work.",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "1700",
+    "expected_proposed_rate": "275",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP096",
     "campaign_id": "CMP024",
-    "message": "Hey! Definitely interested in this. Just wondering how you guys handle product shipping? Do you send it directly or is there a specific process?",
+    "message": "Hey! This sounds good. Just curious about how product shipping works? Do you guys send it out before the campaign kicks off?",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -770,7 +770,7 @@
   {
     "reply_id": "REP097",
     "campaign_id": "CMP025",
-    "message": "This sounds absolutely amazing! I'm so down to partner with Ethereal Vantage on the Radiance Elixir short. The self-care ritual concept is totally my vibe. Let's make this happen!",
+    "message": "This sounds absolutely incredible! I'd be honored to share the Night Renewal Oil with my audience. The $175 USD works perfectly for me. Just let me know the next steps!",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -778,7 +778,7 @@
   {
     "reply_id": "REP098",
     "campaign_id": "CMP025",
-    "message": "Thank you so much for reaching out and thinking of me for the Radiance Elixir campaign. While I love the brand, I don't think I'm the right fit for this specific project right now. Wishing you all the best with the launch!",
+    "message": "Thank you so much for thinking of me for this! While I really admire what you're doing, I don't think this is the right fit for my channel at the moment.",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -786,15 +786,15 @@
   {
     "reply_id": "REP099",
     "campaign_id": "CMP025",
-    "message": "Thanks for sending this over! The concept looks great. Would you be open to adjusting the fee to $4,700 USD for this deliverable? Let me know if that works on your end.",
+    "message": "Thank you for reaching out. I'm interested in collaborating, but would you be open to a rate of $225 USD for this story?",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "4700",
+    "expected_proposed_rate": "225",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP100",
     "campaign_id": "CMP025",
-    "message": "Hey! This looks so cool, I'd love to learn more! Quick question though—how are you handling product shipping for the elixir? Just want to make sure timing aligns!",
+    "message": "Hey! This looks amazing, I'm so interested! Quick question though—how will the product be shipped to me?",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -802,7 +802,7 @@
   {
     "reply_id": "REP101",
     "campaign_id": "CMP026",
-    "message": "Hey, thanks for the offer. I'm definitely interested and happy to accept the $5000 fee for the Reel. Send over the next steps whenever you're ready.",
+    "message": "Hey there! Thanks for the invite. I'm definitely available and happy to move forward with the $150 USD. Send over the info!",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -810,7 +810,7 @@
   {
     "reply_id": "REP102",
     "campaign_id": "CMP026",
-    "message": "Wow, thank you for reaching out! The campaign sounds incredible and I'm a huge fan of the brand, but I'm going to have to pass on this one. Hope you find the perfect creator for it!",
+    "message": "Wow, this campaign looks stunning! I'm really flattered you reached out. Unfortunately, I won't be able to commit to this one right now though.",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -818,15 +818,15 @@
   {
     "reply_id": "REP103",
     "campaign_id": "CMP026",
-    "message": "Thank you for considering me for this launch. Regarding the compensation, would your budget allow for a rate of $6,700 USD for this deliverable? I look forward to hearing your thoughts.",
+    "message": "Thank you for the invitation to collaborate. Regarding the compensation, would your budget accommodate a fee of $225 USD for the TikTok video?",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "6700",
+    "expected_proposed_rate": "225",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP104",
     "campaign_id": "CMP026",
-    "message": "Thanks for hitting me up! Before we move forward, could you clarify what the usage rights look like for this Reel? Just wanna know how long you guys plan to run ads on it.",
+    "message": "Hey! Thanks for sending this over. Quick question before we go further—what are the usage rights looking like for the content?",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -834,7 +834,7 @@
   {
     "reply_id": "REP105",
     "campaign_id": "CMP027",
-    "message": "Hi! Thank you so much for reaching out. I'd be delighted to partner with PulseFit on the Home Starter Challenge. Please let me know what you need from me to get started.",
+    "message": "Hi team, thanks so much for reaching out! I'd be happy to move forward with the Instagram Reel for the Home Core Resistance Kit. The terms sound good to me. Could you let me know what the next steps are from here?",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -842,7 +842,7 @@
   {
     "reply_id": "REP106",
     "campaign_id": "CMP027",
-    "message": "Thanks for the offer. I don't think resistance bands fit my current content focus, so I'll have to pass. Best of luck!",
+    "message": "Hi there, appreciate the offer. However, this product doesn't quite align with what I'm focusing on right now, so I'll have to pass. Best of luck with the campaign.",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -850,15 +850,15 @@
   {
     "reply_id": "REP107",
     "campaign_id": "CMP027",
-    "message": "Thanks for sending this over. I'm interested, but I would need $9500 USD for this deliverable. Let me know if that works.",
+    "message": "Thanks for the invite. I'm interested in collaborating, but my rate for this type of deliverable is $625 USD. Let me know if that works for you.",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "9500",
+    "expected_proposed_rate": "625",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP108",
     "campaign_id": "CMP027",
-    "message": "Hey! This looks awesome. Quick question before we dive in—are there any exclusivity requirements I should know about?",
+    "message": "Hey! This looks cool. Just wanted to ask real quick—are there any exclusivity requirements attached to this deal? Like, can I still work with other fitness brands?",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -866,7 +866,7 @@
   {
     "reply_id": "REP109",
     "campaign_id": "CMP028",
-    "message": "This sounds fantastic! I'd love to help launch the Essential Grip mat. Send over the details whenever you're ready.",
+    "message": "This sounds amazing! I've been looking for something like this to share with my audience. Count me in for the YouTube integration. Just send over whatever you need from my end to get started.",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -874,7 +874,7 @@
   {
     "reply_id": "REP110",
     "campaign_id": "CMP028",
-    "message": "Appreciate you thinking of me. I'm currently working with a competitor in the yoga space, so I can't commit to this. Thanks anyway!",
+    "message": "Thanks for thinking of me. I'm currently partnered with another brand in the yoga space, so I can't take this on. Appreciate you reaching out though.",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -882,15 +882,15 @@
   {
     "reply_id": "REP111",
     "campaign_id": "CMP028",
-    "message": "Hey! Thanks for the invite. Would you be open to $375 USD for this reel? Let me know!",
+    "message": "Hey! Definitely interested in the YouTube integration. Would you be open to doing $250 USD for this one? Let me know!",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "375",
+    "expected_proposed_rate": "250",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP112",
     "campaign_id": "CMP028",
-    "message": "Ooh, I love this campaign idea! Could you clarify what the usage rights look like for this reel? Thanks!",
+    "message": "This looks like such a fun project! I'd love to know more about the usage rights though—would PulseFit be looking to run ads with the content, or is it just for organic posts? Can't wait to hear more!",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -898,7 +898,7 @@
   {
     "reply_id": "REP113",
     "campaign_id": "CMP029",
-    "message": "Thank you for reaching out regarding the Gentle Comparison Project. I appreciate the offer and am happy to accept the partnership at the proposed rate of $4150. Please send over the next steps when you have a moment.",
+    "message": "Hello, thank you for reaching out. I would be delighted to partner with BloomCare on this campaign. The compensation of $200 USD works for me, and I can confirm availability for the specified dates. Please let me know the next steps.",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -906,7 +906,7 @@
   {
     "reply_id": "REP114",
     "campaign_id": "CMP029",
-    "message": "Thanks for thinking of me for this one. I don't think this campaign is the right fit for my channel at the moment, so I'll have to pass. Best of luck with the launch.",
+    "message": "Thanks for thinking of me, but I'll have to pass on this opportunity at the moment.",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -914,15 +914,15 @@
   {
     "reply_id": "REP115",
     "campaign_id": "CMP029",
-    "message": "This sounds amazing! I love the concept and would be thrilled to work with BloomCare on this. To make this work with my current schedule and production costs, I'd need to adjust the fee to $5300. Let me know if that works for you!",
+    "message": "This concept sounds amazing! I'd love to collaborate, though my rate for a dedicated TikTok like this is $275 USD. Let me know if that works for you!",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "5300",
+    "expected_proposed_rate": "275",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP116",
     "campaign_id": "CMP029",
-    "message": "Thank you for sending this over. Before we move forward, could you clarify what the usage rights would be for the video content? I'd like to understand how long you plan to run ads or use the footage outside of organic reach.",
+    "message": "Hi, thank you so much for considering me for this campaign. Before I confirm, could you please clarify what the usage rights would be for the content created?",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -930,7 +930,7 @@
   {
     "reply_id": "REP117",
     "campaign_id": "CMP030",
-    "message": "Hello, thank you for the invitation to collaborate on the Hydration Boost Serum campaign. I am interested in moving forward and accept the proposed compensation of $2700. Please let me know the next steps for contracting.",
+    "message": "Hello, thank you for the invitation. I am available for the Instagram Story deliverable and accept the proposed compensation of $75 USD. Please send over the brief.",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -938,7 +938,7 @@
   {
     "reply_id": "REP118",
     "campaign_id": "CMP030",
-    "message": "Hey! Thanks for reaching out. I'd love to work together, but I'm actually locked into an exclusivity deal with another skincare brand right now. Gonna have to sit this one out.",
+    "message": "Hey! Thanks for reaching out. I'm actually partnered with another skincare brand right now, so I can't take this one. Appreciate you asking though!",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -946,7 +946,7 @@
   {
     "reply_id": "REP119",
     "campaign_id": "CMP030",
-    "message": "Hey, thanks for the offer! I'm down to partner up, but I'd need full creative control over the script and visuals to make sure it feels authentic to my audience. If you're cool with that, let's make it happen.",
+    "message": "Hey, this looks cool! I'm down to collab, but only if I have full creative control over the story content. Let me know if that's cool with you.",
     "expected_intent": "counteroffer",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -954,7 +954,7 @@
   {
     "reply_id": "REP120",
     "campaign_id": "CMP030",
-    "message": "This looks interesting. I was wondering how the review process usually works on your end? Just curious if there are multiple rounds of revisions expected before posting.",
+    "message": "Thanks for sending this over. I was just curious how the review process usually works on your end? Like, are there multiple rounds of revisions expected?",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -962,7 +962,7 @@
   {
     "reply_id": "REP121",
     "campaign_id": "CMP031",
-    "message": "Hey team! This sounds amazing. I'd love to partner up on this. The $3800 works perfectly for me. Let me know what the next steps are!",
+    "message": "Hey team! This sounds amazing, I'd love to work with RoamEasy on this. The $1100 fee works perfectly for me. Let me know what the next steps are!",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -970,7 +970,7 @@
   {
     "reply_id": "REP122",
     "campaign_id": "CMP031",
-    "message": "Hi there, thanks so much for reaching out. Unfortunately, I'm fully booked during those dates in January. I'll have to pass this time, but I appreciate the offer.",
+    "message": "Thank you so much for reaching out and considering me for this campaign. Unfortunately, I have a scheduling conflict during those dates in January and won't be able to commit. I appreciate the offer though!",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -978,15 +978,15 @@
   {
     "reply_id": "REP123",
     "campaign_id": "CMP031",
-    "message": "Hey! Thanks for thinking of me. I'm definitely interested, but my rate for this kind of integration is usually around $4450. If that works for you, let's make it happen.",
+    "message": "Hey! Thanks for sending this over. I'm definitely interested in collaborating, but my rate for this type of content is usually around $1300. If that works for your budget, let's make it happen!",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "4450",
+    "expected_proposed_rate": "1300",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP124",
     "campaign_id": "CMP031",
-    "message": "Hello, thank you for the opportunity. Before we proceed, could you please clarify the usage rights associated with the content? Specifically, I'd like to know if there are any restrictions on repurposing the footage.",
+    "message": "Thank you for the opportunity. Before we proceed, could you please clarify the usage rights associated with this campaign? Specifically, I'd like to know if there are any restrictions on repurposing the content on other platforms.",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -994,7 +994,7 @@
   {
     "reply_id": "REP125",
     "campaign_id": "CMP032",
-    "message": "Hey! Yes, I'm down for this. Send over the details.",
+    "message": "Hey! This looks great. I'm in for the $750. Just send over the details.",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1002,7 +1002,7 @@
   {
     "reply_id": "REP126",
     "campaign_id": "CMP032",
-    "message": "Hi! Wow, thank you so much for the offer. I love what you're doing, but I'm focusing strictly on budget travel right now so this isn't quite the right fit for my channel. Best of luck!",
+    "message": "Wow, thank you so much for thinking of me! I really appreciate the offer, but I don't think this specific pack aligns with what I usually share with my audience right now. Hope you find the perfect creator for it!",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1010,7 +1010,7 @@
   {
     "reply_id": "REP127",
     "campaign_id": "CMP032",
-    "message": "Thanks for reaching out. I can do this, but I need to push the start date to Feb 5th. Let me know if that works.",
+    "message": "Thanks for the offer! I'm interested, but I need to push the start date to Jan 20th. Can we adjust the timeline to work with that?",
     "expected_intent": "counteroffer",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1018,7 +1018,7 @@
   {
     "reply_id": "REP128",
     "campaign_id": "CMP032",
-    "message": "Hey, this looks interesting. I was just wondering how the review process usually handles drafts on your end? Just curious before we dive in.",
+    "message": "This sounds interesting! I was just wondering how the review process usually works on your end? Like, do you need to see drafts before posting?",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1026,7 +1026,7 @@
   {
     "reply_id": "REP129",
     "campaign_id": "CMP033",
-    "message": "Hey team! This looks awesome. I'm totally down for the Artisan Ceramic Collection post. The fee works for me, so just let me know the next steps!",
+    "message": "Hey there! This sounds awesome. I'd love to feature the Ceramics Vase Set in my wind-down routine. The $550 works for me. Just let me know the next steps!",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1034,7 +1034,7 @@
   {
     "reply_id": "REP130",
     "campaign_id": "CMP033",
-    "message": "Thank you so much for reaching out. While I appreciate the offer, I don't think I'll be able to participate in this campaign. Best of luck with the launch.",
+    "message": "Hi there, thank you so much for thinking of me for this campaign. While I love AuraLiving, I don't think this is the right fit for my channel at the moment. I'll have to pass this time, but I appreciate the offer!",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1042,15 +1042,15 @@
   {
     "reply_id": "REP131",
     "campaign_id": "CMP033",
-    "message": "Thanks for sending this over. I'm really interested in the concept, though I would need to come in at $27,300 USD for this deliverable. Let me know if that's something you can work with.",
+    "message": "Hey! Thanks for sending this over. The concept sounds really cool and I can see it working well with my content. That said, my rate for a dedicated video like this is usually around $700 USD. Is there any room to adjust the budget to meet that?",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "27300",
+    "expected_proposed_rate": "700",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP132",
     "campaign_id": "CMP033",
-    "message": "Hi there, thanks for thinking of me. I was wondering how much creative control I'd have over the storytelling angle? Just want to make sure it fits my feed before committing.",
+    "message": "Hi! This looks interesting. I was wondering though, how much creative control would I have over the script and filming style? Just want to make sure it aligns with my usual vibe before we move forward.",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1058,7 +1058,7 @@
   {
     "reply_id": "REP133",
     "campaign_id": "CMP034",
-    "message": "Hey! Yeah, I'm around during those dates. The throw set comparison sounds good to me. Happy to lock it in at the proposed rate.",
+    "message": "Hey! Thanks for reaching out. I'm available during those dates and would be happy to collaborate on the Bamboo Vanity Organizer unboxing. The $1400 fee sounds good to me. Let's do it!",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1066,7 +1066,7 @@
   {
     "reply_id": "REP134",
     "campaign_id": "CMP034",
-    "message": "Thanks for the invite. Unfortunately, I'm booked solid during that window so I can't take this on. Hope you find someone great!",
+    "message": "Hi there. Thanks for the offer, but I'm fully booked during that campaign window. Won't be able to make it work this time. Best of luck!",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1074,15 +1074,15 @@
   {
     "reply_id": "REP135",
     "campaign_id": "CMP034",
-    "message": "I'd be open to collaborating on this, provided we could adjust the compensation to $2,250 USD. Let me know what you think.",
+    "message": "Hello! Thanks for considering me for this. I'm really interested in the Vanity Organizer project, but for a dedicated video of this scope, I'd need to be at $1750 USD. Let me know if that works on your end.",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "2250",
+    "expected_proposed_rate": "1750",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP136",
     "campaign_id": "CMP034",
-    "message": "Hey! Quick question before we move forward—is there any flexibility on the budget for this campaign? Just curious where things stand.",
+    "message": "Hey! This looks like a fun campaign. Quick question before we dive in—is there any flexibility on the budget side? Just curious where things stand there. Thanks!",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1090,7 +1090,7 @@
   {
     "reply_id": "REP137",
     "campaign_id": "CMP035",
-    "message": "Thank you for reaching out regarding the Vesta Apparel collaboration. I am available during the proposed campaign dates and accept the offer of $2150 USD. Please let me know the next steps to finalize the agreement.",
+    "message": "Thank you for reaching out regarding the Vesta Apparel campaign. I would be happy to move forward with this collaboration and can confirm my availability for the specified dates. Please let me know the next steps.",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1098,7 +1098,7 @@
   {
     "reply_id": "REP138",
     "campaign_id": "CMP035",
-    "message": "Hey, thanks so much for thinking of me for this! I'm gonna have to pass though, the rate is just a bit lower than what I'm looking for right now. Really appreciate the offer anyway!",
+    "message": "Hey, thanks for thinking of me for this! Honestly, the budget does not quite work for me right now, so I will have to pass. Appreciate the offer though!",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1106,15 +1106,15 @@
   {
     "reply_id": "REP139",
     "campaign_id": "CMP035",
-    "message": "Thank you for the invitation to collaborate. While I am interested in the campaign, my rate for this deliverable would be $2,950 USD. Please let me know if this aligns with your budget.",
+    "message": "Thank you for sharing this opportunity. I am interested in collaborating with Vesta Apparel, however, my rate for this type of deliverable is $150 USD. If this aligns with your budget, I would be glad to proceed.",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "2950",
+    "expected_proposed_rate": "150",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP140",
     "campaign_id": "CMP035",
-    "message": "Thanks for the offer. Will you be shipping the blazer sample to me, and if so, who covers the shipping costs?",
+    "message": "Thanks for the offer. Quick question: will the blazer be shipped to me, or do I need to source it locally?",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1122,7 +1122,7 @@
   {
     "reply_id": "REP141",
     "campaign_id": "CMP036",
-    "message": "This is a wonderful opportunity and I would be delighted to partner with Vesta Apparel on the Executive Edge campaign. I confirm my availability for the dates and accept the compensation of $12,700 USD. Eager to get started.",
+    "message": "This sounds like a fantastic opportunity. I would be delighted to accept this offer and create content for The Metropolitan Blazer campaign. Please send over the agreement when ready.",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1130,7 +1130,7 @@
   {
     "reply_id": "REP142",
     "campaign_id": "CMP036",
-    "message": "Wow, the Executive Edge campaign sounds amazing! I'd love to be involved, but unfortunately the compensation doesn't quite meet my threshold for a dedicated YouTube video at this time. Hope we can connect on something else soon!",
+    "message": "I absolutely love what Vesta Apparel is doing! Unfortunately, I am unable to commit to this specific compensation level at the moment. Hope we can work together in the future!",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1138,15 +1138,15 @@
   {
     "reply_id": "REP143",
     "campaign_id": "CMP036",
-    "message": "I really like the direction of this campaign. For a dedicated YouTube video of this scope, I typically work around $15,400 USD. Let me know if that might be possible on your end.",
+    "message": "Thanks for reaching out. I am definitely interested in the TikTok deliverable, though I was hoping to land around $425 USD for this scope. Let me know if that is something we can make work.",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "15400",
+    "expected_proposed_rate": "425",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP144",
     "campaign_id": "CMP036",
-    "message": "Hey, thanks for sending this over! Quick question though – what are the usage rights looking like for this video? Just wanna know if you're planning on running ads or anything.",
+    "message": "Hey! This looks cool. Just wondering though, what are the usage rights looking like on this one? Want to make sure we are on the same page before diving in.",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1154,7 +1154,7 @@
   {
     "reply_id": "REP145",
     "campaign_id": "CMP037",
-    "message": "Hi team! Thanks so much for reaching out. I'd love to work with you on the Everyday Luxury campaign. The $450 rate works perfectly for me. Let me know what the next steps are!",
+    "message": "Hey team! Thanks so much for reaching out. I love the VersaLux concept and the $725 fee works perfectly for me. Those dates in January are open on my end too. Super excited to partner up on this! Let me know what the next steps are.",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1162,7 +1162,7 @@
   {
     "reply_id": "REP146",
     "campaign_id": "CMP037",
-    "message": "Hello, thank you for considering me for this campaign. Unfortunately, I am currently partnered with a competitor in the leather goods space and cannot proceed with this offer. I appreciate you thinking of me.",
+    "message": "Hello, thank you for considering me for the VersaLux launch. Unfortunately, I am currently committed to a partnership with a competing activewear brand that prevents me from promoting similar products at this time. I appreciate the offer and wish you the best with the campaign.",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1170,7 +1170,7 @@
   {
     "reply_id": "REP147",
     "campaign_id": "CMP037",
-    "message": "Hi there, thanks for sending this over. The campaign sounds lovely, though I'm wondering if we might be able to shift the start date slightly? January 7th is a bit tight for my schedule, but I could make something work later in the month if that's flexible on your end.",
+    "message": "Thanks for sending this over. The concept sounds great, though I might need to shift the timeline slightly. Would it be possible to push the start date to later in the month? I think that would help me deliver better results for you. Let me know if that flexibility exists.",
     "expected_intent": "counteroffer",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1178,7 +1178,7 @@
   {
     "reply_id": "REP148",
     "campaign_id": "CMP037",
-    "message": "Dear GildedThread Team, Thank you for the invitation. Before we proceed, could you please clarify your standard payment timeline for partnerships? I want to ensure our administrative processes align. Best regards.",
+    "message": "Hi there, this looks like an interesting opportunity. Before we proceed, could you please clarify your standard payment schedule? I typically need to know if payment is issued upon signing or after content approval. Thanks in advance for the details.",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1186,7 +1186,7 @@
   {
     "reply_id": "REP149",
     "campaign_id": "CMP038",
-    "message": "Hello, I am writing to formally accept the offer for the Timeless Compare campaign. The terms outlined, including the budget of $4,850 USD, are agreed upon. Please send over the contract when ready.",
+    "message": "Hello, thank you for the invitation to collaborate on the Signature Tote Bag campaign. I am writing to formally accept the offer of $325 USD for the TikTok video. The proposed dates work well with my schedule. Please send over the agreement when ready.",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1194,7 +1194,7 @@
   {
     "reply_id": "REP150",
     "campaign_id": "CMP038",
-    "message": "Hey, thanks for reaching out. This looks like a fun campaign, but I don't think the budget quite aligns with where I'm at for TikTok integrations right now. I'll have to pass this time, but I appreciate the offer.",
+    "message": "Hey, thanks for thinking of me for the tote bag video. I've reviewed the details, but I don't think the current fee aligns with my rates for this type of deliverable. I'll have to pass this time, but I appreciate you reaching out.",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1202,15 +1202,15 @@
   {
     "reply_id": "REP151",
     "campaign_id": "CMP038",
-    "message": "Hey! This campaign sounds amazing and I'd love to be involved. To make this work, I'd need to adjust the fee to $5,600 USD. If that works for you, I'm ready to jump in!",
+    "message": "Hey! This campaign sounds so fun and I can totally see the day-in-the-life vibe working well. I'd love to make this happen, but my rate for this kind of integration is $375 USD. If we can adjust the fee to that amount, I'm ready to get started! Let me know if that works for you.",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "5600",
+    "expected_proposed_rate": "375",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP152",
     "campaign_id": "CMP038",
-    "message": "Hey! Thanks for the info. Quick question—are you guys shipping the necklace from the US or internationally? Just wanna know how long delivery might take. Thanks!",
+    "message": "Yo, thanks for the offer! Quick question though - how are you handling shipping for the tote? Just wanna make sure I get it in time to film before the 19th. Hit me back when you can!",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1218,7 +1218,7 @@
   {
     "reply_id": "REP153",
     "campaign_id": "CMP039",
-    "message": "Thank you for reaching out regarding the ZenPath Morning Flow campaign. I am available during the specified dates and would be happy to accept the offer of $550 USD. Please let me know the next steps for contracting.",
+    "message": "Thank you for the opportunity. I'm interested in partnering with ZenPath for the Essential Yoga Mat campaign. I confirm my availability for the dates provided and accept the compensation terms. Please send over the next steps when ready.",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1226,7 +1226,7 @@
   {
     "reply_id": "REP154",
     "campaign_id": "CMP039",
-    "message": "Hey team, thanks for thinking of me for this! I'd love to work together, but I'm actually partnered with another yoga brand right now so I can't take this on. Hope you find the perfect creator for it though!",
+    "message": "Hey, thanks for thinking of me! I'd love to help out, but I'm currently partnered with another yoga brand so I can't take this on. Hope you find the right creator for it!",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1234,15 +1234,15 @@
   {
     "reply_id": "REP155",
     "campaign_id": "CMP039",
-    "message": "This campaign sounds amazing! I'm really vibing with the Morning Flow launch and would love to create something cinematic for you. That said, my rate for this type of deliverable is $750 USD. Let me know if that works so we can get started!",
+    "message": "This sounds amazing! I'm really excited about the storytelling angle for the Essential Yoga Mat. I'd love to make this work, though my rate for this type of content is $650 USD. Let me know if that fits your budget!",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "750",
+    "expected_proposed_rate": "650",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP156",
     "campaign_id": "CMP039",
-    "message": "Thanks for the offer. Is there any flexibility on the budget for this project?",
+    "message": "Thanks for reaching out. The campaign looks great. Is there any flexibility on the budget provided? Let me know.",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1250,7 +1250,7 @@
   {
     "reply_id": "REP157",
     "campaign_id": "CMP040",
-    "message": "Hey, this looks great. I'm in for the Mindful Moments campaign. Send over the details when you're ready.",
+    "message": "Hey, this looks perfect. I'm down for the Meditation Cushion post at that rate. Just send over the details.",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1258,7 +1258,7 @@
   {
     "reply_id": "REP158",
     "campaign_id": "CMP040",
-    "message": "Thank you so much for reaching out and for the kind words about my community. Unfortunately, the timing for this campaign window is a bit difficult for me right now due to prior commitments, so I won't be able to move forward.",
+    "message": "Thank you for considering me for the Comfort Meditation Cushion launch. Unfortunately, my content calendar is fully booked during that window, so I won't be able to participate this time.",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1266,15 +1266,15 @@
   {
     "reply_id": "REP159",
     "campaign_id": "CMP040",
-    "message": "Thanks for reaching out! I'd love to collab on this, but I'm looking at $8600 USD for this deliverable. Let me know if you can make that work!",
+    "message": "Hey! Thanks for the offer. I'm really into the mindfulness angle, but I'd need $400 USD to make this work. Let me know if you can swing that!",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "8600",
+    "expected_proposed_rate": "400",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP160",
     "campaign_id": "CMP040",
-    "message": "Thank you for this opportunity. Could you please clarify the payment schedule for this collaboration? I would like to know when invoices are processed.",
+    "message": "Thank you for the invitation to collaborate. Could you please clarify the payment timeline for this campaign? I want to ensure everything aligns with my invoicing process.",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1282,7 +1282,7 @@
   {
     "reply_id": "REP161",
     "campaign_id": "CMP041",
-    "message": "Hey team, thanks for reaching out! The evening self-care concept sounds right up my alley. I'm comfortable with the $450 fee mentioned, so just let me know what the next steps look like on your end.",
+    "message": "Thanks for sending this over! The Night Renewal Elixir sounds amazing. The $150 works on my end, so just let me know what you need to get started.",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1290,7 +1290,7 @@
   {
     "reply_id": "REP162",
     "campaign_id": "CMP041",
-    "message": "Hi there! Oh wow, I absolutely love the Lumina Serum and this campaign concept looks amazing. Unfortunately, I'm fully booked during those dates in January so I won't be able to make it work this time. Hope we can collaborate in the future!",
+    "message": "Hi! This campaign looks incredible and I'm so flattered you thought of me! Unfortunately, I have a scheduling conflict during those January dates. Hope we can connect on something else soon!",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1298,15 +1298,15 @@
   {
     "reply_id": "REP163",
     "campaign_id": "CMP041",
-    "message": "Hey! Thanks for thinking of me for this. The concept is cool, but my rate for a dedicated post like this is usually a bit higher. Would you be open to doing $600 for this one? Let me know!",
+    "message": "Hey! Thanks for the offer. I'm keen on the Night Renewal Elixir, but would you be willing to do $200 for the TikTok? Let me know what you think.",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "600",
+    "expected_proposed_rate": "200",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP164",
     "campaign_id": "CMP041",
-    "message": "This sounds so fun! I'm definitely interested in learning more. Quick question though—how does product shipping work for this campaign? Do you send it directly to me before the start date?",
+    "message": "This looks so fun! I'd love to know more about how product shipping works for this campaign. Do you send it directly to us?",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1314,7 +1314,7 @@
   {
     "reply_id": "REP165",
     "campaign_id": "CMP042",
-    "message": "Hey! This looks awesome, I'm totally down for the Festive Radiance Kit launch. The tutorial style fits my feed perfectly. Send over the details whenever you're ready!",
+    "message": "Wow, thank you! I'd be thrilled to partner on the Daily Balance Cream. Happy to move forward with the $325 offered, just let me know the next steps!",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1322,7 +1322,7 @@
   {
     "reply_id": "REP166",
     "campaign_id": "CMP042",
-    "message": "Hello, thank you for considering me for this launch. While I appreciate the offer, the compensation provided does not align with my current rates for this type of deliverable. I will have to pass on this occasion.",
+    "message": "Thank you for considering me for this partnership. Unfortunately, I am unable to accept the offer as the compensation does not meet my current requirements for YouTube Shorts.",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1330,15 +1330,15 @@
   {
     "reply_id": "REP167",
     "campaign_id": "CMP042",
-    "message": "Hey guys, thanks for the offer! I'd love to work on this but my minimum for a TikTok review like this is $4000. If that works for your budget, let's chat!",
+    "message": "Hey there! Appreciate you reaching out. I'd love to collaborate, but I'd need $450 to make the YouTube Short work. Is that something you can do?",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "4000",
+    "expected_proposed_rate": "450",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP168",
     "campaign_id": "CMP042",
-    "message": "Hi, thanks for reaching out. Could you clarify the payment timeline for this deliverable? Is it paid upfront or upon completion?",
+    "message": "Thanks for the info. Could you clarify what the payment timeline looks like for this campaign?",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1346,7 +1346,7 @@
   {
     "reply_id": "REP169",
     "campaign_id": "CMP043",
-    "message": "This looks great. I accept. Please send over the next steps.",
+    "message": "Hey! Thanks for reaching out. I'd love to work with Ethos Home on this. The budget and dates work for me. What are the next steps?",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1354,7 +1354,7 @@
   {
     "reply_id": "REP170",
     "campaign_id": "CMP043",
-    "message": "Thank you for considering me for this launch. Unfortunately, I won't be able to move forward with this opportunity at this time.",
+    "message": "Thank you for considering me for this campaign. Unfortunately, I won't be able to move forward with this opportunity at this time. I wish you the best with the new collection launch.",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1362,7 +1362,7 @@
   {
     "reply_id": "REP171",
     "campaign_id": "CMP043",
-    "message": "I really love the vision for the lamp. I think we could make this work if we adjusted the publishing window slightly—would shifting the dates to early February be possible on your end?",
+    "message": "Hey, thanks for thinking of me! The collection looks great, though the timing is a bit tight with my holiday schedule. Would it be possible to shift the publishing window to early January instead? That would make it much easier for me to commit.",
     "expected_intent": "counteroffer",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1370,7 +1370,7 @@
   {
     "reply_id": "REP172",
     "campaign_id": "CMP043",
-    "message": "Thank you for sending this over. Before we proceed, could you please clarify what level of creative control I would have regarding the script and final edit?",
+    "message": "Hello, thank you for sending this over. Before confirming, I wanted to inquire about the creative guidelines. How much flexibility would I have regarding the script and visual style for the post?",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1378,7 +1378,7 @@
   {
     "reply_id": "REP173",
     "campaign_id": "CMP044",
-    "message": "I'm in. Please forward the agreement and briefs.",
+    "message": "Hi there. This works for me. I'm available during those dates and the rate is fine. Please send over the contract or next steps when you can.",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1386,7 +1386,7 @@
   {
     "reply_id": "REP174",
     "campaign_id": "CMP044",
-    "message": "This looks like such an amazing product! I'm going to have to pass this time, but I really appreciate you reaching out!",
+    "message": "Hey! Thanks so much for reaching out, this looks awesome! Unfortunately, I'm going to have to pass on this one. Best of luck with the launch!",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1394,7 +1394,7 @@
   {
     "reply_id": "REP175",
     "campaign_id": "CMP044",
-    "message": "I'd love to collaborate, but I need to shift the campaign start date to February 5th. Let me know if that's feasible.",
+    "message": "Thanks for the offer. I'm interested, but I can't start until January 1st. If we can adjust the start date to then, I'm in.",
     "expected_intent": "counteroffer",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1402,7 +1402,7 @@
   {
     "reply_id": "REP176",
     "campaign_id": "CMP044",
-    "message": "Looks cool. Just curious though, how much flexibility would I have with the creative direction and scripting?",
+    "message": "Hey, thanks for sending this my way! I'm curious about how you usually handle the creative side of things. Do you have specific scripts ready, or do creators typically come up with their own concepts for these videos?",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1410,7 +1410,7 @@
   {
     "reply_id": "REP177",
     "campaign_id": "CMP045",
-    "message": "Thanks for reaching out! I'd love to collaborate and I'm available during those dates. Just send over the next steps.",
+    "message": "Thanks for reaching out. I'm available during those dates and happy to move forward. Let me know the next steps.",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1418,7 +1418,7 @@
   {
     "reply_id": "REP178",
     "campaign_id": "CMP045",
-    "message": "Hi there, thank you so much for thinking of me for this. Unfortunately, I have a scheduling conflict during those dates in January so I won't be able to participate. Best of luck with the launch!",
+    "message": "Hi there, thank you so much for thinking of me for this. Unfortunately, I have a scheduling conflict during those dates and won't be able to participate. I really appreciate the offer though and wish you the best with the campaign.",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1426,7 +1426,7 @@
   {
     "reply_id": "REP179",
     "campaign_id": "CMP045",
-    "message": "Hey! This sounds cool. I'm down to work together but I'd need full creative control over the storytelling for it to work. If you're cool with that, let's make it happen.",
+    "message": "Hey, thanks for sending this over. I'm down to collaborate, but I'd need full creative control over the content for it to work for my audience. If you're cool with that, let me know and we can make it happen.",
     "expected_intent": "counteroffer",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1434,7 +1434,7 @@
   {
     "reply_id": "REP180",
     "campaign_id": "CMP045",
-    "message": "Hey, thanks for the offer! Quick question though—how many rounds of revisions are included in this? Just wanna know what to expect before we get started.",
+    "message": "Hey, this looks interesting. Just curious though, how many revisions do you guys usually require on the content before it goes live?",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1442,7 +1442,7 @@
   {
     "reply_id": "REP181",
     "campaign_id": "CMP046",
-    "message": "Hey, yes I'm definitely interested! The fee works for me and I love the morning routine concept. Count me in.",
+    "message": "Hi team, this sounds awesome. I'm definitely in for the TikTok video at the $625 rate. Just send over the details and I'll get started.",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1450,7 +1450,7 @@
   {
     "reply_id": "REP182",
     "campaign_id": "CMP046",
-    "message": "Hey, appreciate you reaching out! Unfortunately I'm already booked during those dates in January so I'll have to pass this time.",
+    "message": "Hey, thanks for reaching out. Unfortunately I'm fully booked during those dates so I'll have to pass this time. Hope you find someone great for the initiative!",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1458,15 +1458,15 @@
   {
     "reply_id": "REP183",
     "campaign_id": "CMP046",
-    "message": "Hey, cool campaign! For a tutorial like this my rate is usually $6200 USD. Would you be open to matching that?",
+    "message": "Hey, thanks for the invite. I'd love to make this work, but my rate for this kind of storytelling content is usually around $875 USD. Is there any flexibility in the budget to meet that?",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "6200",
+    "expected_proposed_rate": "875",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP184",
     "campaign_id": "CMP046",
-    "message": "Hey, this looks good! Just curious though, how are you handling product shipping for the elixir? Do you send it directly to me?",
+    "message": "Hey, this looks like a fun concept. Quick question though—are you handling product shipping directly, or do I need to pick it up locally?",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1474,7 +1474,7 @@
   {
     "reply_id": "REP185",
     "campaign_id": "CMP047",
-    "message": "Hey there! Thanks for reaching out. I'm definitely down for the Smart Saver Tool campaign. Those dates work perfectly for me, so I'm happy to proceed at the offered rate. Just let me know what's next!",
+    "message": "Hey! Thanks for reaching out. This sounds cool and I'm definitely available during those dates. Happy to move forward with the $125. Let me know what the next steps are!",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1482,7 +1482,7 @@
   {
     "reply_id": "REP186",
     "campaign_id": "CMP047",
-    "message": "Appreciate the offer, but the rate is a bit lower than I'm comfortable with right now. Going to pass on this one, thanks.",
+    "message": "Hi there, appreciate the offer but the rate doesn't quite work for me at the moment. I'll have to pass on this one. Best of luck with the campaign.",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1490,15 +1490,15 @@
   {
     "reply_id": "REP187",
     "campaign_id": "CMP047",
-    "message": "Hey! This sounds like a cool fit. I'd be down to collaborate, but would you be open to $5,950 USD for the Story?",
+    "message": "Hey! Thanks for thinking of me for this. I'm interested in the cinematic style, but would you be open to $175 for the post? Let me know if that works on your end.",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "5950",
+    "expected_proposed_rate": "175",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP188",
     "campaign_id": "CMP047",
-    "message": "Thank you so much for considering me for this! Before we move forward, could you please clarify what the usage rights would be for the content? I'd love to know more about that.",
+    "message": "Hello, thank you for sending this over. Could you please clarify what the usage rights would be for the content created? I'd like to understand the scope before confirming. Thanks!",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1506,7 +1506,7 @@
   {
     "reply_id": "REP189",
     "campaign_id": "CMP048",
-    "message": "This sounds amazing! I would absolutely love to collaborate on the Investment Starter Kit launch. The timeline works perfectly for me, so count me in!",
+    "message": "Hi! This looks amazing and I'd love to be part of the Budget Mastery Challenge. I am available to proceed with the reel for the $175 fee. Count me in!",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1514,7 +1514,7 @@
   {
     "reply_id": "REP190",
     "campaign_id": "CMP048",
-    "message": "Hey, thanks for hitting me up. Honestly, the budget doesn't quite match what I'm looking for right now, so I'll have to skip this one.",
+    "message": "Hey, thanks for the invite. Honestly the fee is a bit low for my rates right now so I'm gonna skip this one. Hope you find someone great though!",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1522,15 +1522,15 @@
   {
     "reply_id": "REP191",
     "campaign_id": "CMP048",
-    "message": "I'm really excited about this concept! My minimum rate for a YouTube Short like this is $12,800 USD. If that works for you, I'd love to make it happen!",
+    "message": "Hello! I'm really excited about the Budget Mastery Challenge and think my audience would love the Expense Tracker. My minimum rate for this type of reel is $225 USD. Let me know if we can make that work!",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "12800",
+    "expected_proposed_rate": "225",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP192",
     "campaign_id": "CMP048",
-    "message": "Hey! This looks super interesting. Just curious, will you be shipping the Investment Starter Kit to me, or is it digital only? Let me know!",
+    "message": "Hey! This sounds interesting. Quick question though - do you guys ship the product for review or is it digital access only? Just wanna know what to expect. Thanks!",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1538,7 +1538,7 @@
   {
     "reply_id": "REP193",
     "campaign_id": "CMP049",
-    "message": "Hey! Thanks for reaching out. This sounds like a fun fit for my content, so I think we can make this work.",
+    "message": "Hey team, this sounds awesome. Count me in for the Wanderlust Ready Campaign. Just let me know what you need from me to get started.",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1546,7 +1546,7 @@
   {
     "reply_id": "REP194",
     "campaign_id": "CMP049",
-    "message": "Hey, appreciate you thinking of me for this! Unfortunately I'm gonna pass on this one, but wish you guys the best with the launch.",
+    "message": "Hey guys, thanks for reaching out. I'm gonna have to pass on this one though. My schedule is pretty packed right now. Appreciate you thinking of me!",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1554,15 +1554,15 @@
   {
     "reply_id": "REP195",
     "campaign_id": "CMP049",
-    "message": "Thank you for the invitation. I am interested in collaborating, however my rate for this deliverable is $800 USD. Please let me know if that works within your budget.",
+    "message": "Thank you for the invitation to collaborate on the Wanderlust Ready Campaign. While I appreciate the offer, my rate for a dedicated YouTube unboxing video is $875 USD. Please let me know if this works for your budget.",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "800",
+    "expected_proposed_rate": "875",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP196",
     "campaign_id": "CMP049",
-    "message": "This looks interesting! Just wanted to check before we go further—how much flexibility would I have with the script and editing on my end?",
+    "message": "Hey there, thanks for the offer. I'm curious though, how much flexibility would I have with the script and editing? Just want to make sure it fits my usual vibe before committing.",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1570,7 +1570,7 @@
   {
     "reply_id": "REP197",
     "campaign_id": "CMP050",
-    "message": "Thank you for reaching out. I would be delighted to partner with you on this campaign. Could you please send over the contract details so we can get started?",
+    "message": "Dear Nomad Nest Team, Thank you for this opportunity. I am happy to accept the offer for the Comfort on the Road campaign. Please send over the contract and any specific guidelines so we can proceed.",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1578,7 +1578,7 @@
   {
     "reply_id": "REP198",
     "campaign_id": "CMP050",
-    "message": "Hi there, thanks so much for the offer. I don't think this is the right fit for me at the moment, but I appreciate you considering me.",
+    "message": "Hello, Thank you for reaching out regarding the Comfort on the Road campaign. Unfortunately, I won't be able to move forward with this partnership at this time. Best of luck with the project.",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1586,7 +1586,7 @@
   {
     "reply_id": "REP199",
     "campaign_id": "CMP050",
-    "message": "Hey! I'd love to work on this, but I'm booked solid until mid-February. Could we push the start date to the 15th instead?",
+    "message": "Hey team, thanks for the invite! I'd love to work together, but I can't start until early January. Could we push the start date to Jan 5th? If that works, I'm down.",
     "expected_intent": "counteroffer",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1594,7 +1594,7 @@
   {
     "reply_id": "REP200",
     "campaign_id": "CMP050",
-    "message": "Thanks for the info. Are there any exclusivity clauses attached to this agreement regarding other travel brands?",
+    "message": "Hi there, Thanks for the offer. Quick question: are there any exclusivity clauses regarding other travel brands during the campaign period?",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1602,7 +1602,7 @@
   {
     "reply_id": "REP201",
     "campaign_id": "CMP051",
-    "message": "Hey team! This sounds awesome, I'd love to work with you on this. The Obsidian Onyx Pro looks sick and I'm definitely down for the $250 fee. Let me know what the next steps are!",
+    "message": "Hey guys! Thanks so much for reaching out. I'm definitely down for the Elite Collection Launch collab. The fee works perfectly on my end. Just let me know what you need from me to get started!",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1610,7 +1610,7 @@
   {
     "reply_id": "REP202",
     "campaign_id": "CMP051",
-    "message": "Thanks so much for reaching out about this opportunity. It looks like a great campaign, but I'm currently locked into an exclusivity period with another controller brand so I won't be able to move forward this time. Really appreciate you thinking of me though!",
+    "message": "Hi there, appreciate you thinking of me for this one. Unfortunately, I'm currently committed to some exclusive partnerships in the console accessory space that prevent me from taking this on right now. Best of luck with the launch though!",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1618,15 +1618,15 @@
   {
     "reply_id": "REP203",
     "campaign_id": "CMP051",
-    "message": "Hi there, thanks for sending this over. I'm interested in the concept, though my standard rate for this type of deliverable is usually around $350 USD. If we can adjust the budget to match that, I'd be happy to lock in the dates.",
+    "message": "Thanks for sending this over. The concept sounds really cool, but I'd need to adjust the compensation to $475 USD to make this work with my current rates. Let me know if that's something you can accommodate.",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "350",
+    "expected_proposed_rate": "475",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP204",
     "campaign_id": "CMP051",
-    "message": "Hey, this looks interesting! Before I commit, could you clarify what the usage rights would be for the content? Just want to make sure I understand how long you'd be able to use the post beyond the campaign window.",
+    "message": "Hi, thanks for the invitation. Before we move forward, could you clarify what the usage rights look like for the content? Just want to make sure I understand how long you'd be able to use the post beyond the campaign dates.",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1634,7 +1634,7 @@
   {
     "reply_id": "REP205",
     "campaign_id": "CMP052",
-    "message": "Hi, yes I am available for this. The terms work for me and I accept the offer. Please send over the contract.",
+    "message": "Hi, thanks for the offer. I accept the terms and am available for the campaign dates. Please send over the agreement.",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1642,7 +1642,7 @@
   {
     "reply_id": "REP206",
     "campaign_id": "CMP052",
-    "message": "Wow, thank you so much for reaching out! This looks like an amazing campaign, but I'm going to have to pass on this one. Really appreciate the offer though and hope we can connect in the future!",
+    "message": "Hey! Thanks so much for reaching out, I really appreciate the love for my content! Unfortunately, I won't be able to participate in this campaign, but I'd love to stay in touch for future opportunities!",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1650,7 +1650,7 @@
   {
     "reply_id": "REP207",
     "campaign_id": "CMP052",
-    "message": "Hey! I'd love to make this work but the Feb 5th deadline is a bit tight for my production schedule. Could we push the campaign end date to mid-February? If that works for you, I'm in.",
+    "message": "Hey! This sounds fun, but Jan 25th is a bit tight for my schedule. Could we push the campaign conclusion date to the end of January? If that works, I'm totally in.",
     "expected_intent": "counteroffer",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1658,7 +1658,7 @@
   {
     "reply_id": "REP208",
     "campaign_id": "CMP052",
-    "message": "This sounds super cool! I'd love to know more about how the approval process works on your end. Do you need to see a script or cut before I publish the video?",
+    "message": "Hi there! This looks awesome, I can already imagine some great ideas for the evening routine story! Quick question though—what does your approval process look like for the video draft before posting?",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1666,7 +1666,7 @@
   {
     "reply_id": "REP209",
     "campaign_id": "CMP053",
-    "message": "This sounds like such a perfect fit for my channel. Count me in!",
+    "message": "Hey! This sounds awesome, I'd love to feature the Eclipse lamp in my next vlog. Just send over the next steps whenever you're ready.",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1674,7 +1674,7 @@
   {
     "reply_id": "REP210",
     "campaign_id": "CMP053",
-    "message": "Really appreciate you thinking of me for this, but my calendar is completely full during that window.",
+    "message": "Thanks for thinking of me! Unfortunately, my content calendar is completely booked during those dates so I won't be able to make it work this time.",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1682,7 +1682,7 @@
   {
     "reply_id": "REP211",
     "campaign_id": "CMP053",
-    "message": "I'd love to collaborate on this, though I'd need to push the start date back slightly. Would January 25th work on your end?",
+    "message": "Thank you for reaching out. I am interested in collaborating, but would it be possible to push the start date to late January? That would fit my schedule much better.",
     "expected_intent": "counteroffer",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1690,7 +1690,7 @@
   {
     "reply_id": "REP212",
     "campaign_id": "CMP053",
-    "message": "This looks awesome! Quick question though—what's your usual payment schedule look like?",
+    "message": "Hey, this looks cool! Quick question though - when do you usually send out payment for these campaigns?",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1698,7 +1698,7 @@
   {
     "reply_id": "REP213",
     "campaign_id": "CMP054",
-    "message": "Thank you so much for this opportunity. I would be delighted to move forward with the partnership as outlined.",
+    "message": "Thank you so much for this opportunity. I would be delighted to participate in the Evening Elegance Series and will confirm my availability for those dates.",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1706,7 +1706,7 @@
   {
     "reply_id": "REP214",
     "campaign_id": "CMP054",
-    "message": "Thanks for reaching out, but I'm unavailable during those dates.",
+    "message": "Appreciate the offer, but I'm unavailable during those dates.",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1714,15 +1714,15 @@
   {
     "reply_id": "REP215",
     "campaign_id": "CMP054",
-    "message": "I'm very interested in this campaign, though my rate for this scope would be $33,100 USD. Please let me know if that works for you.",
+    "message": "Thank you for considering me for this series. I would love to collaborate, though my rate for this type of deliverable is $250 USD. Please let me know if that works for you.",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "33100",
+    "expected_proposed_rate": "250",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP216",
     "campaign_id": "CMP054",
-    "message": "Hey, this looks great! Just curious—what are the usage rights looking like on this one?",
+    "message": "Hey! Just wondering about the usage rights on this one - would you guys need full ownership or just reposting rights?",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1730,7 +1730,7 @@
   {
     "reply_id": "REP217",
     "campaign_id": "CMP055",
-    "message": "Hey team! Thanks for reaching out. I'd love to work with you on this. The Horizon Leather Carry-On sounds perfect for my content. Count me in! Let me know what's next.",
+    "message": "Hey team! Thanks for reaching out. I'd love to work with you on this. The packing tutorial sounds perfect for my channel. $800 works for me. Let me know what the next steps are!",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1738,7 +1738,7 @@
   {
     "reply_id": "REP218",
     "campaign_id": "CMP055",
-    "message": "Hi, thanks for thinking of me. Unfortunately, I'm fully booked during that campaign window so I'll have to pass. Best of luck!",
+    "message": "Hi there, thanks for the offer. Unfortunately, I'm fully booked during that campaign window so I'll have to pass this time. Best of luck with the launch.",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1746,15 +1746,15 @@
   {
     "reply_id": "REP219",
     "campaign_id": "CMP055",
-    "message": "Hey! Thanks for reaching out. The concept sounds cool, but my rate for this type of deliverable is usually around $600 USD. Would you be open to matching that?",
+    "message": "Hey! Thanks for thinking of me. I'm definitely interested in the packing tutorial idea. Usually, my rate for a dedicated video like this is around $1,050. Would you be open to adjusting the budget to match that?",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "600",
+    "expected_proposed_rate": "1050",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP220",
     "campaign_id": "CMP055",
-    "message": "Hey there, thanks for the invite! Quick question before we move forward—are there any exclusivity clauses regarding other travel brands during this period? Just want to check.",
+    "message": "Hi! This sounds cool. Quick question before we move forward though—are there any exclusivity clauses involved? Just want to know if I'm restricted from posting about other travel gear around the same time.",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1762,7 +1762,7 @@
   {
     "reply_id": "REP221",
     "campaign_id": "CMP056",
-    "message": "This looks like a fantastic fit for my channel. I'd be really happy to move forward with the Apex Carry-On integration. Feel free to send over the agreement whenever you're ready.",
+    "message": "Hello! Really appreciate you reaching out. The day in the life concept fits my content plan perfectly. I'm ready to get started whenever you are—just send over the details.",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1770,7 +1770,7 @@
   {
     "reply_id": "REP222",
     "campaign_id": "CMP056",
-    "message": "Hey, appreciate you reaching out! I'm going to pass on this one though. Thanks anyway!",
+    "message": "Hey, thanks for hitting me up. I'm going to pass on this one though. Appreciate the offer regardless!",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1778,7 +1778,7 @@
   {
     "reply_id": "REP223",
     "campaign_id": "CMP056",
-    "message": "Hey! I'm interested in this collab, but I can't start on Jan 31st. Could we push the campaign start date to mid-February instead? Let me know if that works.",
+    "message": "Hi there! I'd be down for this collab, but I can't start until mid-January. Could we push the campaign start date to the 15th? If that works for you, I'm in.",
     "expected_intent": "counteroffer",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1786,7 +1786,7 @@
   {
     "reply_id": "REP224",
     "campaign_id": "CMP056",
-    "message": "Thanks for the offer. Could you clarify how the content approval process works for the YouTube integration? Need to know how many revisions are included.",
+    "message": "Thanks for the offer. How does the approval process work for the reel? Do I need to submit drafts before posting?",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1794,7 +1794,7 @@
   {
     "reply_id": "REP225",
     "campaign_id": "CMP057",
-    "message": "Hey! Thanks for reaching out. I'd love to collaborate on this. The $1000 offer works for me. Let me know the next steps!",
+    "message": "Hey there, thanks for reaching out. I'd love to collaborate on this. The $1400 works for me, so count me in. Just let me know what you need next.",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1802,7 +1802,7 @@
   {
     "reply_id": "REP226",
     "campaign_id": "CMP057",
-    "message": "Hi! Thanks so much for thinking of me for the Pulse Glow launch. Unfortunately, I'm currently committed to a similar partnership in the lighting space, so I won't be able to move forward with this one. Appreciate you reaching out though!",
+    "message": "Hi there, appreciate you thinking of me for the Morning Routine Set. Unfortunately, I'm currently committed to a similar partnership in this niche for the upcoming month, so I'll have to pass this time. Hope we can connect on something else later.",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1810,15 +1810,15 @@
   {
     "reply_id": "REP227",
     "campaign_id": "CMP057",
-    "message": "Hi there! Thank you for sending this over. I really like the concept for the night-time setup video. I'd be keen to collaborate, though my rate for this type of deliverable is $1200 USD. Let me know if that works for you!",
+    "message": "Hello! Thanks so much for sending this over. I really like the concept for the Morning Routine Set. However, my rate for this type of integration is usually around $1650 USD. If that works within your budget, I'd be excited to move forward.",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "1200",
+    "expected_proposed_rate": "1650",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP228",
     "campaign_id": "CMP057",
-    "message": "Hey! Thanks for reaching out about the Pulse Glow lamp. The campaign sounds interesting. Before we move forward, could you let me know how product shipping works for this one? Just want to make sure I have everything in time for the dates.",
+    "message": "Hey team, this sounds like a fun campaign. Before we dive in, I was wondering how product delivery usually works on your end? Just want to make sure I have enough time to unbox everything before the filming window opens.",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1826,7 +1826,7 @@
   {
     "reply_id": "REP229",
     "campaign_id": "CMP058",
-    "message": "Hey! This sounds awesome, I'm definitely down for the Smart Skin Analyzer collab. The unboxing concept fits my feed well. Just send over the next steps whenever you're ready!",
+    "message": "Hey! This looks awesome, definitely down to showcase the Hydration Companion. The timeline works for me too. What do you need from me to get the ball rolling?",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1834,7 +1834,7 @@
   {
     "reply_id": "REP230",
     "campaign_id": "CMP058",
-    "message": "Hello, thank you for the invitation to collaborate on the Smart Skin Analyzer launch. Unfortunately, due to prior commitments during the proposed campaign window, I am unable to participate at this time. I wish you the best with the launch.",
+    "message": "Thank you for considering me for the Pulse Hydration Companion campaign. Unfortunately, due to prior commitments during the January-February window, I won't be able to accommodate this integration. I appreciate the opportunity and wish you the best with the launch.",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1842,15 +1842,15 @@
   {
     "reply_id": "REP231",
     "campaign_id": "CMP058",
-    "message": "Hi there, thanks for sharing this opportunity. The unboxing concept sounds engaging for my audience. I would be open to discussing this further, though I typically look for around $6800 USD for this scope of work. Is there any flexibility there?",
+    "message": "Hi there, thanks for reaching out. The comparison concept sounds really engaging for my audience. I'd love to make this work, though I typically look for around $2650 USD for this level of production. Let me know if there's any flexibility there.",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "6800",
+    "expected_proposed_rate": "2650",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP232",
     "campaign_id": "CMP058",
-    "message": "Hello, thank you for considering me for this campaign. Before confirming availability, could you please clarify the terms regarding content usage rights? Specifically, I'd like to know if there are any restrictions on whitelisting or long-term usage.",
+    "message": "Hello, thank you for sharing this opportunity. Before confirming availability, could you please clarify the usage rights regarding the content? Specifically, I'd like to know if there are any restrictions on repurposing the footage for my own channels after the campaign period.",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1858,7 +1858,7 @@
   {
     "reply_id": "REP233",
     "campaign_id": "CMP059",
-    "message": "Thank you for reaching out. I would be delighted to partner with Harvest Table on this TikTok video. The proposed dates work well with my schedule, and I am happy to proceed with the $500 flat fee. Please let me know the next steps.",
+    "message": "Thank you for reaching out regarding the Fresh Start Kit campaign. I confirm that I am available during the specified dates and am happy to proceed with the agreement at the proposed rate. Please let me know the next steps for onboarding.",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1866,7 +1866,7 @@
   {
     "reply_id": "REP234",
     "campaign_id": "CMP059",
-    "message": "Hey there! Thanks so much for thinking of me for this campaign. I absolutely love what Harvest Table is doing, but unfortunately I'm fully booked during those specific dates in January. I'd love to stay in touch for future opportunities though!",
+    "message": "Hey team! I really appreciate you thinking of me for the Fresh Start Kit review, I'm a huge fan of Harvest Table! Unfortunately, I'm fully booked during those dates in late January and won't be able to make it work this time. Hope we can collaborate in the future!",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1874,15 +1874,15 @@
   {
     "reply_id": "REP235",
     "campaign_id": "CMP059",
-    "message": "Hey! This sounds like a fun concept. I'm definitely interested in collaborating, but my rate for this type of content is usually a bit higher. Would you be open to $575 for the video? Let me know if that works!",
+    "message": "Thanks for sending this over! The campaign sounds fun, but my rate for a YouTube Short is usually a bit higher. Would you be open to doing $700 for this one? Let me know if that works for you.",
     "expected_intent": "counteroffer",
-    "expected_proposed_rate": "575",
+    "expected_proposed_rate": "700",
     "expected_currency": "USD"
   },
   {
     "reply_id": "REP236",
     "campaign_id": "CMP059",
-    "message": "Hey, thanks for the offer! Quick question before we move forward—how does your content approval process usually work? Just wanna know if I need to submit drafts for review before posting.",
+    "message": "Hey! This looks interesting. Just wanted to check before we move forward—what's the approval process like for the script and final edit? Do you need to see it before it goes live?",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1890,7 +1890,7 @@
   {
     "reply_id": "REP237",
     "campaign_id": "CMP060",
-    "message": "Hey! Thanks for reaching out. I'm definitely available during those dates and would love to hop on board for the Wellness Week Plan. The offer sounds great too. Send over the details whenever you're ready!",
+    "message": "Hey! Thanks for reaching out. I'd love to feature the Comfort Meal Bundle. I'm free during those dates in January, so count me in. Just send over the details when you're ready.",
     "expected_intent": "accept",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1898,7 +1898,7 @@
   {
     "reply_id": "REP238",
     "campaign_id": "CMP060",
-    "message": "Wow, thank you so much for the kind words and this incredible offer! I'm really flattered. At the moment though, I'm focusing on different types of partnerships for my stories, so I'll have to pass this time. Keep up the amazing work!",
+    "message": "Wow, thank you so much for the invite! I really admire what Harvest Table is doing right now. That said, I'm focusing on some other projects at the moment and won't be taking on new integrations. Wishing you all the best with the campaign!",
     "expected_intent": "reject",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1906,7 +1906,7 @@
   {
     "reply_id": "REP239",
     "campaign_id": "CMP060",
-    "message": "Thank you for considering me for this collaboration. I am very interested in the Wellness Week Plan, but would it be possible to shift the start date to January 2nd? That would fit my schedule much better. Please let me know if this adjustment is feasible.",
+    "message": "Thank you for considering me for this collaboration. I am interested in featuring the Comfort Meal Bundle, however, I am unavailable during the proposed window. Would it be possible to shift the campaign start date to January 20th? Please let me know if this adjustment is feasible.",
     "expected_intent": "counteroffer",
     "expected_proposed_rate": null,
     "expected_currency": null
@@ -1914,7 +1914,7 @@
   {
     "reply_id": "REP240",
     "campaign_id": "CMP060",
-    "message": "Thank you for reaching out with this opportunity. Could you please clarify how the content approval process works for this campaign? I want to ensure I align with your guidelines before proceeding.",
+    "message": "Thank you for extending this invitation. Before we proceed, could you please clarify how the content approval process works? I want to ensure I align with your guidelines before filming. Kind regards.",
     "expected_intent": "question",
     "expected_proposed_rate": null,
     "expected_currency": null

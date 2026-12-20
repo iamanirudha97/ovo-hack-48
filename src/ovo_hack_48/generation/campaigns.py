@@ -5,13 +5,21 @@ from pathlib import Path
 
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
+from collections import defaultdict
+from functools import lru_cache
+from pathlib import Path
+
+import numpy as np
+
+from ovo_hack_48.generation.models import CreatorAccount
+
 from pydantic import TypeAdapter
 
 from ovo_hack_48.generation.config import (
     CAMPAIGN_GENERATION_BATCH_SIZE,
     AGE_GROUPS,
     AUDIENCE_GEOGRAPHY_WEIGHTS,
-    CAMPAIGN_BUDGET_RANGES,
+    CAMPAIGN_BUDGET_PERCENTILES,
     CAMPAIGN_BUDGET_WEIGHTS,
     CAMPAIGN_CONTENT_STYLE_COUNT,
     CAMPAIGN_DURATION,
@@ -80,9 +88,51 @@ def sample_preferences(
         p=weights,
     ).tolist()
 
+@lru_cache(maxsize=1)
+def load_creator_rate_distributions() -> dict:
+    """Load asking rates grouped by platform and deliverable."""
 
-def generate_campaign_budget() -> int:
-    """Generate a per-creator sponsorship budget in USD."""
+    path = Path("data/accounts.json")
+
+    accounts = TypeAdapter(
+        list[CreatorAccount]
+    ).validate_json(
+        path.read_bytes()
+    )
+
+    distributions = defaultdict(list)
+
+    for account in accounts:
+        for card in account.rate_cards:
+
+            key = (
+                account.platform,
+                card.deliverable,
+            )
+
+            distributions[key].append(
+                float(card.asking_rate)
+            )
+
+    return dict(distributions)
+
+
+def generate_campaign_budget(
+    platform: str,
+    deliverable: str,
+) -> int:
+    """Generate a market-calibrated sponsorship budget."""
+
+    distributions = load_creator_rate_distributions()
+
+    rates = distributions.get(
+        (platform, deliverable)
+    )
+
+    if not rates:
+        raise ValueError(
+            f"No creator rates for {platform}/{deliverable}"
+        )
 
     tier = str(
         rng.choice(
@@ -91,16 +141,23 @@ def generate_campaign_budget() -> int:
         )
     )
 
-    minimum, maximum = CAMPAIGN_BUDGET_RANGES[tier]
+    minimum, maximum = (
+        CAMPAIGN_BUDGET_PERCENTILES[tier]
+    )
 
-    increment = 50
+    percentile = rng.uniform(minimum, maximum)
 
-    return int(
-        rng.integers(
-            minimum // increment,
-            maximum // increment + 1,
-        )
-    ) * increment
+    raw_budget = np.percentile(
+        rates,
+        percentile,
+    )
+
+    increment = 25
+
+    return max(
+        50,
+        round(float(raw_budget) / increment) * increment,
+    )
 
 
 def generate_campaign_interests(
@@ -179,7 +236,10 @@ def generate_campaign_specifications(
                 market_segment=brand.market_segment,
             )
 
-            budget = generate_campaign_budget()
+            budget = generate_campaign_budget(
+                platform=platform,
+                deliverable=deliverable,
+            )
 
             start_delay = int(
                 rng.integers(
