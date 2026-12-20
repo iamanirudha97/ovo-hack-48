@@ -1,0 +1,28 @@
+[
+  {
+    "case_id": "H14",
+    "message": "We can meet your rate if you agree to avoid competing brands for three months.",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": null,
+      "currency": null,
+      "terms_changed": true
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": "325",
+      "currency": "USD",
+      "terms_changed": true,
+      "changed_terms": [
+        "3-month exclusivity requirement"
+      ],
+      "reasoning": "The brand conditions their agreement to the creator's proposed rate ($325 USD) on the introduction of a new exclusivity clause (avoiding competing brands for three months). Per the interpretation rules, conditional agreement introducing new requirements is not unconditional acceptance, making this a counteroffer. The proposed rate is extracted by resolving the reference 'your rate' against the creator's last message. The exclusivity clause constitutes a change to contractual terms beyond compensation."
+    },
+    "intent_match": true,
+    "rate_match": false,
+    "currency_match": false,
+    "terms_match": true,
+    "exact_match": false,
+    "latency_seconds": 21.27
+  }
+]

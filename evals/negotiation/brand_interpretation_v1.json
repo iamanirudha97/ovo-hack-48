@@ -1,0 +1,282 @@
+[
+  {
+    "case_id": "B01",
+    "message": "We accept your rate of $325 USD.",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": 325,
+      "terms_changed": false
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": "325",
+      "currency": "USD",
+      "terms_changed": false,
+      "changed_terms": [],
+      "reasoning": "The brand explicitly states 'We accept your rate of $325 USD', agreeing to the creator's outstanding proposal without introducing additional conditions. The compensation amount is explicitly confirmed in the latest message. No contractual scope changes were introduced, as a change in flat-fee amount alone does not constitute a terms change."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "terms_match": true,
+    "exact_match": true,
+    "latency_seconds": 85.95
+  },
+  {
+    "case_id": "B02",
+    "message": "That works for us. Send over the agreement.",
+    "expected": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "terms_changed": false
+    },
+    "predicted": {
+      "intent": "accept",
+      "proposed_rate": null,
+      "currency": null,
+      "terms_changed": false,
+      "changed_terms": [],
+      "reasoning": "The brand explicitly agrees to the creator's previous counteroffer of $325 USD by stating 'That works for us' without introducing additional conditions. According to extraction rules and provided examples (e.g., 'Your proposed rate works for us.'), when no explicit monetary amount is stated in the latest message, proposed_rate is null. No non-price contractual terms were modified."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "terms_match": true,
+    "exact_match": true,
+    "latency_seconds": 13.52
+  },
+  {
+    "case_id": "B03",
+    "message": "Could we meet somewhere in the middle at $310?",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": 310,
+      "terms_changed": false
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": "310",
+      "currency": "USD",
+      "terms_changed": false,
+      "changed_terms": [],
+      "reasoning": "The brand proposes a specific revised compensation amount of $310 in response to the creator's counterproposal of $325. Although phrased as a question, this constitutes a concrete revised proposal fitting the counteroffer definition. No non-price contractual terms such as deliverables, usage rights, or deadlines are modified, only the flat fee amount."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "terms_match": true,
+    "exact_match": true,
+    "latency_seconds": 15.16
+  },
+  {
+    "case_id": "B04",
+    "message": "We can do $325 if you include an additional Reel.",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": 325,
+      "terms_changed": true
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": "325",
+      "currency": "USD",
+      "terms_changed": true,
+      "changed_terms": [
+        "Additional Instagram Reel"
+      ],
+      "reasoning": "The brand agrees to the creator's proposed rate of $325 but conditions this acceptance on an additional deliverable. This introduces a new requirement regarding scope, making it a counteroffer rather than an unconditional acceptance. Compensation is explicitly stated as $325 USD."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "terms_match": true,
+    "exact_match": true,
+    "latency_seconds": 25.3
+  },
+  {
+    "case_id": "B05",
+    "message": "We are happy to proceed provided we get six months of exclusive usage rights.",
+    "expected": {
+      "intent": "counteroffer",
+      "proposed_rate": null,
+      "terms_changed": true
+    },
+    "predicted": {
+      "intent": "counteroffer",
+      "proposed_rate": null,
+      "currency": null,
+      "terms_changed": true,
+      "changed_terms": [
+        "Six months of exclusive usage rights"
+      ],
+      "reasoning": "The brand conditions their agreement on obtaining exclusive usage rights, which introduces a new contractual requirement not present in the creator's previous proposal. Per the rules, conditional agreement with new requirements is not unconditional acceptance, classifying this as a counteroffer on terms. No explicit monetary amount is stated in the latest message."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "terms_match": true,
+    "exact_match": true,
+    "latency_seconds": 27.03
+  },
+  {
+    "case_id": "B06",
+    "message": "Is there any flexibility in your pricing?",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "terms_changed": false
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "terms_changed": false,
+      "changed_terms": [],
+      "reasoning": "The brand is asking about pricing flexibility following the creator's counterproposal of $325 USD. No specific monetary amount is proposed in this message, and no contractual terms are modified. This classifies as a question regarding negotiation flexibility rather than a concrete counteroffer or acceptance."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "terms_match": true,
+    "exact_match": true,
+    "latency_seconds": 15.95
+  },
+  {
+    "case_id": "B07",
+    "message": "What is your preferred payment method?",
+    "expected": {
+      "intent": "question",
+      "proposed_rate": null,
+      "terms_changed": false
+    },
+    "predicted": {
+      "intent": "question",
+      "proposed_rate": null,
+      "currency": null,
+      "terms_changed": false,
+      "changed_terms": [],
+      "reasoning": "The brand is requesting logistical information regarding payment method without explicitly confirming the creator's counteroffer of $325 or proposing new commercial terms. No monetary amount is mentioned in the latest message, and asking for payment preference does not constitute a contractual term change or explicit acceptance."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "terms_match": true,
+    "exact_match": true,
+    "latency_seconds": 32.25
+  },
+  {
+    "case_id": "B08",
+    "message": "I need to get approval from our marketing director before confirming.",
+    "expected": {
+      "intent": "defer",
+      "proposed_rate": null,
+      "terms_changed": false
+    },
+    "predicted": {
+      "intent": "defer",
+      "proposed_rate": null,
+      "currency": null,
+      "terms_changed": false,
+      "changed_terms": [],
+      "reasoning": "The brand message indicates a need for internal approval from their marketing director before confirming the collaboration. This postpones the decision while leaving the opportunity open, which aligns with the defer intent. No specific compensation amount is proposed or confirmed in this message, and no contractual terms are modified."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "terms_match": true,
+    "exact_match": true,
+    "latency_seconds": 14.68
+  },
+  {
+    "case_id": "B09",
+    "message": "Let us revisit this next week once our budget is finalized.",
+    "expected": {
+      "intent": "defer",
+      "proposed_rate": null,
+      "terms_changed": false
+    },
+    "predicted": {
+      "intent": "defer",
+      "proposed_rate": null,
+      "currency": null,
+      "terms_changed": false,
+      "changed_terms": [],
+      "reasoning": "The brand message explicitly postpones the decision until next week pending budget finalization, which aligns with the 'defer' intent definition regarding budget discussions and promises to respond later. No specific compensation amount is proposed in this message, and no contractual terms regarding deliverables or rights are modified."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "terms_match": true,
+    "exact_match": true,
+    "latency_seconds": 23.66
+  },
+  {
+    "case_id": "B10",
+    "message": "Unfortunately we have cancelled the campaign entirely.",
+    "expected": {
+      "intent": "withdraw",
+      "proposed_rate": null,
+      "terms_changed": false
+    },
+    "predicted": {
+      "intent": "withdraw",
+      "proposed_rate": null,
+      "currency": null,
+      "terms_changed": false,
+      "changed_terms": [],
+      "reasoning": "The brand explicitly states that the campaign has been cancelled entirely, which constitutes a withdrawal from the collaboration. No compensation is proposed or confirmed, and no contractual terms are being modified for continuation."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "terms_match": true,
+    "exact_match": true,
+    "latency_seconds": 21.93
+  },
+  {
+    "case_id": "B11",
+    "message": "Thank you for your time. We have decided to move forward with another creator.",
+    "expected": {
+      "intent": "withdraw",
+      "proposed_rate": null,
+      "terms_changed": false
+    },
+    "predicted": {
+      "intent": "withdraw",
+      "proposed_rate": null,
+      "currency": null,
+      "terms_changed": false,
+      "changed_terms": [],
+      "reasoning": "The brand explicitly states they have decided to move forward with another creator, which clearly cancels the collaboration opportunity with this creator. No compensation is proposed, and no contractual terms are being modified as the negotiation is being terminated."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "terms_match": true,
+    "exact_match": true,
+    "latency_seconds": 17.05
+  },
+  {
+    "case_id": "B12",
+    "message": "Happy holidays! Hope you have a wonderful weekend.",
+    "expected": {
+      "intent": "other",
+      "proposed_rate": null,
+      "terms_changed": false
+    },
+    "predicted": {
+      "intent": "other",
+      "proposed_rate": null,
+      "currency": null,
+      "terms_changed": false,
+      "changed_terms": [],
+      "reasoning": "The message is a seasonal greeting unrelated to the negotiation. It does not address the creator's counteroffer of $325, propose new terms, or indicate a decision or postponement regarding the collaboration."
+    },
+    "intent_match": true,
+    "rate_match": true,
+    "currency_match": true,
+    "terms_match": true,
+    "exact_match": true,
+    "latency_seconds": 22.29
+  }
+]

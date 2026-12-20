@@ -241,3 +241,6 @@ data/campaigns_v3_sample.json
 
 # Evaluation prediction caches
 evals/*/*/predictions.json
+
+# Runtime negotiation conversations
+data/conversations/

@@ -1,5 +1,6 @@
 import logging
 import time
+import re
 
 from adaption import (
     Adaption,
@@ -22,7 +23,24 @@ client = Adaption(
 )
 
 
-def generate_response(instructions: str, message: str) -> str:
+def normalize_llm_response(text: str) -> str:
+    """Remove enclosing Markdown JSON code fences."""
+
+    text = text.strip()
+
+    match = re.fullmatch(
+        r"```(?:json)?\s*\n(.*?)\n\s*```",
+        text,
+        flags=re.IGNORECASE | re.DOTALL,
+    )
+
+    if match:
+        return match.group(1).strip()
+
+    return text
+
+
+def generate_response(instructions: str, message: str, *, max_output_tokens: int | None = None) -> str:
     """Generate a text response using the configured LLM."""
 
     start_time = time.perf_counter()
@@ -33,10 +51,22 @@ def generate_response(instructions: str, message: str) -> str:
     )
 
     try:
+        options = {}
+
+        if max_output_tokens is not None:
+
+            if max_output_tokens <= 0:
+                raise ValueError(
+                    "max_output_tokens must be positive"
+                )
+
+            options["max_output_tokens"] = max_output_tokens
+
         response = client.responses.create(
             model=settings.adaption_model,
             instructions=instructions,
             input=message,
+            **options,
         )
 
         if not response.output_text or not response.output_text.strip():
@@ -45,7 +75,7 @@ def generate_response(instructions: str, message: str) -> str:
 
         logger.info("LLM inference successful")
 
-        return response.output_text.strip()
+        return normalize_llm_response(response.output_text)
 
     except APITimeoutError:
         logger.error("LLM request timed out")
