@@ -251,3 +251,7 @@ data/*_checkpoint.json
 data/*_sample*.json
 data/assessment_raw.txt
 data/matching_cmp028_final.json
+
+# Include frontend utility modules
+!client/src/lib/
+!client/src/lib/**
