@@ -99,6 +99,7 @@ function CampaignContent({ campaignId }) {
           <CampaignAudience campaign={campaign} />
 
           <CreatorRecommendations
+            campaignId={campaignId}
             recommendations={recommendations}
             topK={topK}
             setTopK={setTopK}

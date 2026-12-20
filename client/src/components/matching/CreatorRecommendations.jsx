@@ -1,5 +1,5 @@
 import { useState } from "react"
-import { Link } from "react-router-dom"
+import { Link, useNavigate } from "react-router-dom"
 
 import {
   ArrowUpRight,
@@ -20,10 +20,11 @@ import {
 } from "@/components/ui/select"
 
 import MatchBreakdown from "@/components/matching/MatchBreakdown"
-
 import { formatLabel } from "@/lib/formatters"
+import { startNegotiation } from "@/api/negotiations"
 
 export default function CreatorRecommendations({
+  campaignId,
   recommendations,
   topK,
   setTopK,
@@ -33,6 +34,35 @@ export default function CreatorRecommendations({
   generateAssessments,
 }) {
   const [expandedId, setExpandedId] = useState(null)
+
+  const navigate = useNavigate()
+
+const [startingAccountId, setStartingAccountId] = useState(null)
+const [negotiationError, setNegotiationError] = useState(null)
+
+async function handleStartNegotiation(accountId) {
+  if (startingAccountId !== null || assessing) return
+
+  try {
+    setStartingAccountId(accountId)
+    setNegotiationError(null)
+
+    const conversation = await startNegotiation(
+      campaignId,
+      accountId
+    )
+
+    navigate(
+      `/conversations?conversation=${encodeURIComponent(
+        conversation.conversation_id
+      )}`
+    )
+  } catch (error) {
+    setNegotiationError(error.message)
+  } finally {
+    setStartingAccountId(null)
+  }
+}
 
   function toggleCreator(accountId) {
     setExpandedId((previous) =>
@@ -278,11 +308,34 @@ export default function CreatorRecommendations({
               </div>
 
               {expanded && (
-                <MatchBreakdown
-                  match={match}
-                  assessing={assessing}
-                  assessmentStatus={assessmentStatus}
-                />
+                <div className="pb-6">
+                  <MatchBreakdown
+                    match={match}
+                    assessing={assessing}
+                    assessmentStatus={assessmentStatus}
+                  />
+
+                  <Button
+                    onClick={() => handleStartNegotiation(accountId)}
+                    disabled={startingAccountId !== null || assessing}
+                    className="mt-6 h-10 rounded-none px-5 text-[11px] uppercase tracking-widest"
+                  >
+                    {startingAccountId === accountId ? (
+                      <>
+                        <LoaderCircle size={15} className="animate-spin" />
+                        Starting negotiation...
+                      </>
+                    ) : (
+                      "Start Negotiation"
+                    )}
+                  </Button>
+
+                  {negotiationError && (
+                    <p role="alert" className="mt-3 text-sm text-destructive">
+                      {negotiationError}
+                    </p>
+                  )}
+                </div>
               )}
             </article>
           )

@@ -9,6 +9,7 @@ import CampaignDetails from "@/pages/CampaignDetails"
 import Creators from "@/pages/Creators"
 import CreatorDetails from "@/pages/CreatorDetails"
 import Conversations from "@/pages/Conversations"
+import ReplyInterpreter from "@/pages/ReplyInterpreter"
 
 function App() {
   return (
@@ -44,7 +45,7 @@ function App() {
 
           <Route
             path="/reply-interpreter"
-            element={<PageHeader title="The interpreter." />}
+            element={<ReplyInterpreter />}
           />
         </Route>
       </Routes>
