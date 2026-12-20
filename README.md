@@ -23,7 +23,11 @@ It helps talent managers make faster, more informed partnership
 decisions while maintaining commercial safeguards and giving them
 more time to focus on relationship building and closing deals.
 
+## Demo
 
+[![Watch the project demo](https://img.youtube.com/vi/PnZ5caGPLi4/hqdefault.jpg)](https://www.youtube.com/watch?v=PnZ5caGPLi4)
+
+[Watch the full demo on YouTube](https://www.youtube.com/watch?v=PnZ5caGPLi4)
 
 ## Quick Start — Docker Compose
 
