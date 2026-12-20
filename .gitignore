@@ -244,3 +244,10 @@ evals/*/*/predictions.json
 
 # Runtime negotiation conversations
 data/conversations/
+
+
+# Synthetic data generation artifacts
+data/*_checkpoint.json
+data/*_sample*.json
+data/assessment_raw.txt
+data/matching_cmp028_final.json
