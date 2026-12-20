@@ -524,12 +524,48 @@ def generate_creator_response(
             if attempt == 1:
                 raise
 
+            correction_rules = {
+                "Counteroffer message contains missing or conflicting amounts": (
+                    "State exactly one monetary amount in your message. "
+                    "It must equal proposed_rate. Do not repeat the "
+                    "brand offer, previous rates or discounts."
+                ),
+                "Acceptance message contains conflicting amounts": (
+                    "Confirm acceptance without mentioning any "
+                    "monetary amounts. Do not introduce new terms."
+                ),
+                "Potential confidential information disclosure": (
+                    "Rewrite your message without referring to minimum "
+                    "rates, pricing limits, discounts, negotiation "
+                    "profiles or internal restrictions. Simply state "
+                    "your proposed rate or politely decline."
+                ),
+                "Potential minimum rate disclosure": (
+                    "Do not reveal internal compensation thresholds. "
+                    "Do not explain how your pricing was determined."
+                ),
+                "Initial counteroffer must use asking rate": (
+                    "Use the creator's exact asking rate for the "
+                    "initial counteroffer."
+                ),
+            }
+
+            correction = correction_rules.get(
+                str(error),
+                (
+                    "Re-evaluate the conversation, authorized "
+                    "compensation, outstanding offer and remaining "
+                    "counteroffers. Ensure every field satisfies "
+                    "the required schema and commercial rules."
+                ),
+            )
+
             instructions += (
-                "\nThe previous decision failed validation. "
-                "Review the commercial constraints and conversation. "
-                "Ensure your response is consistent with the action. "
-                "Do not disclose confidential negotiation details. "
-                "Return valid structured JSON."
+                "\n\nVALIDATION CORRECTION\n"
+                "Your previous decision failed validation. "
+                f"{correction} "
+                "Preserve all commercial safeguards. "
+                "Return only valid JSON matching the schema."
             )
 
 
