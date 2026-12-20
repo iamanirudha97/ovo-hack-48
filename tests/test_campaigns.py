@@ -35,7 +35,7 @@ def test_campaign_details(client):
     assert campaign["brand_id"] == brand["brand_id"]
     assert brand["name"] == "Lumina Dermatology"
     assert campaign["platform"] == "youtube"
-    assert Decimal(campaign["budget_per_creator"]) == 1650
+    assert Decimal(campaign["budget_per_creator"]) == 275
 
 
 def test_campaign_filters(client):

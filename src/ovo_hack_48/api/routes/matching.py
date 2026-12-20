@@ -1,4 +1,5 @@
 from typing import Literal
+from decimal import Decimal
 
 from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import BaseModel
@@ -13,6 +14,11 @@ from ovo_hack_48.matching.models import CreatorMatch
 
 router = APIRouter(tags=["Matching"])
 
+class CreatorRecommendation(CreatorMatch):
+    """Creator recommendation with public commercial pricing."""
+
+    asking_rate: Decimal
+    currency: str
 
 class RecommendationResponse(BaseModel):
     """Ranked creator recommendations for a campaign."""
@@ -27,7 +33,7 @@ class RecommendationResponse(BaseModel):
         "fallback",
         "no_matches",
     ]
-    recommendations: list[CreatorMatch]
+    recommendations: list[CreatorRecommendation]
 
 
 def build_response(
@@ -53,13 +59,33 @@ def build_response(
     else:
         status = "fallback"
 
+    
+    recommendations = []
+    for match in matches:
+
+        account_id = match.eligibility.account_id
+
+        account = data.accounts[account_id]
+
+        rate_card = data.rate_cards[
+            (account_id, campaign.deliverable)
+        ]
+
+        recommendations.append(
+            CreatorRecommendation(
+                **dict(match),
+                asking_rate=rate_card.asking_rate,
+                currency=account.currency,
+            )
+        )
+
     return RecommendationResponse(
         campaign_id=campaign_id,
         campaign_name=campaign.campaign_name,
         brand_name=brand.name,
         total_recommendations=len(matches),
         assessment_status=status,
-        recommendations=matches,
+        recommendations=recommendations,
     )
 
 

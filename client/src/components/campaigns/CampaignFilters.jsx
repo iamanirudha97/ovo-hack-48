@@ -51,6 +51,20 @@ export default function CampaignFilters({
         label: formatLabel(value),
       })),
     },
+    {
+      key: "negotiation",
+      label: "All budgets",
+      items: [
+        {
+          value: "required",
+          label: "Negotiation required",
+        },
+        {
+          value: "within_budget",
+          label: "Within budget",
+        },
+      ],
+    },
   ]
 
   return (

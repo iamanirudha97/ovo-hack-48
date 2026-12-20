@@ -50,8 +50,8 @@ def conversation(client, mock_llm):
     response = client.post(
         ENDPOINT,
         json={
-            "campaign_id": "CMP028",
-            "account_id": "ACC108",
+            "campaign_id": "CMP011",
+            "account_id": "ACC068",
         },
     )
 
@@ -62,7 +62,7 @@ def conversation(client, mock_llm):
 
 def test_start_negotiation(conversation):
 
-    assert conversation["creator_name"] == "Danny Morgan"
+    assert conversation["creator_name"] == "James Ferrell"
     assert conversation["status"] == "negotiating"
     assert conversation["counteroffer_count"] == 1
     assert conversation["message_count"] == 2

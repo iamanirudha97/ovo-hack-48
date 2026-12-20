@@ -7,7 +7,9 @@ from pydantic import BaseModel
 from ovo_hack_48.api.dependencies import get_matching_data
 from ovo_hack_48.generation.models import Brand, Campaign
 from ovo_hack_48.matching.data_loader import MatchingData
+from functools import lru_cache
 
+from ovo_hack_48.matching.engine import recommend_creators
 
 router = APIRouter(tags=["Campaigns"])
 
@@ -28,6 +30,7 @@ class CampaignSummary(BaseModel):
     currency: str
     start_date: date
     end_date: date
+    negotiation_count: int
 
 
 class CampaignDetails(BaseModel):
@@ -36,6 +39,24 @@ class CampaignDetails(BaseModel):
     campaign: Campaign
     brand: Brand
 
+
+@lru_cache(maxsize=128)
+def get_negotiation_count(
+    data: MatchingData,
+    campaign_id: str,
+) -> int:
+    """Count negotiable creators among the top five matches."""
+
+    matches = recommend_creators(
+        data=data,
+        campaign_id=campaign_id,
+        top_k=5,
+    )
+
+    return sum(
+        match.eligibility.negotiation_required
+        for match in matches
+    )
 
 @router.get(
     "/brands",
@@ -98,6 +119,10 @@ def list_campaigns(
                 currency=campaign.currency,
                 start_date=campaign.start_date,
                 end_date=campaign.end_date,
+                negotiation_count=get_negotiation_count(
+                    data,
+                    campaign.campaign_id,
+                ),
             )
         )
 

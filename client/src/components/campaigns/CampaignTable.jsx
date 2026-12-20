@@ -133,12 +133,31 @@ export default function CampaignTable({
                 {formatLabel(campaign.objective)}
               </TableCell>
 
-              <TableCell className="font-medium tabular-nums">
-                {formatCurrency(
-                  campaign.budget_per_creator,
-                  campaign.currency
+              <TableCell>
+                <p className="font-medium tabular-nums">
+                  {formatCurrency(
+                    campaign.budget_per_creator,
+                    campaign.currency
+                  )}
+                </p>
+
+                {campaign.negotiation_count > 0 && (
+                  <div
+                    className="mt-1.5 flex items-center gap-1.5
+                    text-xs text-amber-700"
+                    title="Creators requiring negotiation among the top five recommendations"
+                  >
+                    <span className="size-1.5 rounded-full bg-amber-500" />
+
+                    {campaign.negotiation_count}
+                    {" "}
+                    {campaign.negotiation_count === 1
+                      ? "creator requires"
+                      : "creators require"}
+                    {" "}negotiation
+                  </div>
                 )}
-              </TableCell>
+              </TableCell>        
 
               <TableCell>
                 <p>{formatDate(campaign.start_date)}</p>

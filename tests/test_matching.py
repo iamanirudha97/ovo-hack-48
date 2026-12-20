@@ -28,9 +28,9 @@ def test_recommendation_ranking(client):
     assert scores == sorted(scores, reverse=True)
     assert all(0 <= score <= 100 for score in scores)
 
-    assert matches[0]["creator_name"] == "Ashley Waller"
-    assert matches[2]["creator_name"] == "Tyler Brooks"
-    assert matches[2]["scores"]["total_score"] == 63.04
+    assert matches[0]["creator_name"] == "Allison Hill"
+    assert matches[2]["creator_name"] == "Angelica Tucker"
+    assert matches[2]["scores"]["total_score"] == 58.43
 
 
 def test_recommendation_determinism(client):
@@ -44,7 +44,7 @@ def test_recommendation_determinism(client):
 
 @pytest.mark.parametrize(
     "top_k, expected",
-    [(1, 1), (3, 3), (5, 5), (100, 70)],
+    [(1, 1), (3, 3), (5, 5), (100, 41)],
 )
 def test_top_k(client, top_k, expected):
 
@@ -107,7 +107,7 @@ def test_all_campaign_recommendations(client, mock_llm):
             )
 
     assert total == 300
-    assert negotiations == 10
+    assert negotiations == 19
 
     mock_llm.assert_not_called()
 

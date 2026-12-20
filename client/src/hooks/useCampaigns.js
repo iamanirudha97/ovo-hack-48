@@ -10,6 +10,7 @@ const initialFilters = {
     platform: "all",
     category: "all",
     objective: "all",
+    negotiation: "all",
 }
 
 export default function useCampaigns() {
@@ -98,7 +99,12 @@ export default function useCampaigns() {
                 (filters.category === "all" ||
                     campaign.category === filters.category) &&
                 (filters.objective === "all" ||
-                    campaign.objective === filters.objective)
+                    campaign.objective === filters.objective) &&
+                (filters.negotiation === "all" ||
+                    (filters.negotiation === "required" &&
+                        campaign.negotiation_count > 0) ||
+                    (filters.negotiation === "within_budget" &&
+                        campaign.negotiation_count === 0))
             )
         })
     }, [campaigns, filters])

@@ -20,7 +20,10 @@ import {
 } from "@/components/ui/select"
 
 import MatchBreakdown from "@/components/matching/MatchBreakdown"
-import { formatLabel } from "@/lib/formatters"
+import {
+  formatLabel,
+  formatCurrency,
+} from "@/lib/formatters"
 import { startNegotiation } from "@/api/negotiations"
 
 export default function CreatorRecommendations({
@@ -209,7 +212,7 @@ async function handleStartNegotiation(accountId) {
             >
               <div
                 className="grid items-center gap-5 py-6
-                md:grid-cols-[55px_1.3fr_1fr_1fr_75px]"
+                lg:grid-cols-[55px_1.1fr_1fr_0.45fr_0.85fr_75px]"
               >
                 <span
                   className="font-heading text-3xl
@@ -263,7 +266,20 @@ async function handleStartNegotiation(accountId) {
                   </div>
                 </div>
 
-                <div className="md:pl-8">
+                <div className="lg:pl-6">
+                  <p className="eyebrow mb-1.5 text-muted-foreground">
+                    Asking rate
+                  </p>
+
+                  <p className="text-lg font-medium tracking-tight tabular-nums">
+                    {formatCurrency(
+                      match.asking_rate,
+                      match.currency
+                    )}
+                  </p>
+                </div>
+
+                <div className="lg:pl-4">
                   <div className="flex items-center gap-2">
                     <span
                       className={`size-2 shrink-0 rounded-full ${
